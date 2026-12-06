@@ -1,30 +1,30 @@
 {
-  "updatedAt": "2026-12-05T20:05:20.645Z",
-  "itemCount": 68,
+  "updatedAt": "2026-12-06T13:05:16.573Z",
+  "itemCount": 86,
   "groups": [
     {
       "key": "covid",
       "label": "COVID-19",
-      "count": 4
+      "count": 7
     },
     {
       "key": "flu",
       "label": "Influenza (flu)",
-      "count": 2
+      "count": 4
     },
     {
       "key": "measles_mmr",
       "label": "Measles / MMR",
-      "count": 12
+      "count": 17
+    },
+    {
+      "key": "hpv",
+      "label": "HPV",
+      "count": 1
     },
     {
       "key": "polio",
       "label": "Polio",
-      "count": 1
-    },
-    {
-      "key": "pneumococcal",
-      "label": "Pneumococcal",
       "count": 1
     },
     {
@@ -35,20 +35,233 @@
     {
       "key": "shingles",
       "label": "Shingles",
-      "count": 2
+      "count": 1
+    },
+    {
+      "key": "mpox",
+      "label": "Mpox",
+      "count": 1
     },
     {
       "key": "general",
       "label": "General / multiple vaccines",
-      "count": 45
+      "count": 53
     }
   ],
   "items": [
     {
+      "title": "Flu shot in Czechia: why readers refuse to pay for the vaccine - Around Prague",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUXg1Ml9FTGhXMWY5a0tkSDFPT1JfWXlTX3F3UDROb3NSTDFHZTFuMXJ3cVd0dmdVaU43RlB2OXZub2F6dzVTdTEwVE9fVXZxUDEyX29jVHUySHh6aE10SDBjQ0xnNlZ3U20wSUpGX0hLOFpxWHZtUFNYWkUzVmFhVy1kRktSejljZldCdFJkY2ExRWdJS2RKSUo2TjlKZw?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 12:38:31 GMT",
+      "description": "Flu shot in Czechia: why readers refuse to pay for the vaccine Around Prague",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Health Groups Remind Everyone To Get Flu Vaccine - Bayshore Broadcasting News Centre",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DTUlKYm9xTGxQR0NLTmhEMklvSTVZV3lrb1IxRXJqRkh3MUprWjNMUmVEclhwR2hLc2VGNWs1QjZEOFpSVEVvZ2xVT3FTcFRfcGdJRzdHaHZnNzZxWVlMdHFqYzQ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 12:05:13 GMT",
+      "description": "Health Groups Remind Everyone To Get Flu Vaccine Bayshore Broadcasting News Centre",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "flu",
+      "vaccineLabel": "Influenza (flu)",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Midwives can now administer measles vaccine; second child death reported - The Post Star",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVTdrNlpPd1lKWXFhMWJ1Q3JpZmlFRFM2LUhQeFRocDlzdEgwZHd1RHFlZHB6QXNqN3BHU0ZoU2RHVm5HRzhqdzZOR2NJVFJQZHBJaVU0bFYzUEcxYV9NeEQyUlQtQjdRbF9SRkNNX3dpU3NPNUtsbjM1TWtxVUpIRkhrckRTNEYwVjVHYnFzN3RFTEgz?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 11:00:00 GMT",
+      "description": "Midwives can now administer measles vaccine; second child death reported The Post Star",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Staten Island has NYC’s lowest measles vaccination rate: See how your ZIP code compares - SILive.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQlNLdGVoMUQ5eDBIdmZwSDVLQjNHYS1xRjhxNjNubnZCUUdqbFA1R3kycklfUlFhckpuQUhzOUtIT01ydHg5Rl84MWpfREVGSWFUOHoxYS1vZkpiVThHSzNQWEdEdjdWNVFTdDctdDg2ZGNVMTBUUnlCMTNZT1pzajZjNEhaYlRBM1B1UnJpb280NXFzMFYzQU5adWtlLTZBR2ctNEtSaS1tdndNMWhkb3E3RWxNZktia0NxcGJadVY2THJ4?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 10:50:00 GMT",
+      "description": "Staten Island has NYC’s lowest measles vaccination rate: See how your ZIP code compares SILive.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Thailand seeks Oxford partnership to become global drug and vaccine discovery hub - Khaosod English",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX3d3TVpDMm1nMlZTYmFKU3BlOHZWZThfRHo5ekJZSkZaOGQyOWJnd1NwOVRiaHpwdlNGMk5kQlV5SlY1dGxrUnhJbGpfdEtLQ29BbDFDUkxhek5Ra3BOMlVQQXJHY29IXzNpUEwxQ0R1X2I2ZEtzVXdBaUkwVDhDTVV4bGZXSlFHM0hsSDQxX2Z4bGZ3VFUtMFBsdkc5V1FUSEg0eVRZcHJrWGZKWjRobnQzTHAtc1hFbXp6WGgyeVAtNnJSaWp5MUxoaVFQZ9IB0wFBVV95cUxQOFR1OWZ0dUZrNUExMTRQYUlpWXBMcWdBVHlpaWlIYW01YkZSUV9YbDVQd283VVNZSGFsYndKZkl5bENQNElOaktGNjYzdm9ZQzBhQkdhTDVVWUw2N1FyVlltRHFDNkR0VGxmVEk1YVBHZGZnQlJjWG9mTThoTWxHWXB2MjNsdTQ5cFZlM0NBSlJqY0cxakpQYnpncTduY3Q0NngxV1o0SGhlN3dtSnZobmZIN0xwUzdjTktCQUdDYmE3SklnNzA5QTV5dE5JcDRXMlBJ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 09:29:57 GMT",
+      "description": "Thailand seeks Oxford partnership to become global drug and vaccine discovery hub Khaosod English",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Connecticut vaccine coverage changes Jan. 1. What your insurance must cover - CT Insider",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMnNFZngyY3QzbXpZLVRzUnhocWxzWjJoNGhBT3BFUXJpd0hRUjRUM19VZHl3VlBaN1hqbG9tcUMxaU9JNUxMRUxvcF9uUFoyd21kaTRWTWFjSzlwYmlsVFR2aUNPOUYyNDVuRzF6T09fWUJ6THFqYVBnZ28wMzhzSXZyM25VcTVqLXkzU0lGVEpUTy1IYURhUg?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 09:05:31 GMT",
+      "description": "Connecticut vaccine coverage changes Jan. 1. What your insurance must cover CT Insider",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "New York expands measles vaccine access after Seneca County child dies: Where nine counties stand - Fingerlakes1.com",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVlSRGpwZ19xOEZobmRBQmM0X2FscjRQN3dJQ0Q2NndwbFhWVGEtMFE3dWJVNUd6UWFiQXhfdFk4c2J2SzFyUTJnWm1MdUlHc0xVdDdtaG5LUzRDZmhKYUVPZ2pOWnl0bVFPTVRiVlFRaGU3alhjNTJwNGpubW1YWlVYcW9GZ0tyU3JSLVpSM3BwV3hfSW0tT2Z1MmVLVjVGZS1MUFRmUUEtTm5qMzlod2pOZ1BjZFMzZ2RhXy1QQWQtaUxxaWZIc1ZkVzJZZ2FPZEtJ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 08:20:00 GMT",
+      "description": "New York expands measles vaccine access after Seneca County child dies: Where nine counties stand Fingerlakes1.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Iran’s Delayed Flu Vaccine Supply Leaves Schoolchildren Exposed as Government Response Falls Short - Iran News Update",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMFhTSkpObWpNWjhiNmF5SzM2Q3ZlRi0xZ1lFNGp1T2xNWG9XN1JXeElNSmhaaWZoTnVqNFM0cUxHblB6VFVQOEt3dXhxYmV1RFgwSXpLS0RNNXhZMDF1Wk1ybVdVckhoOGFCRi02dUNGaGdzRjlRejNablRVRXltYUw3NXp3QlBiWUJRQUFSc3RZYXJSd0ZOUlNPWlNRRG5ZRzlieW45WTVOT3JkQlA1anZXU1U5WGhXVV9kQzMybVpONUh5VDZGMm1kcHVzWnJBTk9GaNIB1AFBVV95cUxOMFhTSkpObWpNWjhiNmF5SzM2Q3ZlRi0xZ1lFNGp1T2xNWG9XN1JXeElNSmhaaWZoTnVqNFM0cUxHblB6VFVQOEt3dXhxYmV1RFgwSXpLS0RNNXhZMDF1Wk1ybVdVckhoOGFCRi02dUNGaGdzRjlRejNablRVRXltYUw3NXp3QlBiWUJRQUFSc3RZYXJSd0ZOUlNPWlNRRG5ZRzlieW45WTVOT3JkQlA1anZXU1U5WGhXVV9kQzMybVpONUh5VDZGMm1kcHVzWnJBTk9GaA?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 08:00:48 GMT",
+      "description": "Iran’s Delayed Flu Vaccine Supply Leaves Schoolchildren Exposed as Government Response Falls Short Iran News Update",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "flu",
+      "vaccineLabel": "Influenza (flu)",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Qualitative study finds COVID-19 vaccine doubts persisted among vaccinated Turkish-origin adults - Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeXoyS1c1eVl6UE95RnJnNXg5V0tPVVNyQkxuU1E1MUVsU1ZzY2dvdkZVTTAzVUZqTk91Uk9XOVdyZTl4ZEZjQlAzZ19kbm5GMlRfeTVPWE4yYjVhSjhfTTRCaUhla3JfMjdRbVF6RkdxQWM5Zmw2QzR1OWZqLWFnOXMtN3pqZmdaVHdJNVVZZlVmS2ZldXpYNm9PT3V5X2JRVUk3VlRkMjM2MlJtV2o4ZG5uNEdMWEF0M2J4T09B?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 07:39:24 GMT",
+      "description": "Qualitative study finds COVID-19 vaccine doubts persisted among vaccinated Turkish-origin adults Bioengineer.org",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "covid",
+      "vaccineLabel": "COVID-19",
+      "articleType": "research",
+      "articleLabel": "Research"
+    },
+    {
+      "title": "VT Science corner: Does the COVID vaccine work for kids? - Roanoke Times",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOS1zMHFqejVsRGtMUFZxRUxyVXJVMlUtZnVWZVJwY3BFUnBlWW4yQTZ2VThfaHpSZlV0UHM4QWJya3J4dnNyUER3dnpBandtb25SYVZtM2xfVHpaR1AtSnp2bzBtcERDazZEbHZIdlBpMFhBakNJRk05UzBWOHRoODlxa1p3d28yZW5BMA?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 07:00:00 GMT",
+      "description": "VT Science corner: Does the COVID vaccine work for kids? Roanoke Times",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "covid",
+      "vaccineLabel": "COVID-19",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Traditional leaders help reach Nigeria’s unvaccinated children - WHO | Regional Office for Africa",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTG9TV0p2MmtmLVZzeUxSTEEtOGp6SnRDRkM1V3g4MzVhZHZFOEllakJuaUdzX1BFQmlLaUtWbXVqQ2RXZ0VJYnhUTzM1MGhCVEJZY2pXa3duZm9IcUgzNmM3TkFQVGoxWFJrYUpvSGhoVWkzYXd2Wkx4cEx4TXdVWXVaanRmVnA3azVKMHBDMnV1STNvWUpERUM4d3NIYWNHRndOSDhpdkg1a21sb2c?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 04:45:21 GMT",
+      "description": "Traditional leaders help reach Nigeria’s unvaccinated children WHO | Regional Office for Africa",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
       "title": "Tunisia TB vaccine technology deal eyes African exports - DNE Africa",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LWjhudVVnQUc0VkpJOWF1bXRqV2xSTUpBRHdZeVVDNU5VZ2lJWW9IVlhlZnBMRmNfckZPRkxydVZuUHFKaHVsd2N3RlRIemZTY2JZUkZNRjhrWV96alFIV0lrUXQ5cGp0Mm50aXhPSQ?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 17:38:00 GMT",
+      "pubDate": "Sat, 05 Dec 2026 22:55:00 GMT",
       "description": "Tunisia TB vaccine technology deal eyes African exports DNE Africa",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Starting HPV vaccination at age 9 could help more children complete cancer-preventing vaccine series - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV3JHbmlKMWp5XzFpRXppTVY0S3F0dmNsaG9oblQtQjcyWUdXY3BjRGlpRk5lVFpvY3lkaDlnOG1mTDhQdlJEbkZFaXBJakp5b1VwZG50eFRoZFpVUGg3eWRNTHQxUTFUWHg1ck84Q1BhT1J6MmoyekpzMTJQZGhxeWJNTlR1QQ?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 22:00:04 GMT",
+      "description": "Starting HPV vaccination at age 9 could help more children complete cancer-preventing vaccine series Medical Xpress",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "hpv",
+      "vaccineLabel": "HPV",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Measles outbreak draws attention to W.Va. school vaccine policy - www.dominionpost.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVVCMkl3V1gzbEV4SkVmRF9idHZPRW03ZXUtVHhIYnpaemhuN1FKQXZVQWtvVndIU1V5YlJWazF4aHVZa2M5TjNlb0owUWxpT2FFQTZJUHlLYzFVNmt1NXJteXZkREZ6dnpkS2FrUUNweDVnYVBaRnZ1WTZEenNJeDY4VEQ2cVgwc3VkZXozLV9RR0V5Uk5Nekg3LXl2a0FvYzFIc2Z3?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 21:47:01 GMT",
+      "description": "Measles outbreak draws attention to W.Va. school vaccine policy www.dominionpost.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "A Survival Win for an Off-the-Shelf Cancer Vaccine and Why It Doesn't Settle the Personalization Debate - Oncodaily",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXUl9EVTVGMF9EM3FRNWVuNG1BZFFPZkV2U1BJa1dGVzd4WFhXc3l0YnVQLURkc1d0MVdLTmcyYlp4UkxIcjdZLVFZUDVpLURfbHZtcXVTR2I2LXVNZmFUZDcwWQ?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 21:25:12 GMT",
+      "description": "A Survival Win for an Off-the-Shelf Cancer Vaccine and Why It Doesn't Settle the Personalization Debate Oncodaily",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Griffin: Flu Shot After a Heart Attack Cuts 12-Month Death Risk 47% as U.S. Vaccine Uptake Stalls - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDNm5US25ual9lWVFIWVU1bk00XzFjbGNxMjFOVDh5V1BxcVJyWTRDeFZILWk0S0s0YXhTSTQtdFBOWE8zcUhFNmNNTU9RLUVnME5DN0RXRkVrekU?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 20:08:00 GMT",
+      "description": "Griffin: Flu Shot After a Heart Attack Cuts 12-Month Death Risk 47% as U.S. Vaccine Uptake Stalls BigGo Finance",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Protect access to vaccines - TAPinto",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWh5eVNqNklyS3d4RFhwd3hCZ083aW1sUEp2dFRkc1Nwc0NNVFEwUDlMclVDNVV1d2E4UWgyZ0dLV2h6X05GWUpfc0FqVWliRkRPX29GMWhKRWJONWhMd3RHdllwS2ZFUWxJSzk4WlFKX0h0VFRRUnhfbVdVa2gyZDUzdHI?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 16:26:37 GMT",
+      "description": "Protect access to vaccines TAPinto",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -110,10 +323,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "Vaccination push after flu hospital admissions - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa3ZTemxyY053cXFtRjJFbTJsb1A5RVoxMERwTlY3WE5TcFNiamlWUzJzUlIxbWdxWnNGTjNMaHpnSUtYOUlZOTJjckdDYkJ5XzM2UE03QnMtS3hqRUlRaDFUWXh2X005TW9FcDhoamxSN1dYWTZwdVFzVWViQ2JBYXdFcXRMRXdvTmNUUW1sb0ZLM0xZUHRIdERTNlQ5QQ?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 14:03:02 GMT",
-      "description": "Vaccination push after flu hospital admissions Yahoo",
+      "title": "Vaccination push after flu hospital admissions in Wolverhampton - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xa3JxdFZMbnhkR2tIX0oyZ1QzSFo3ai11RWdXNzdQLVBjMXNmZ1ZER0lMeEZ2YlVHdTRjRG9lWU1rTzdaenRCc0UzRWFoOS1yRXkyRGRDYjdUVUE?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 14:02:57 GMT",
+      "description": "Vaccination push after flu hospital admissions in Wolverhampton BBC",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -145,6 +358,19 @@
       "sourceLabel": "News",
       "vaccineKey": "meningococcal",
       "vaccineLabel": "Meningococcal",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Supreme Court Upholds Enforcement of Maine Vaccine Laws - EMJ",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzVCNm0tNnppTk9GRVZZS1dwQTBjLW5xc1VpX3B1cGpaVjVWMksyQ0V5TVo3eHhFNGxvVkVBSG85c2kySEVtWXo5cVVfRFEzLWIyUVZpeDZlVm5HdTlKeWtodjVjb3BFTU5WQ2VlUDFQNDVBX1ZyWUw4Z0ozdHk4QkxRN2dzWDR6SEYwaGlTZE9yMzdGQkpYa09CUVFXQ0Y1U3VVTnlsTXVfbS02TG41Y1c4QjA1QkZtV2hXek9B?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 13:01:12 GMT",
+      "description": "Supreme Court Upholds Enforcement of Maine Vaccine Laws EMJ",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -188,19 +414,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "Supreme Court denies religious exemption request to vaccine mandate for Maine student - WPDE",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMmxqN2NjOEcyOWRFQW1UZm5Bd1lpUDJiVTFzWlg3anRodmVrSlVLV19EYUoteHlYMnJNbmw5UUhTTFJBOUJNZlExWXNFZlVCcXFCWVllZHg3Sm8tX3V4WXBiczJybnpyd3ZPTlhwdElNRG9VVWNoaUVFYWhQT2s3bUNHTmNpOGt4ZHV5YTEzZzI1cnpXUDkyelUzWkJLZVBENFB1UEM1X1pQVGJ5YXJyRXM5eHRwZWV2RUNWSFpfM2tIWUZHb3JqMU12S19TbkZKdmV3MlRjZEZkczZicDBJaUd3NlJsUUtuVHZWcnRrTlQ1ckhhWXFCeTN5RFZmNldody12WTR1NXB6YTg?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 11:26:15 GMT",
-      "description": "Supreme Court denies religious exemption request to vaccine mandate for Maine student WPDE",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Pediatricians Urge Parents to Consider Early Measles Vaccine for Babies Before Holiday Travel: ‘Need for Zero-Dose Immunization is Becoming More Critical’ - Yahoo Health",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMENnZFUwa2NMR0otLUtRODVfdVpQZ1RIem9xYjFHWG1pRnZXQ0gzMmlhWTlraEM3eHR0UUxXWGlMZEVzS2wtMEd5U2lJSUxFUF9aVlRYRFFGb1JBUEtjRXM2RTdoOUxvVG9pR2FJZ245VEpYb2pIOGdNNFFNZDVrUTBJVloxdW9lYVZ6YVQtXzFRdlQ1ckFWNlRNWmdmVlk4MzhaNWVUMWxCOUNqR3pjYU5OQWl4aVdUU3gxOA?oc=5",
       "pubDate": "Sat, 05 Dec 2026 09:15:20 GMT",
@@ -214,10 +427,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "How Investors May Respond To Zoetis (ZTS) New Horse Lyme Vaccine - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemZWZkVpRUVJWUs4WnBGRkoxSkVadkNaNDNyNVRxek9RbmYyMHFKUXVuaE5Ibl9zYlhQNVBVaUpWRVdTVjVlWG0wVHhVV0wxSDBfM3F0ajhPNmlLZTJEYVhlaHM0dWlJMHVacVp0RVFNQ1N6QjQySWR5Wjg1Y1N6SExYOHNQbUI4MWNOTzg5SzI4OW5vR1MxUA?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 08:12:27 GMT",
-      "description": "How Investors May Respond To Zoetis (ZTS) New Horse Lyme Vaccine Yahoo Finance",
+      "title": "AKC English Bulldog puppies Vet health check. Vaccination up to - Tulsa World",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTk44Z3ZOc0NKdXFVdXBRdnJhYlRDTmtiUWx0YzUtMWRtYkJ4RGVHbDRmQk56UkZ3V3VlTVl3Snl0V3lLQy1hZ3ZZQXEyTjhLcXlPRVZHejh1SHhjM3RNT0FDbVJxMzhZNDlrZ1RtcUw1WmtrNjFJUUJSVVQ0eGNxTFpiUDFHS1hZZDlUeg?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 08:00:32 GMT",
+      "description": "AKC English Bulldog puppies Vet health check. Vaccination up to Tulsa World",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -229,7 +442,7 @@
     {
       "title": "Rhea County Animal Shelter hosts vaccination clinic following two confirmed rabies cases - WDEF",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWhYNXhmUGdDTWN6Z3NnX0o0NTdKWVlybXd2RmZmZldaTkR2Zl9YVU5HdmNvSmR0aVFZRzgtSG91X0lQeDNuSzJHYl90QWQ3WkNLc0hQU2xXdVl4S1JtaWdkVkt0bTVLUUJ4NlFBck1ZSUk3d2ppVlp4Tk93bF9HOXlkZmJzTWFCdjZHelhzMXBNLTZGaFAyRlMteGJJaHJLYkJ4bjhxOURtVGxsLUNz?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 06:17:29 GMT",
+      "pubDate": "Sat, 05 Dec 2026 05:55:57 GMT",
       "description": "Rhea County Animal Shelter hosts vaccination clinic following two confirmed rabies cases WDEF",
       "source": "news.google.com",
       "sourceType": "news",
@@ -266,23 +479,23 @@
       "articleLabel": "News"
     },
     {
-      "title": "New bird flu cases appear in dairy herds as state ag, vet officials seek vaccine urgency - The Highland County Press",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWGkzYmlPWFZRYVItajFuTFI3Y29MTU9Wa3gzaHRDcFhVTmRfMmhuQ3EtaWIyaFNyS0hqMVdRbkJQUnpBblZlNmhramd6czA3TndXWmpjakhPOFRHd0NtcEIzOVdZTXNYa2g1MGw2eThPeUFmTEJ0b0hnUlg0TVBwS1ZYS29HR0ZiSkRwQzd3OGxsVGluZWgzMXhHUF9rY1VsbW9EWHVkeFMwSDhjWUpXTTlMOA?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 03:31:05 GMT",
-      "description": "New bird flu cases appear in dairy herds as state ag, vet officials seek vaccine urgency The Highland County Press",
+      "title": "Ongoing Measles Transmission in the United States: Guidance on Prevention, Case Identification, and Reporting - Centers for Disease Control and Prevention | CDC (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wbGo3cFJsRm0yWXhqMFU5UHlEWFdtdHBfUnNxaThEZmp5V1JjOGppelFFZHFJU0dNLTVaZnFoMm1ubTR5SWZHb0F1RDdmOWRKazN5aUVsaksyQ0RMUXc?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 04:00:08 GMT",
+      "description": "Ongoing Measles Transmission in the United States: Guidance on Prevention, Case Identification, and Reporting Centers for Disease Control and Prevention | CDC (.gov)",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
       "articleType": "news",
       "articleLabel": "News"
     },
     {
-      "title": "CDC Now Recommends Yellow Fever Vaccine for Venezuela’s La Guaira After Local Cases - Travelers Today",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZHhYNDlyY1JpaW01ZkhvM2I0Z0Y0RGtDNEZsU3VqMW40Z1dmWG5DcWFhRXhMNVUyd3NVVzl6LWhBTHI1T0J3NElCZkxXOXR1enJfQmFCSUFjOVI4Y1pxTXVEcnktUTFpWFJvNGRYRWpGYk5FdkUtWjJZUjE1M1VuRXFRVWlsVVg1bURGWkxDRHpzUTlpMGFqUDNoQlpUMGVGRjBCWXVlWXNjSXNsb05XQUh1T1NkY0R4RUFKZXVTSzV0blJWUGlGNS1COVBCTk1GOTRv?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 03:01:39 GMT",
-      "description": "CDC Now Recommends Yellow Fever Vaccine for Venezuela’s La Guaira After Local Cases Travelers Today",
+      "title": "New bird flu cases appear in dairy herds as state ag, vet officials seek vaccine urgency - The Highland County Press",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWGkzYmlPWFZRYVItajFuTFI3Y29MTU9Wa3gzaHRDcFhVTmRfMmhuQ3EtaWIyaFNyS0hqMVdRbkJQUnpBblZlNmhramd6czA3TndXWmpjakhPOFRHd0NtcEIzOVdZTXNYa2g1MGw2eThPeUFmTEJ0b0hnUlg0TVBwS1ZYS29HR0ZiSkRwQzd3OGxsVGluZWgzMXhHUF9rY1VsbW9EWHVkeFMwSDhjWUpXTTlMOA?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 03:31:05 GMT",
+      "description": "New bird flu cases appear in dairy herds as state ag, vet officials seek vaccine urgency The Highland County Press",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -327,6 +540,19 @@
       "sourceLabel": "News",
       "vaccineKey": "general",
       "vaccineLabel": "General / multiple vaccines",
+      "articleType": "research",
+      "articleLabel": "Research"
+    },
+    {
+      "title": "GeoVax raises $5.92M to fund Phase 3 mpox vaccine trial - Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1dhVktKREJaclBoM0g2NnFqTFRfa3ByektzWG93VmF6LUpMS04wZG5sdXpmVkdJa19xRXc2VXZVODJ6b1BRZXN3eC1mY1dETFBhREtjTjBqZGhuWk1VY2tuOTBzbk1jWk50cWxaNWpabHljczQ4MjgwWENFdnRnLWhyMnRDNmlRS09ZTmdVaXRyQQ?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 22:22:11 GMT",
+      "description": "GeoVax raises $5.92M to fund Phase 3 mpox vaccine trial Dealroom",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "mpox",
+      "vaccineLabel": "Mpox",
       "articleType": "research",
       "articleLabel": "Research"
     },
@@ -396,10 +622,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "Florida Health Update: HIV/AIDS, Amendment 3, ACA enrollment, vaccine mandates - WUSF",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTUowRTlqOXBjUEJwZkU5QV80bDRjQTlVcHpvOTdaWlJaeURpM1MwdUV3RWJyTzlwVWw1UFlpQWkyekRrOG85ckI1eWllU2NDTkJxNnNZeFo5RUFENU80UmFiZVVGSi1CTlZDSzk1LXU2WkJoNWhEVHhvLUZnaWJDTHpsS3lZa3Y2eG8yLWFHTnhtM2YtYzgyX1JuYTVMQmNMd2JGZ0ZBal9DaVdTa0RSU1lhVEFCNk5CYUpCU1VvN0Q5ZjZk?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 21:10:00 GMT",
-      "description": "Florida Health Update: HIV/AIDS, Amendment 3, ACA enrollment, vaccine mandates WUSF",
+      "title": "Supreme Court denies Turner man’s request for injunction against Maine’s school vaccine requirements - WABI",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUVl4Sno5ZTFtVlM2T0h4akpfYVlFR0FfOUxRSXhHZ3o2VnlaM0tyWkE5ZGJpNTNCU256STI2UDNUZmtwTllhYXdnemp0U0pnb3JaQTd1TFVtOC1aN3VNNFJBZWROU1BNRVQ3Z2M2RmhJeHAwQ3Y5TnktcHZTWHFlSFdIZVlRcW1KaUlTcFNYcHFGYkh0bjVNa3J6VWd5TmVkVlN1enBYYno5c1FFWndqeFVwWHh1cXFxRTIycWtKSTZSU3VGTF9PcDlacEg?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 20:58:00 GMT",
+      "description": "Supreme Court denies Turner man’s request for injunction against Maine’s school vaccine requirements WABI",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -422,10 +648,23 @@
       "articleLabel": "Research"
     },
     {
-      "title": "Johns Hopkins KRAS Vaccine Shrinks Precancer Lesions in Patients With Pancreatic Cancer Risk - GenomeWeb",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeGtzRVJ2LUowSi01aDR6ajAydnZETFlzcjIwYk9wbm5PYTZWRHdtRFIwQU5uc3JoVld0Q3p4SjRMM3dCbnE3YW1vOVNLLXFrN0N6R1VJZEZySlFfQ2NvbFBfd1UzeVZfQnVDREVPV2sxMUhiUHRRamhzMmFGb1gzTW1vMGVwdUFLc3hKZHAyby1wc0R4eWJhOFpTVTdsN19CYlJF?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 20:20:00 GMT",
-      "description": "Johns Hopkins KRAS Vaccine Shrinks Precancer Lesions in Patients With Pancreatic Cancer Risk GenomeWeb",
+      "title": "New COVID variant Perijove spreading in NC. Symptoms, vaccine details - The Asheville Citizen Times",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX0QzZnVuaHRuQ0dHemVkN3kxRlI5cFZ3Y3RmTm1qYnFmQ2NlVW1CWUFabmYzUVMwSXVlWi1PZm4tU1ByUklJejZfSUpnejBCU2RobDM4NFhFZFgta3lmcXV2Zm5VOUdZY3Y5dk1BbVViX2xnN3JqQW1qUzRFZjJkX2pNN1gzbE4xYkh0NWo5RFpBejd3ZHRTcERURXdEUmdSSVZYeFl1aThZOFUxRjRfS3hlYzBuQ3ZyNkxmQnhHNHA?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 20:28:00 GMT",
+      "description": "New COVID variant Perijove spreading in NC. Symptoms, vaccine details The Asheville Citizen Times",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "covid",
+      "vaccineLabel": "COVID-19",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements - The Oakland Press",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWUpJTHNPbjFwRC05QzN3TC03NGJ2NEJKZm1qYk1McW9jd2Qyc2tIdGhXUjlVclBfc18xakpTbHV2ZnM1OS1HOGRLaVYwSUVha0pBam4xa0VuS1JuRTdCRU5RaE9jc2xuRXpTT3BaRWNwLXZGQ2dnOTlUNFJjTUpzeWxXZmVZQjJlWi1Ea1ZaZ3dUd3NVRVUtSkdoT3JZbEV5UjAzSE4zTnB0WlI2NF9WZHdkX1JBZEN4RzJpWGV4dHZ1VXdfcnB0ZkhyQWtnTEdDOVVIYW1qN2xiczQ?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 19:52:20 GMT",
+      "description": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements The Oakland Press",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -474,23 +713,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "5 takeaways from Ohio’s multiyear decline in childhood flu vaccination - Cleveland.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1VySThRRzRqVXRZMkpvU1dYbDliMXFMT0ZNeTlQaU80NlJQblZHRGVBWGk5cDJqczJUTjBZX3BMQVFuR1d0Zm9DZ3RFWlBzRV9nNW16TDNFcU4zcl90dll0RzUxdUxnUDBhZXd1blVTV2h1SGFpelNua1Rpa1VIMV9ibWM2UlQwMXlidjZiOXh0V1dkREVVZDN3SWR4Qk52emJBYjBhZ2JKbXYzd2w5VmVsNk8?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 19:00:00 GMT",
-      "description": "5 takeaways from Ohio’s multiyear decline in childhood flu vaccination Cleveland.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements - PBS",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOHFhMkVjUms1bXRUdWpmMzd6OFkyM215NkxSTFZxaWFUaktxTEp3UVpKQklNNjFRUTFLMFhVa0RYZ3VwbGlrakNzV0FLX1dNT3VJejBURGd3TzhoVVlGbkpDcjlKdXZhaGdzak5XVGtTaS1GYmd2TDlHU2JzLUxmRGZhY1NjczhBcUdjaVJvdzloZHFVLVhfSl83MU4wN1pCOXVhajYzakJ5cXFXbm9pTm1Vd0Q0ck1TTUgwT192eFlqNWZqNFHSAcsBQVVfeXFMTXdPTzV0YTExc1l2TXBEakdqeWVYNVFibTFzQjRRR3ZWd2lDdHJvR2o5SUhsR2VoZDk0VktlQklDNjRnQUpYN21ZOGEzMTByaDZTaExUOFZGNDBieFEwaTVhUjZXY2NjMFl2RXoyU1VKNG9OcHJLS1cyU1pUcUtxbmNvX251amRzNWtnWTJXY3lSeFdPTjBhUnNOYjBncG5TWHFVSl9uRlAtMDNsSVMzOW5UdmZudVppQnFNNGFVSXhCV3BUaGYzZEstejQ?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 18:52:56 GMT",
-      "description": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements PBS",
+      "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements - STAT",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1hOUDB6MTA3eXh4c2dYQmtaLVNhbGk0RS1fUVRILXVFS1JfdVZ2OFhNVWwtLVhyc3RnSDJselhWVURZQUFkSVprbDhDTW90aktDa0FUcWMxLV9PbnkySFRXWE1OT0YySG4ydjJOdzJBaVRHRlRKQVNOdlFwc2pQNThBWEU2V3VUdjhhNy1hVzFhSklrSnB2YmtyRFBsd0djdlNYZFlLc2ctQXJiSFlN?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 19:00:12 GMT",
+      "description": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements STAT",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -526,10 +752,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "Vaccine Hesitancy Drops, But Remains High Due to GOP Anti-Vaxxers - Truthout",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTd0dnhTX0tEbGhUU2M1cjE4NDl5VFRwN0dXcTZqUTZMaDEwSkpJSFhFU0Q3UktKVHpHRmRNdF85RGdNR0NlSFpoOVlkUVhELTlIV3lUN0Etc3JGQXd4Z0s0ZVkzYmVqS0ViV0JUaHRXZ0J2YUN6SlVkcFhVWUdadTFTWlR5ZUdKd2RiUzRjeDdzejRvRFNFR0xvRQ?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 18:30:52 GMT",
-      "description": "Vaccine Hesitancy Drops, But Remains High Due to GOP Anti-Vaxxers Truthout",
+      "title": "Supreme Court denies religious exemption request to vaccine mandate for Maine student - National News Desk",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOYzVuUnVRSVI0QlVpU3BsR20xX0FsNEd2R2gzcmlhajZYTG9FSGM5VmZUbjh0Ri0wa3FLdlU3S1pGSW5IUnc1bFllRHo1dk93akNBRDkwcmtmbXlNZGJid2k3aERuckg5MzFoVE0zSUdaelJhN0JrU2VyU3BLOEdINkdjbWtBQ1lwRDNTOHBlbWxpcHR4M0IzV0lKODhpQi1lSUlBQXU2ZmVaellPWHJyV01QcUZsX2F2cl93eEU4aHRUaE1tNTRqaGFxNmVZNE5MOE9OZTJZVlBvWV9LMXUwVHUzaG9FaXozWWR1VHg0TWYwMWFDNlNkQkd4LW5KTTVNcG1ULXNBRWNiNXdtdHV6MnMwMDRPVTlsbWdjREZXczI?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 18:01:38 GMT",
+      "description": "Supreme Court denies religious exemption request to vaccine mandate for Maine student National News Desk",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -539,17 +765,17 @@
       "articleLabel": "News"
     },
     {
-      "title": "Zoetis announces first-of-its-kind Lyme disease vaccine for horses - Michigan Farm News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHpGTmNhTFJrUTVqMHhKemdNWW9pd3RxUlpjYjUycUZSRGJzdWM2a0FENUNWQ1FZNThQSFVIMU9ST2V2Q3hpQ0kyaHBJcjdMWGhTYVdfSW5MRktuV0hZU1hPN003dFpGdDFyYUdIcWdXUDhRZ3pvR0pZYU90aFdDa0dEVVpNWFJrdXkwTXVaTlJBTHlzcDBiSjR4aDlleU5TSXB3dkEwUlQwNTgtWkE?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 17:00:54 GMT",
-      "description": "Zoetis announces first-of-its-kind Lyme disease vaccine for horses Michigan Farm News",
+      "title": "Anixa Biosciences (ANIX) To Discuss Breast Cancer Vaccine Trial On CNBC And Bloomberg TV - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZFpmTE5ZTWpuRW0yeW5LZThPZUZrX01JSGt1YTFrR05MT0lhdWh5WjNCR1dwdDVZU05wakFBU2oyZ2RHQy05cDNtR0tFSU4zRnVhZGN0RloxbG5YMHc1Y2NyVGpkSnBRNTlfbzVzamdScDdGcmN3ZVpKcmw1Nm1wYlJsTU5BVFpKTEZEWHZMWjdiQy1ONzhXSDBQOFk1bjl2cDREMjlnakhrdTBnX1Rwcm53?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 17:53:00 GMT",
+      "description": "Anixa Biosciences (ANIX) To Discuss Breast Cancer Vaccine Trial On CNBC And Bloomberg TV Nasdaq",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
       "vaccineKey": "general",
       "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
+      "articleType": "research",
+      "articleLabel": "Research"
     },
     {
       "title": "Measles cases hit over 300 statewide, Hochul expands measles vaccination in NY - WRGB",
@@ -565,23 +791,23 @@
       "articleLabel": "News"
     },
     {
-      "title": "Two, 3-Dose PCV Schedules Equal in Long-Term Pneumococcal Control - Drug Topics",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNno4NERYWFYxejVvcU9WbjZhY2F4dldmVThBeHdMS25HbVFXWTZtX3lsdnlyb1B5VzFtUzIwaW1YZHdmMzN1Sl9kZVFZcUFCWTlZUEhSZmtId3lUV3Z0Z1dEWm5pTEF5NFZvLVN5SmZnV0F1OEpxSkR2eGNJR01IejdZU0FLNklYN09fdkJR?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 16:35:40 GMT",
-      "description": "Two, 3-Dose PCV Schedules Equal in Long-Term Pneumococcal Control Drug Topics",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "pneumococcal",
-      "vaccineLabel": "Pneumococcal",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements - Bozeman Daily Chronicle",
       "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQN0FmdVU1WGs3NUVHck1MQy13YWEtZDVuX05VeDJxcFd3YmtLVmJuem1uT1FCWlBvemVSbTZad2RLN0h2TklaRnNxUnRWWDUtX3Q4NFh4ejA0a3BqeUJwallmRW1iMjN1SnFzaGxFYkZQSFBQaEFpc3VTMGpsTDlyRXQtczB6ZWxiQ0dYcFRvbklWUTM5Y0tIQldQMDE2Z1FEb0xRcGowWnc4OEtGMTlvUHgwcXhIdnJteFZZbXp4dnFod2ZuNEtyNXZOMWZUQ2xFZzM4dEE5VExWOUJEd2FpeVYtZkZvVTRFZ0tORUREbkhucl9OODM1eEZzLXgyb2xTaXRCcWdaczdZcDI4al9CU0dMY1B5Sy1sNWlPc2oxazBIVmpEN1JkbQ?oc=5",
       "pubDate": "Fri, 04 Dec 2026 16:30:43 GMT",
       "description": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements Bozeman Daily Chronicle",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements - WVNS",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONnYyUExHZmdKTG9KSHpXVG1wY041X0pmaFFLWk9mVUtjR3dITkdBM21tMWFvNUUzdGpKRE81UnJZdDZnUVhIYkg3a256RnEyNUFMbF9qZ1E4UzVlT0h0eUpRNS1HZEFVaVlRTjcxeVdXaFUybXMyUFk4TXhCNDF0LU9iOWNWZmFwVmNVeXF2d2tsYXhGcUtjYktjMGtOQkl2anFrU3pQVTFUWV9EV0NQbFFRUWhocEF6a0FkN0Ztdk1XeWF3Y1BnLWVYaWV0QUR1QTVTbmcwTU5OZFdVX3fSAeMBQVVfeXFMUHFtb1kzbWFXc3I1bVlFWUY1SzNYejJReVNKZ0JYVFlsa0lnbEppRWpzN2ZKYThXaFo1NDcxR1BnWkhCWmlNam9aRlZqMjlaXzJUY3VrMmNmOXpaQ21LQnlJLXFQajg0cFdkdno4UVB5QkF4Tk51Yjc5Wkl6MG1CWGtYOWtXTGZtczRIT0llWmxFZ3dEblZ1TnEwb2pSVnkxbloyVlFMQVlWYTFrU3pIQ1BxNUtDckxCYld5emtkcnJ1WjJ0WGpvcjdTc2g1R1RZNzdCYXgyLUwyUVZYV2tWQk9HLUE?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 16:30:43 GMT",
+      "description": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements WVNS",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -617,10 +843,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "Vaccination's growing role in colibacillosis control - WATTPoultry.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb05laW5XR1ltX2JaaWh4aVcxMHVNeVdEckhvNEJybDZTYWlpLWsxZGNDam5GNDhxWGQtVzZCbW9IcGVISXhMZTRRZkhzdDUwaTJGUHRDVWlVcER3ZlIxcVF6YUpYZTJuX3FHWHBvc19jWHdncnJYNnZyQ0p4RF9tVDY4VXZmYnptWW41T2w2dmVIa251MjdRbk93NnhfaW9qcjV1UFZjNUhCVU9zdV81QXJrTlFvLV9qMHBVaUp2VXEydThnMXc?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 16:16:06 GMT",
-      "description": "Vaccination's growing role in colibacillosis control WATTPoultry.com",
+      "title": "U.S. Supreme Court Leaves Maine School Vaccine Law in Place in Turner Religious Exemption Case - The Maine Wire",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTGxfTXhNRTdJYWhSeUw5TTlUcE81SmpYU3RfaExjUmhuU3pmeEpnMXJUUlhod3VGRi1hX1Zha3VKLWE5OVZrNVJsNWp2bGFaUE5HRDRtSXdBQzJhd3pTX3ZvOUdIN0ZvSFVxX3NoU1pSMXFRclUxMFpyS0FPdXNKRXphWXJLREJ6R1Awdm03eDJDUEtnRmxHc3ZoUTJuellOWDlYVkVPTUN2STNkZ0hvaHJZVmlqT3RZakhHS2dvMURCUTlNRERFVVRodw?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 16:02:10 GMT",
+      "description": "U.S. Supreme Court Leaves Maine School Vaccine Law in Place in Turner Religious Exemption Case The Maine Wire",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -630,10 +856,49 @@
       "articleLabel": "News"
     },
     {
+      "title": "Supreme Court turns down Maine eighth grader’s vaccine exemption bid - Washington Examiner",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTEyclBrSkVMVXJNMWdPc1h4UjZOTzRmX3hhWU11bTlaTVdBWUt3NXRkMnJvYzZ5LXZVOHQ1bzFQY0NMdXA0QjgtNVRJWUE5T290VlhoUEw3NXlRTnFBd0FNU0czdUZIcGxsU1lmTlhYcGZYbUpqS0h5SkVfc0U3aUl3MkVPT2dGbXdEYWdZUjc4R09uaGFwek5HRHFpTFR6dkE?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 15:46:24 GMT",
+      "description": "Supreme Court turns down Maine eighth grader’s vaccine exemption bid Washington Examiner",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Anixa Biosciences Interview with Breast Cancer Vaccine Clinical Trial Patients to Air Nationally on the RedChip Small Stocks, Big Money Show on CNBC and Bloomberg TV - Investing News Network",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQTTlaQkhqdGFOM0hiaU1qbmdla2o5ZzFmUmtTN2VXSVdUNktJR3A1dkpkMk4zb1RhRHZzM3EwUVBMOVpfLTlHR0Z4bUpPc3RrNlFVWko2ZDI1bmI4elc1emZDeTY0d0U1RnhiR1F6ZGNCWFJKYndVYm9qS25aWkd5TzlVVVo0YzNrVW8tYWJ3RjBwTFNKeDF1d3RhU3FjMS1WeDFtb242bGJTS19Ba19lX2dsT3F0ZFdsYnVyM1U4TndfRWlCNmxkYWxsNGxtdkRoYmQwV1YyN0dnVENlM0t5WGpWR0dNampFOHZna0pLUDVoQldDQlN2ZUU5eXc4c1ZlUE1qZmY1ZWpfdFBnU1l4SWctQVBfVmh1RjR3?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 15:41:29 GMT",
+      "description": "Anixa Biosciences Interview with Breast Cancer Vaccine Clinical Trial Patients to Air Nationally on the RedChip Small Stocks, Big Money Show on CNBC and Bloomberg TV Investing News Network",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "research",
+      "articleLabel": "Research"
+    },
+    {
       "title": "The States Where Parents Can’t Claim Religious Vaccine Exemptions - Newsweek",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbFR6OVZ0VUUtYi1tTDJmNVJ6RmR5Z3hOWUc4cW1QQ0xEc3kwUXUzQXBnY0lDMWtuOVVMenNPaGZkcm9vbHp3dUk0NWZCM1BjWDBnakJjTGsxNUFqY1NvUTJBZjlZZWlfbl9aZnJJZHR1ZWRKUVZ2Q2NtWjZib3UyZ3UtYUVhZzlsRDVFaXMyeVRvZw?oc=5",
       "pubDate": "Fri, 04 Dec 2026 15:20:00 GMT",
       "description": "The States Where Parents Can’t Claim Religious Vaccine Exemptions Newsweek",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Supreme Court declines case challenging Maine's school vaccine requirement - WFAA",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaE5qWExweXdzbHg4aEdLbVlVN0NDYUktNERmVnpCME8tc0EwX3M5eWE0eEotcUw2OEFtWFg3bTNET1V6eENNdE1KTjdKeXhRVVp1MC1ZMDBMd2VELTFxM1dhdDFibUtUWFJXejJTZUNRell4M1NSTWhxY2FIekIteWdxOFpId0pjbU5LZmhnbXI2aUd4d2U0ZmI5LXo4RnRpTFU5QnBGMHZJZUZzd3lwWnp6dzJSNzVmLUEzd2g5QU9NQ1hvelloR2k5Um02bHc2emhHYm5LQXR5UQ?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 14:46:30 GMT",
+      "description": "Supreme Court declines case challenging Maine's school vaccine requirement WFAA",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -656,28 +921,15 @@
       "articleLabel": "Research"
     },
     {
-      "title": "Mobile vaccination teams lead the charge against tetanus in rural Nigeria - Gavi, the Vaccine Alliance",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUpKSUYzMll1cDNfOXRVc0RNWTZjSnhvaER1WHFyNlBfN1dNQjk4Mk5MdWptcDAwZENGQkQ3T0VDQzR2VTdrR3FDNGZqS0N6Ql9yNHZZVGNzd2h4OGhhQ1ZRR0xzdDFfc1E1VHBuVmJ6LV9tRXpnNG81ODdhS2dhNFV6NDEzSTU5SzJLSUpfREFTeGxiT2lMNTVQM0FvQ3RLTFE?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 14:03:30 GMT",
-      "description": "Mobile vaccination teams lead the charge against tetanus in rural Nigeria Gavi, the Vaccine Alliance",
+      "title": "RFK Jr. to face Democratic probes on measles, donors, vaccine policy - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHcUxWQ1BWMU1BQzltRjZDMGpIUVJkWmlBVDlNcm5NcWN6OFpLYmlkVnlZZlNJcFF6Y24xTGtVbXRkOWYxOWVQUUVYWUc1OEpaWkxHLTdad2tveXVDWVNWZ0k2dDROLS1Sa1R2b0t5S0U1RXVkT0RmX2Z30gF_QVVfeXFMTjd0UlNXdXpjUnM0blI0LTBJQll1b1UyVlFhWDg5WTl0TmdnOWx4Q081UFVVcjd0azZvempMMDVUMUJaSlBCWXFnQ1FEdXVMMVFDQUpnX2I0VTIwakpwM1kwNFM0WENtUjhOMEVTNks3eDRrRlhfYVJPWnFjemVlZw?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 11:15:57 GMT",
+      "description": "RFK Jr. to face Democratic probes on measles, donors, vaccine policy The Hill",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Biotech company touts potential COVID vaccine alternative - Axios",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHRTZHhpUXRlTVhyRGMxMURCT1VERkh3NkgxbWdJMlNkSGpPcE9mdC1fSFV3RWI4Zmcta0c3Y0tnMTNZOGxhVUg1R1pRZVUydDVPaVF5dmJfUmdWd3g0T21XVXREckdPZVVoZnRtcU9CbjdhNEphTmFObUozTUstbw?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 07:03:51 GMT",
-      "description": "Biotech company touts potential COVID vaccine alternative Axios",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "covid",
-      "vaccineLabel": "COVID-19",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -721,10 +973,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "Caregiver Vaccine Hesitancy Drives Low Immunization in Pediatric Rheumatic Disease - Infectious Disease Advisor",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN0g2Yno3OXdpTDdCWTRXMUZBZ01GcEg4X3RUdF9oZy1odHNBRmxHRVlENXlkb0tQc3JneVpvYVJSTEJuLVdOS0VRTTZqNkhPUjlQUzZIM01DSUtQQU5ZZnBjZnYxQlZqc3NWbkc3MTh5Mm1EYmlRb1BhSEJQMnFSR2VVZ2RkX0FaU1ZlbUFST1NsSkdwaDgxMjR4MUhvVFFBX2s4TXNNNW1zNlRST2doMlJoM3ZzZTdST1B0ZUtrY3FMVTVWLVgtQQ?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 05:00:00 GMT",
-      "description": "Caregiver Vaccine Hesitancy Drives Low Immunization in Pediatric Rheumatic Disease Infectious Disease Advisor",
+      "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola - News-Press NOW",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYWVKcy15N1gtajFqOUVjRGVRLUh0RndualJEUG1fbWhvLWhtWmx6YXpnc2lXOXJaelZJRWFfZGloOHJiYXRSYTc3QmY0bWsxVEd6SU9zWlVvcC1telBQRkpMUUNNRE5uYzdRMVdtZ2NQYkZIdTJ6amxiYTBaeWN2Vm5lbEhMTUE4WjhOSDdoeEY0NUxlWk1Fb3MwUjhNYVJCVk53TFZIUG5kNHRXcUZCR3Fzd0ZmSE52RExRS0I5MWFwVXAxeGJkOHBIaEZYdTBjUUpKcXJ4R1hycXk0Z2xJNHdtakk?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 00:58:00 GMT",
+      "description": "A new vaccine being tested in Congo aims to halt the spread of Ebola News-Press NOW",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -786,19 +1038,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "Cancer Vaccine Research Advances - Memorial Sloan Kettering Cancer Center",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT2h1SlBoTmdha3BLLW1vU0prVEczZHhxS3FSbXlVTUtxZ2JhRTlGdDhaZktPSnNycGJJVHJQSkZMZDdNRng1M05jZnJuY2EwTkJhSHpyOGk2Y0FoZmozd2xjZlVIX3l1M0pxcGVENUliTm96bkE4ZGpfQWExTnFzRTBCQXpnSkpFN1JIN1BuTElQdWxHd1V2X2U2OFNYdVgtc3FjMGFDRHpOQQ?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 21:26:39 GMT",
-      "description": "Cancer Vaccine Research Advances Memorial Sloan Kettering Cancer Center",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "research",
-      "articleLabel": "Research"
-    },
-    {
       "title": "Supreme Court rejects another religious challenge to vaccine mandates - USA Today",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbG1vT3Awd2JRWmJLRG9ycHBOT0NYZENfb25uTGZwMHlUX1dEWkZZR01Kbi1fbzM4R195V184Z29nZmRWZ1BmSlZEYVpXTDU2Wkw0Q29hcFZvWjg1Q0JOeW9sbzhkZjNMdWRIMVdkMlFJekZWTnI2WXVQUkpkUHJqdHcya0g4VDRqMWJWSTRkRGtoTVZJdmRIZl94c2kwYmNvaFZ5TXJDT2pISDJOWTdNcnZmM1JUZHVucVVPanFR?oc=5",
       "pubDate": "Thu, 03 Dec 2026 21:26:00 GMT",
@@ -825,6 +1064,32 @@
       "articleLabel": "News"
     },
     {
+      "title": "Biotech company touts potential COVID vaccine alternative - Axios",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHRTZHhpUXRlTVhyRGMxMURCT1VERkh3NkgxbWdJMlNkSGpPcE9mdC1fSFV3RWI4Zmcta0c3Y0tnMTNZOGxhVUg1R1pRZVUydDVPaVF5dmJfUmdWd3g0T21XVXREckdPZVVoZnRtcU9CbjdhNEphTmFObUozTUstbw?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 19:09:51 GMT",
+      "description": "Biotech company touts potential COVID vaccine alternative Axios",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "covid",
+      "vaccineLabel": "COVID-19",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Moderna Prepares Cancer Therapy Filing With Merck as Vaccine Growth Outlook Rises - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbGNrWE8yeGoxNGNNVENnR0JZOE55bWVjRUNZZ0VkZ09DOWlYeFBPdVVuR2djSEpxaFh0OWp2b3pDalNNWTQ5RnQtZTc0a3BjM0wzdHFaODV2X3ZZbzl1MmtEbmQtMEN0X3pCTmJjTDJDZFIxT1FzdnFINURLcGtNaUtVOGxtaFZrRHZ1dHRXankwMWtoOER5aHFrNV80ZlAyM2RNRHJUVDQ?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 16:16:00 GMT",
+      "description": "Moderna Prepares Cancer Therapy Filing With Merck as Vaccine Growth Outlook Rises Nasdaq",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
       "title": "As Florida Moves to Drop 4 School Vaccine Requirements, Provider Groups are Challenging State's Plan - Contagion Live",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNazM3WUJ0VWczVkJuejY5VHZDQTA3LUk0cWdkWk5YcVNtT2l2LWVtM1pfaU5FcTliS1JGbHQ0NTZkakJEV1BldExBd0JlaE1yUHc3bldfaVd2a0NIWGsybU5vbHJPTmY0RXpOT08wNW9KZzlfT08xV2RGSVJyejF4VU5IOHNMODlVR0FESjlHOXhhakUwMjZVWWFzOU1OU3JvRHJrcnVYY20?oc=5",
       "pubDate": "Thu, 03 Dec 2026 14:55:51 GMT",
@@ -836,19 +1101,6 @@
       "vaccineLabel": "General / multiple vaccines",
       "articleType": "news",
       "articleLabel": "News"
-    },
-    {
-      "title": "GSK begins trial to test if shingles vaccine cuts risk of heart attack and stroke - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMnRKR3g1b0NKSmJwd2hhbUNiNjYySEd3cERiREMwWkRwQzF0RDBkSHlnSEllbzVKX05tWTY2ODFyOU4tWUpnamJZR2dmN1JCc2FIX0xmQnMwU1RXNUNRRTlYdU9kSjRGel81N290alRGalpEMUE3NHVmNWxJZThielowMDhBM01SM0VqZ2J4eExkYzdVZnNkcGxVZ2tLWXpEQ01NODBmTGR5enR4WWcySHdRRTFZOXdVLVdvcE9EVmY0SEg0Ul9uRzhiZzdibHRnRGlYYl9qdUdoalE?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 14:49:44 GMT",
-      "description": "GSK begins trial to test if shingles vaccine cuts risk of heart attack and stroke Reuters",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "shingles",
-      "vaccineLabel": "Shingles",
-      "articleType": "research",
-      "articleLabel": "Research"
     },
     {
       "title": "New Ebola vaccine now being tested in DRC: Is it a silver bullet? - Al Jazeera",
@@ -873,19 +1125,6 @@
       "sourceLabel": "News",
       "vaccineKey": "general",
       "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "As measles cases and deaths grow across Wisconsin, doctors urge vaccination - WPR",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSktxY3otR3hoMG0wMUxNdkRwOE1STXJKck9VYWtvbVlLdnRudVFwLVRmWS1WS3ZzYzZCTDlTN1ZRTUJjMUxjSzdIY0RjRHE0eDZmNThTSjNDTW9MNHFSRmFQTFFKTE8wZnRzaXhrSFJIOFJPWDhJaTI5SWhIUlpwTVhzbTJsVjhOODhSVy1iZFFHWXE2OVhB?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 21:14:08 GMT",
-      "description": "As measles cases and deaths grow across Wisconsin, doctors urge vaccination WPR",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
       "articleType": "news",
       "articleLabel": "News"
     },
