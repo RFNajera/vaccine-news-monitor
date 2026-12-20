@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20T13:04:45.454Z",
-  "itemCount": 84,
+  "updatedAt": "2026-12-20T20:06:23.274Z",
+  "itemCount": 79,
   "groups": [
     {
       "key": "covid",
       "label": "COVID-19",
-      "count": 4
+      "count": 5
     },
     {
       "key": "flu",
       "label": "Influenza (flu)",
-      "count": 3
+      "count": 2
     },
     {
       "key": "measles_mmr",
@@ -30,7 +30,7 @@
     {
       "key": "hepatitis",
       "label": "Hepatitis",
-      "count": 2
+      "count": 1
     },
     {
       "key": "pneumococcal",
@@ -45,10 +45,62 @@
     {
       "key": "general",
       "label": "General / multiple vaccines",
-      "count": 49
+      "count": 45
     }
   ],
   "items": [
+    {
+      "title": "Survey: 1 in 10 U.S. adults said COVID vaccine mandates affected their employment - Medical Daily",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObHZLZXBhUjBmblVjT0dueDkxNC0wcTl3ZFotMTMtLTFPaWo4WUVheXY2WTJCNTVab1lUbmRVdGhoUG9WNXFyeXFWLVU3T0RQX09Wb2FHdXNRYUltUnFCQm85QUhvZmVoV25NUzlad202VzdqVUJfM2NXQmlRTTdHSkdR?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 17:02:12 GMT",
+      "description": "Survey: 1 in 10 U.S. adults said COVID vaccine mandates affected their employment Medical Daily",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "covid",
+      "vaccineLabel": "COVID-19",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Gottlieb says there hasn't been a \"robust effort to try to get vaccination\" against measles - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUXhXYWJ3S3pZYm5JMk9sSS1SeXJQY2dURWNHSHphWm1Ja1J1N0F6akR1cVd6YzA1VjlTM3FGV3pXRDJyTmRGV2RYV1otRUJnZE5PaWhSb2pnNExCaVhVRl81RVBMNGppNEpFNTZYU0ZSWjE2OUk5N3I4cnpkN0tNZFNodE03S3FQYjJOTmNsQTZvV1BILTA4c0JzcWNocWpZTlZwNi05Z21STHg5aWd4RXVDSVBkc0kzREtn?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 16:20:00 GMT",
+      "description": "Gottlieb says there hasn't been a \"robust effort to try to get vaccination\" against measles CBS News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Africa: Fixing The Missing Continental Layer for Immunization - allAfrica.com",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WQUNQRFZremJCZjVxTGRuRURWOHFfcnBlNzZrLTk4ajl5WktZclUwR0I3cVNvQ0tYbk94RklCUnViM2JIZWlXQzZxSnhnVmJsY1F5cXFMZ19BaVk?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 15:58:17 GMT",
+      "description": "Africa: Fixing The Missing Continental Layer for Immunization allAfrica.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Quebec Study Finds HPV Vaccination Remained Lower After Pandemic - Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWVhuUXZmVl9pT1JyQVAzdDFYUHl2N0JfMXdtcXRHV0ktREE4NFllYV9JRUU4THIwVl9UbzdlQ1ItSW5EdENzeGpaaWg0WGVKUGM0QkxQajNyN1F3UEhySUh6UWR3aXZxYUt3YV9Cb1RMRXllX0RVTWlvUXdqOHdlYTdmUVFqLU1OanNOckYwM3RvdDA?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 13:05:20 GMT",
+      "description": "Quebec Study Finds HPV Vaccination Remained Lower After Pandemic Bioengineer.org",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "hpv",
+      "vaccineLabel": "HPV",
+      "articleType": "research",
+      "articleLabel": "Research"
+    },
     {
       "title": "Canadian Vaccination Programs Estimated to Avert Billions in Costs - Bioengineer.org",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZEVTT3ZTRWF1ZTVrY2NQaHUtdkg5Y3RPVnpnRW8wZHRpSThzRlBlNDRCbW9mLWZFem55M291REJFTmdVMjhVbi1JSElqN0JaUGRkaENhNWVjNnJhUHdxN1VlakZhdTVMVlhWREhpWjBzTHV1ajVDdVZEY2hkdjRDZTJHUTA4a04xQUwwYnRaUDZqMzROWEE?oc=5",
@@ -61,19 +113,6 @@
       "vaccineLabel": "General / multiple vaccines",
       "articleType": "news",
       "articleLabel": "News"
-    },
-    {
-      "title": "Quebec Study Finds HPV Vaccination Remained Lower After Pandemic - Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWVhuUXZmVl9pT1JyQVAzdDFYUHl2N0JfMXdtcXRHV0ktREE4NFllYV9JRUU4THIwVl9UbzdlQ1ItSW5EdENzeGpaaWg0WGVKUGM0QkxQajNyN1F3UEhySUh6UWR3aXZxYUt3YV9Cb1RMRXllX0RVTWlvUXdqOHdlYTdmUVFqLU1OanNOckYwM3RvdDA?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 12:55:14 GMT",
-      "description": "Quebec Study Finds HPV Vaccination Remained Lower After Pandemic Bioengineer.org",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "hpv",
-      "vaccineLabel": "HPV",
-      "articleType": "research",
-      "articleLabel": "Research"
     },
     {
       "title": "Some U.S. adults may need another measles shot. Here’s who should ask - San Francisco Chronicle",
@@ -193,32 +232,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "Canada’s flu vaccination goal is getting old. So are we. | The-14 - Howl.link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBXeXI1Q1dtVDdTZDZXaWtjUE5jSXhnMXBxdV95dWd6Y0dpcXR4U3YzWmZ4elRxc3h3LUlJ?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 19:27:32 GMT",
-      "description": "Canada’s flu vaccination goal is getting old. So are we. | The-14 Howl.link",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "vaccine - Baltimore Fishbowl",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcUtBbTRUeENzUElIUGVfc3pYdEtGNk93a1Y2R05OLVEzTXlfYmJtVzNvelozMUtVVzU3ZWRMY1lIV2Z5MVdHWkFad1pwNFlUMUpLazk0bkZaTk5oU3p0ZWRSdU84R2J5R1ZBU241b0FpdGd1TTBUcXRUYTgwRnBMVlpnOWdma2w4UHlFOWQ0SkV4eVNBU1pMSEFQRDR2MGFKQjYteVl5VFBzTmV2bVNwV0VPeWpQVGRPbVNIaDRhT2ZnWVZZRnNiUEs3WlU4ZGlCSk9NVzBTX1RaNkpZUU9lWTJxXzhIdUw2aWlFWm5SMVBMWlZqOXc4SDItUkpFQ1FEeHJ6V0VKYUNaSk03?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 19:13:50 GMT",
-      "description": "vaccine Baltimore Fishbowl",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Early measles vaccine recommended for some children ahead of holiday travel - Denver7",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOW9HaFdqYzFJVXBnX2c3YUV3YUJCUU1zYUVTYkotRjllTk41Y0pzVUtKM3dvS1FUeEJ0QTdmZkNSMWxTVHhfb1NnRmxvdEEwbnFmdl93ZWp5WFgxSnNZZjYzN0lQWEw5SlJubDBpdTJmWm1ubFdfTzNidWE0VDZ3YjhtVDlqTTg2cS05T09oQl9QWVZfT0tpTTRYd3oxOXN6NmZFbko0cThOX09qTEloWlYtM3R1QQ?oc=5",
       "pubDate": "Sat, 19 Dec 2026 18:27:56 GMT",
@@ -228,19 +241,6 @@
       "sourceLabel": "News",
       "vaccineKey": "measles_mmr",
       "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Moderna Stock Surges Over 40% After a Breakthrough Cancer Vaccine Milestone - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92OHVZOHc4X2xhZkE2OVZWOS1vRFZtYVIwUm9SUEI1dDhJcGZORnhMY3RGdnFnUk9xSWc3d1F0djQ4LXI1RmFsOVN6bHU1TXZmYWZqUGQ4T2hmd1FNSlc0R0FobzZzUDQxa1ZKODhsT0dNdjdlVkE?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 18:20:49 GMT",
-      "description": "Moderna Stock Surges Over 40% After a Breakthrough Cancer Vaccine Milestone BeInCrypto",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -271,19 +271,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "Doctors recommend vaccination as measles cases are on the rise – WHBF - OurQuadCities",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQWFZdU40VkhFaWpnbjlNUkdYekNHeGpzM3Z2VlVxWWk5NnhXSzlYVUxTZkJUVDVvQzZpN0RNbmx3a0xRRHY5THpHOXFaR1pIdTNYemh4c1RfTU93ajVCbF90SThrRGFNLW85SXA4cllTSGFKYnZvenV3OFlvM2JsUXJ0TkJVZjVrZ05KYlRzelZlSWN3cXBpZVRMUkstUi11WDZHcmZLWkd2amFt?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 13:06:33 GMT",
-      "description": "Doctors recommend vaccination as measles cases are on the rise – WHBF OurQuadCities",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "COVID vaccine protects against new heart-related conditions, lingering symptoms, study finds - Medical Xpress",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZzU4cFFobDdJUlhrdDNiTkkxdzZ6b0JZX1hJaTl5d2pVLTlnSG9kNGJMRnZtekRwRzBPV1NwM3pkTmhMMWhVSTZaQ2FSYlN5QlJsVGhRbE9iNXRfQUhuYmZ6VHJJb2MxdDZiZXlabXZXdTZsdXFZMVRodkVOOXNlLW16WUJTSHoyNlFGUw?oc=5",
       "pubDate": "Sat, 19 Dec 2026 13:00:01 GMT",
@@ -295,19 +282,6 @@
       "vaccineLabel": "COVID-19",
       "articleType": "research",
       "articleLabel": "Research"
-    },
-    {
-      "title": "DHHS Reminds Granite Staters About the Importance of Measles Vaccination as Cases Rise Nationwide and the Holidays Approach - The Rochester Post (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZFBBY19RaXY4b1hpcnd1X1hiUzFvUktXWXl0MmJwNi1kMGVRSlRlZDVGa1poSGRENnkxR25WVlhGcU00MlQtbk4zUWk4UzNSdVNsUzNuaDIzVVVadWdZQnhhdzZQRmg4Q1A2N2J3ZG05U21qbEZDM1YxbF9ZbDZXWlhuYVJUbzZhZXF6aGZ1OTRGSmgyTnhZamZzS1FHZFZWdVNxbDB1MDA5QnlCeVNOdEZMdjhwZ2RTZXljNGdWbXVkUWpJMy1fcmlIZ1ZrLVpuTlYxMjlLZDJidWpjU2VFRFpFWm12WlhI?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 11:47:18 GMT",
-      "description": "DHHS Reminds Granite Staters About the Importance of Measles Vaccination as Cases Rise Nationwide and the Holidays Approach The Rochester Post (.gov)",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
     },
     {
       "title": "Federal Plan Seeks New U.S. Vaccine Monitoring System - EMJ",
@@ -332,19 +306,6 @@
       "sourceLabel": "News",
       "vaccineKey": "general",
       "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "WHO Recommends Influenza Vaccine Composition for 2027 Southern Hemisphere Season - Infectious Disease Special Edition",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUUhXazNjS3ZvU1ZjV0NMeTdTYV9DTmxDam02UHZwdFBNWDJVeF85N3VqNWNnaU9ncmt4MjJjWG9HS25xTERlNk5KVHkwc2VPQWdxNEFsVmxlUmRuYzBVRzVueDdyMWNsZ0FtczZEbE5RZnB3MnYzeWpqUFQxbWk0ZFN5LTN3Yzh5czlvZnBmQ2xiZF9fRkx1bjQySHJkVEd4MjlOY2xodXpqYWJYYk0zMmdwWmNyTkhKYXMwbXRJa3pmdzJYOG1jemdCOA?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 05:08:34 GMT",
-      "description": "WHO Recommends Influenza Vaccine Composition for 2027 Southern Hemisphere Season Infectious Disease Special Edition",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "flu",
-      "vaccineLabel": "Influenza (flu)",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -379,19 +340,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM19jUEZ2cWpwaUlmeDBUTUtsWFhreTBESXYyX3pKYk1zZlc4TXlhbjZBZHZQNnVXbDlTY2FpdFFDRUFZWlNEV0diVU5ocFE4bm4wRXJJVzEydHotWlZ1NVNDdXFJcXA1UnEwSDgtUURSNWRfY2EtcW5iS2M5d2RBTndxM01zV0JKamZrNkhBbHFOQmVna2hUSVpWRDdLbWw1bHpsbnFrYm9HZw?oc=5",
       "pubDate": "Sat, 19 Dec 2026 00:36:49 GMT",
       "description": "MMR vaccine clinic happening today in Goshen WSBT",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Spread of measles prompts Minnesota health department to update vaccine recommendations - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNjE4UUJBLVM1RU5jU1U0WmlOU0RSX1FSbGFGNHJKLVQyLWFONTFLbVNpZG9uUFFIemhMSDE1MHRpREptcHZQMWpFeS04aHR3b3RGaGlHX0EzWF9wOGtXZHBlVHY5NndRMC0wV1lkY2NsZDR4bEdNYW02dmR2LW1iWXZVbUlvaHFPVzVDNUV3ZWxVaGZxR0FSSlJySEUyTGR0ZjlHNVhybXMxTG1rUHVHYVhBWkRyOG1NZXNRWnRnWHBtUlc4cmo0?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 23:19:00 GMT",
-      "description": "Spread of measles prompts Minnesota health department to update vaccine recommendations CBS News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -440,32 +388,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "GAO highlights data supporting hepatitis B vaccine birth dose - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYm1LRnI1RXJoU3JKaHpnWWFTOUQ5bjhPMUdvdUJLRE1xRmkzSjR0aFV5NnRWSGFMckJndHh2SGtGbk5NMmdQMWZfZ2haN25Pb1NGa0VPMnFhUW96NE01MldZODhxRUkxWnhaekJIZjMwb1pxbDlGWV81cWVhbkdqdWp1N0NwT2tkTURWVGloOHdNLTJoYzRCQ1FsZWJwQjh5Qk9SckJfV0hXc3c?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 20:03:00 GMT",
-      "description": "GAO highlights data supporting hepatitis B vaccine birth dose CIDRAP",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "hepatitis",
-      "vaccineLabel": "Hepatitis",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Canada keeps missing its flu vaccination target for seniors - Policy Options",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mMWdEakVGUTRsOTh1bDhDT1BuSUZDOFc3TS1yMGJEYTE1RVNINHVTQUJrUy1HQXlUWmRiS1R3OEFoQi1oQW5KcW45Wmx3aTY0c1NTSFIyT3dySDFZSVJnMkFnNDVNUmJmN20yLUVlUkE4dUhSWDE4?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 19:47:58 GMT",
-      "description": "Canada keeps missing its flu vaccination target for seniors Policy Options",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "CDC issues advisory urging healthcare professionals to recommend measles vaccine - American Dental Association",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2xwckNLRlg1dFhlNWV2Slo4VU92MmlEYkZvWjFMZDg0V1VTWDdJTnBFM3dwaTNBWWs3Um9sVkEyQlRnMXNsazBMZjdyR2k3NENWbTE1OXlPajRGRVNialpaRGJxTVNiU1ZVeUNScERTRlM2MDA1aTNieFpjV1AzYkxwRkpNclp6RzVWV3BGQ0hOXzdDdUpmdVZWaURVQV9yY0xnNEtrQWVscHNfV0FrMDlldFNyYVFOcENwY0k1YVVKdjN4YjJv?oc=5",
       "pubDate": "Fri, 18 Dec 2026 19:46:48 GMT",
@@ -490,6 +412,19 @@
       "vaccineLabel": "Measles / MMR",
       "articleType": "research",
       "articleLabel": "Research"
+    },
+    {
+      "title": "Climbing measles cases cause concern for Minnesota doctors, schools - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ1BCN0FYc092YUVfLTJuQW5vU29aSVU4ZVhYMThYUXo1QTlqZ21tUDFVcE8xQjVBLXk4V0ZUOWs4cmhtXzVWckxwX3I5TzVDcEtNenA5NXNlN0hvWWk1UDhUbGpSZ3plU2FYZWl0SEFrYjdwRmdManNucGZJenQ5U1hJMEpfSEQxN1NpLXpqX1EwbGNCSkE?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 19:11:00 GMT",
+      "description": "Climbing measles cases cause concern for Minnesota doctors, schools CBS News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
     },
     {
       "title": "Starting the HPV vaccine at age 9 or 10 could help more kids finish the series earlier - WCVB",
@@ -544,19 +479,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "FDA Clears IND for Everest Medicines' Personalized mRNA Vaccine Therapy EVM16 - BioPharm International",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY0t1a2lydGl0UzE5bHUwYXRjUXlWOTBuUHNqWFJHMFlGdnpXekVULTR6RDFFYmNRUnVtMjR3bHhISEJJRXpmOHplM2xMRHBJbmRMckpNdk15NWFmR0xDOVFmV3hrTGI0VVBFNmR4U3JDTVJpMERraE9fLXZrM3VvWktHQnhQdDlJejBLVzRJZlRZaVluWDRqN25XSmg0RUt3d1Qxamc5Tk45dGlLUmVSYlRYeG9wMzJzWW12TzduRQ?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 16:41:02 GMT",
-      "description": "FDA Clears IND for Everest Medicines' Personalized mRNA Vaccine Therapy EVM16 BioPharm International",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Minnesota measles cases reach 330, MMR vaccine ‘dose 0’ recommended for some infants - FOX 9 Minneapolis-St. Paul",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT3pQSVh0VVVEVk11RVFXZ245NTJMNmdiZHR3cmNWdGZxZ0tCUjM5dnlybTNnQ1hycElSOVBmdTRWcTVNU3lWa2otTzNwSXAwTjV3VHQyRlVoUllFUzE0eDdSMlJGRk4tWXpLandEQllubnBzcVNLbk11UDIzWXRER2xsbndCc3J2dS0teTd0UlNLd1d0Sm1r0gGcAUFVX3lxTE5EUjBpWjdPcHhqRmptOGJnR3hGTml2QjA1N1NRVXNQbGhKOWhVdXFUZldOakpmVmt0RkRDRVhabExjQ1hrWDZDUDdnMFpmQUxLVjFIV21nMkxFaThCVjV4VllfcldxS2xwMlZiZWl4ZUVDMHFKblB4LUtIYXRlc3dEbER6Z2g0WnBMMkxzZlptZWZQR3VLVlhxcVlseA?oc=5",
       "pubDate": "Fri, 18 Dec 2026 16:28:50 GMT",
@@ -587,6 +509,19 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcFJ0dFBQMmVTRV85cG43MFFSMTNuWWpnMjFYN2hMN3YzZ0Z2eW4yb0hXazZpVmFpQ29PNWo4bFVJLWJHRjRyeFcwNW8tNGN1TEtkY05JQnZ5akVlbEJJNnl1TGZ1ODI2UGJCUTZkcGJUSXh1bzloS2VEa3lwaGFUSDZ2REE2MjIxN3prbG1BSExXbXkzeUE?oc=5",
       "pubDate": "Fri, 18 Dec 2026 13:49:07 GMT",
       "description": "Moderna Stock Climbs 28% as Cancer Vaccine Clears Bladder Hurdle Yahoo Finance",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "What Are Analysts Saying About Moderna's Cancer Vaccine? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUjJCcWFpR2hNSUxZZWFFSU52Y0s0R19DR0JxLVFTWGFTVU9zUnliaWJYbXlsTnFnQnlKUWFJb0NhVFMzLWZUeVYyZUMtZFVGa0pxaFg0YkdydVJFRjJmTTRTM282VDQ2WnZycGotWGJNN0ltRnR4UjYwZ3VkX1dwZUVXSkw2NTg2bXZtNWduWFFOeDhoZEZHaU5pQjZKLVBBaUE?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 12:56:52 GMT",
+      "description": "What Are Analysts Saying About Moderna's Cancer Vaccine? Yahoo Finance",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -683,6 +618,19 @@
       "sourceLabel": "News",
       "vaccineKey": "general",
       "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Experts urge measles shots for some babies as young as 6 months - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLUlzWE9zSzhobF9yR2JNaUc3Y1F6bXhEWTlDTlp0ZmI1OUgzdWV1SWFMVDlQTGVqLWNWRU5fN2FtSTNETlpIV0pkeTRqd1dWQ0VZNW55aHIzTFFxOURJekJSQ2xUYXNUYi1oQnFUeTZkZDl6MGxXbDNFT05ybWt2cXF4UTJiSnEwRVZBN0VkeVpHZ3BzdnZVbXZ1ZnBTN0tIbnZ3UUVUbDZaU3V5WjZ5VVgtWExTWG1vWVRkRnVmTDhPMGs4MHlPXzktRmNMMnJGOV9xdQ?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 01:13:00 GMT",
+      "description": "Experts urge measles shots for some babies as young as 6 months The Detroit News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -791,6 +739,19 @@
       "articleLabel": "News"
     },
     {
+      "title": "Moderna Spikes On Cancer Vaccine News, But Questions Remain - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNamVBcDg5ai0zVmtueGRrQ1RMMjZ4Mi1MclZmOTR5N1Z5VGJXcFdETWxVNDFtd2R1YkxZWjhMaHpIcklNWE9jOFhKb1ZBZE81LWR1VzBla0hsUXJPa1NiM1BjdUxCUmM2N2xmSFdrdmZYelNSZVc5SHEzVnEyeEtha18tNHNoWm9iY0s1RW9VNEk4UjJKeGZ2NjdoX3VzUXNnNENZTFNNRmg?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 21:16:00 GMT",
+      "description": "Moderna Spikes On Cancer Vaccine News, But Questions Remain Investor's Business Daily",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
       "title": "NC's first pediatric flu death of season prompts vaccination reminder from doctors - WLOS",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZV9rRTlKS2dIYnNLdW43amF0NEVsSTFlcjNPa0dfbFZ0Y0M3b2Znc3hpSkNMS0JEaGRnS3FQc1hURmNPX3h5UXpBSlRfbFdKTUtwaHJxM3RSd0NPQTktOFhQU3dyemlzR3hST0EwRWJEUjJPUlJybFp6QXdMRWozZEVFUEp5MEczdFRUYjg1SXM2eUpiQ2NUV0lVRWJJZ2dIQjlhUnVNSUVobHNPU3hGektOajRnbXZ5SnRj?oc=5",
       "pubDate": "Thu, 17 Dec 2026 21:00:21 GMT",
@@ -830,6 +791,19 @@
       "articleLabel": "News"
     },
     {
+      "title": "Minnesota health officials urge early MMR vaccine for infants - WXOW",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZmt0UDd3QXI0Mk91UTU0N1VzdF9selFYSjlrWHJpSlNXRjVPaUNIaHZ0Yk1CSlZCR1JBWW1PWkxHaEoxR3dUVnR2ZlRBQThGd2R0ckNVZUR3YzhCMTBadGZNMXRMcWRFZUZ3N3JKZkVVeDRzVHBNRDRwZFlLVmRhcHJTVWdOUWtCVXVXaUhvN3BhaWZmTUZsRXB2Rk9BRDQ3YTRmaHF1LVRQRnlUVkxQTmgtek5KZXliSkhlTC1sREFGSWtKajVQbGpvRWlwN2NZTnNqY3FiSHZyd1BJUUNBdm5PRzNQTjg?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 19:30:00 GMT",
+      "description": "Minnesota health officials urge early MMR vaccine for infants WXOW",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
       "title": "Colorectal Cancer Vaccine Design Exploits Mismatch Repair Deficiency - Inside Precision Medicine",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTVqWm81VEgzNzZNcmJpYlpEaHgzTTJTeFlmZW9fWHkybG1xdnVOb2ZlVllJaW1zbnFrVjdvcFEwX1VwNmU3eHJNRjRlby1VVWxfQzZuUUxSUmlQazN4eXpQaXNpR3JkVkttZlMxVzZlOUNXZzNrOEdiaEdKRFg5ZlZnbC15MnNaeWI5YzVQVV9JNEtnTWo0bGZnTnE3T3BqRjhwRW9EdlVWcG9qdTRXNGt5RjFpRWdFNXdyTFBYSmREdjQ?oc=5",
       "pubDate": "Thu, 17 Dec 2026 19:29:56 GMT",
@@ -845,7 +819,7 @@
     {
       "title": "Moderna, Merck shares rise on promising early results from cancer vaccine trial - CNBC",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZzgtU1NLTURXUU5Vb2ZUQS1MTzVBZEpQcFNPQmdlTmZ2enRBV0NWMmo3XzBvVHBkTy1DcjNiSWNaOFFPR3FpS2ZCNFBVRzFOMUVUNTNQRnVSUng1UWpPODBZVTRnQ25kQUlqOEFUcDJqYXRMRW8ycDVOWE01dmdya1JrcjhuVEQ0UDM1TVViNXQyUjBLdElvUW52ajdxNmNZWHQtTVRMd291Tk9paEVnUFVQcmlOcDFuZUJ6c2V3?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 19:00:17 GMT",
+      "pubDate": "Thu, 17 Dec 2026 19:00:00 GMT",
       "description": "Moderna, Merck shares rise on promising early results from cancer vaccine trial CNBC",
       "source": "news.google.com",
       "sourceType": "news",
@@ -921,19 +895,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "Dream of Custom Cancer Vaccines Runs Head First Into Production Reality - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMWpCZnhXQU1xQ3FZQ3BzVXRMTGltZHBaUk5wRnZNMElVX1JNa1dzUF9UeXM1RkgwUVEybDloTEdTdDU2ajhqaFhpMklsdDFIbHV4cmF4QzYySllKdjktMHZvSjdVb096VURmX1VsZW9kczkxVUo3c3RpLURRUm5MQlBVVmhRSnRSeFk2cEJDc3dmUTBFSm9FYXd5MW9Ra3o0RVctSnZRdnNKUGZYdkQ4cTdnekRseFVxNW9kSVdYSW5hZw?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 14:41:05 GMT",
-      "description": "Dream of Custom Cancer Vaccines Runs Head First Into Production Reality Bloomberg",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Pharmalittle: We're reading about mRNA cancer vaccine results, betting on clinical trials, and more - STAT",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ0xSM1dVTEdvR3BqeHhMT1NFa29EM1pwYVMtRmdQMkNEQml4VEloUWlReFBLYmJFNC1BVG04MndiVDR6RmxMTmRwY2FxVVVmLVNoakFOTDFRU0o0ODlzcUlKSVpjY3NLbjgzNDN4aFJZaFdtNE15VUEtUEVrZG5TV0hUM3dTa2pTRXJablFER3RDTUp6VUlnS29oOU1zY1R4aHc4SnpLYnd4b05XYmc?oc=5",
       "pubDate": "Thu, 17 Dec 2026 14:37:23 GMT",
@@ -969,19 +930,6 @@
       "sourceLabel": "News",
       "vaccineKey": "covid",
       "vaccineLabel": "COVID-19",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Mobile measles vaccination clinic to make stop in Halifax County - WDBJ7",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2NWSU5PbHlTOFZ1d1RTTHhQQXVDZncxRVl6Ulo0djEyazl5Q01TXzRyMmVad1Jwd2lSQ0dmRXFpTXFEYkk0QmZFOWFEWEJyOVNWdzFLT0Q3VGc2VVJObUtXVC1qUC1vUjVGN2UtUW9OSk4yMGJqbmxxZzhsZUVwQXpOTk51Ym12QnpPMVlRSFp0QWFBdGZR?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 13:55:00 GMT",
-      "description": "Mobile measles vaccination clinic to make stop in Halifax County WDBJ7",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -1112,19 +1060,6 @@
       "sourceLabel": "News",
       "vaccineKey": "measles_mmr",
       "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Data shows what's driving this national health crisis - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRU90OC1BZEg1ZjNqaU9xZng3cmNxMEstYmV0bE1mVkVpbFhDaGlrYTNFMGFZeTloblVJSWhHd0Q3WFlMZGVRSnJmaXB2MzZOc3NuVWtnVmU1czVjNGNnSUF1bEdMUVV6R09nb0VPdk1vX1dzc3hVaDRTaFlRbE13akJ3aUdzVkhGdGwzMnJSeWMzWVRxOVZET3QzT3plOW9zUV8yOTZNejZ3S3l5Wlh5d3NR?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 20:50:00 GMT",
-      "description": "Data shows what's driving this national health crisis USA Today",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
       "articleType": "news",
       "articleLabel": "News"
     },
