@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T13:05:44.171Z",
-  "itemCount": 82,
+  "updatedAt": "2026-12-25T20:05:39.616Z",
+  "itemCount": 80,
   "groups": [
     {
       "key": "covid",
@@ -10,7 +10,7 @@
     {
       "key": "flu",
       "label": "Influenza (flu)",
-      "count": 3
+      "count": 2
     },
     {
       "key": "rsv",
@@ -20,7 +20,7 @@
     {
       "key": "measles_mmr",
       "label": "Measles / MMR",
-      "count": 25
+      "count": 24
     },
     {
       "key": "hpv",
@@ -45,7 +45,12 @@
     {
       "key": "mpox",
       "label": "Mpox",
-      "count": 3
+      "count": 2
+    },
+    {
+      "key": "rabies",
+      "label": "Rabies",
+      "count": 1
     },
     {
       "key": "general",
@@ -54,6 +59,97 @@
     }
   ],
   "items": [
+    {
+      "title": "Targeting Cancer’s “Dark Antigens”: $300,000 Award Supports Off-the-Shelf Cancer Vaccine Research - Oncodaily",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FY1VCTi1IbXBaZHpyamo5SVlLYS13ZVV3TFYwWExvRmJUcnZpVUhBOGZXY1lZOVh5cjZTQzAtRE96UEdZMXF5SWY3bWVXYWoybDduX0JqSHZ2VVRxOUNpOGlwakdFSERGbE9iM09YMDF2LXVmSEE2ZmVQVQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 19:38:17 GMT",
+      "description": "Targeting Cancer’s “Dark Antigens”: $300,000 Award Supports Off-the-Shelf Cancer Vaccine Research Oncodaily",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "research",
+      "articleLabel": "Research"
+    },
+    {
+      "title": "Anvisa Approves First Trial Phase for Vivaxin Vaccine - Denkstrom",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHVvVUxZeGRIT0J3dDN3RWFCcjI5Q1lXRjJHSXprUUxFQzZxd2pITVE2UVJ6WkxXeG1adW8tSnEtWkp4TkNTNTNzSEl1eWljR000VnBYUkQ4VXVqNmkyYTBTQk1NYi1WdXpqSHJMWTd6TlNZN0tqRnJaTERPaGQtLTVTeEpSS3lRSTlhWVI2clRadw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 18:32:07 GMT",
+      "description": "Anvisa Approves First Trial Phase for Vivaxin Vaccine Denkstrom",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "research",
+      "articleLabel": "Research"
+    },
+    {
+      "title": "Peru expands dengue shots nationwide as long lines greet first day of wider campaign - Latin Times",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVA1eEUzWk5UYXllQkR2ZFA5TTdaMDdoQlc1SkFKMHlxN3gtOU5xUFEyNHlJSXJDMlVmcHZ2WXl4bTM4OTNjQXdidHR0SHZ4MUZPMGJ6ZDBYdlRPMGhwR3g4WlJXRFpXd3ZQdXJ4R1B3endZTHhUelVidTRQdWtmMl9KWmRNZw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 17:20:23 GMT",
+      "description": "Peru expands dengue shots nationwide as long lines greet first day of wider campaign Latin Times",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Measles Is Back. Can Public Health Win Back Black Families? - Word In Black",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcHA4ZUxLV2t3RUdqNjNBQ2FXTzFHMkhpYVVaX2o4NFdGaThnWW9tZHByQWhic3EzRWo5UmVLZ252MWpXd29Ick5kaUxNUzBUeVFYS3N3eFFHc3h1aVZuUlFtOEZOQUZkTVZ1S3pWS3VCSHB6eUJjZWF5T3lvYTdPYnIwWEY1QU1BdEZNX3pLY3kzRG9J?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 16:17:24 GMT",
+      "description": "Measles Is Back. Can Public Health Win Back Black Families? Word In Black",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Posts claim Merck's rabies vaccine is killing dogs and cats. Here's the truth - Snopes",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xUVctcXlhcXNtalVWTWtRNGJfMHBmOUY3c2o0UlBlNlhYclZvSUR0Y2YwbE0yRlRsR2lVRUxFV3VtdlN3UmFCT3prUzhlSTlUVFpmbi1CUUJLcjNhYWVpUXpWdTJmSmgxZ3Vka2M1NA?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 16:02:36 GMT",
+      "description": "Posts claim Merck's rabies vaccine is killing dogs and cats. Here's the truth Snopes",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "rabies",
+      "vaccineLabel": "Rabies",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "A mind-blowing record in space. A cancer vaccine. A new cat. https://nytimes.visitlink.me/6vVIXR - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcnE1YXN5MDU3bnlYZENoOGNkWGNpUWNkekRKLVNPZFJYWEN4RlN3T3oxVWRUa3lGamxCYjJjcXFhckFZTVJtNGVpOGtlYTZ1SF9xQXVlOHlVS080WXcxYzQ4ek5LS3h1bXlvOWU1Wll3YTZDLTdUTUZYUURwVTVzSkNkQ0x3X19pelVKUDVXMUpvQUpuNzVrdDQ2TGRCUzRoUkFsYzVTTW9OWHdldmdqS3R2eFU?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 14:07:42 GMT",
+      "description": "A mind-blowing record in space. A cancer vaccine. A new cat. https://nytimes.visitlink.me/6vVIXR Facebook",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Flu is spreading early. An Emory expert calls vaccination ‘community service’ - Now Georgia",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdWtDVERVNEtJOFJrdkh5aklvUEY3TmEwazJKRzdoMmFiUE5zcW1jNV9RQVZCQXE3dm5MVWltM0hRbDBTc2JBSTdXdWtjb1hPamNINm0tbnBEWGF3NEV3VElOWDVzcUFCdGRlMGI2c3FLZHd3dDZSX0pjb1BMREVXb3A1bnpRcjlIemh3d3ZKNWVnZ25EMFBreF9qMDdwSzQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 12:58:36 GMT",
+      "description": "Flu is spreading early. An Emory expert calls vaccination ‘community service’ Now Georgia",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
     {
       "title": "Boy, 11, in intensive care with flu-linked brain infection despite vaccination - South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQazR3czJkaFdjb3JUU2cwMUM5ellxR3V1RXJJRm5aa0ZlYTFCLWVqRVgwMU9KMFdsX0oybHBVbWhiT2xfS09vZkV4ZDRPd3JxanFiRDBGMGZLbS1JV0pzakJkOXl1VzdSMjFRWk9NTGlNbmpOLUExS29ZeHNlejVCTXlhUFQwZzlGbDk0ZjJGT2lBdkw2X3ZaM0hsXzV5UkxJdFFyVXhGRXZFOWEwRWx5QjBqU3lpdWpENXZYcWJFZC1NY2hjMFVxYUZqNGtKOXkyejJpSGxR0gHWAUFVX3lxTFBKRVVJZUxTQVdMNWtHN3BGNURaSnpiUHJVTFFxb1lSZHZRWHVCRE52Z0g4WFdycXRCdVNiTVNGOXdBbExEeF92eXZlZG9uU1hxVnZKS3FjYmdoU0pjTy1qVkZvNHRSclN1dWtZbG16eUY2bHpZcjdpNDROa0x3c3RhWmVCZ3NwWV81NzNZblI5cnh4aWdQOHZzNkh5allBZldrWTRZOTJPNDVlTXc2NzJLWG5TUjZCc3lweEdIUEVnVGFMR3hiN20wdFRScVBhVXFkNHN0cWc?oc=5",
@@ -70,7 +166,7 @@
     {
       "title": "Canadian HPV Vaccination Misses Its Target in Most Provinces and Territories - Bioengineer.org",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZtaGVQMWNfVi1xemowcU5rMERGeVNCU09uaW9oTDU1SGZXTWFTMWNEMjVEXzVUOVMtRnJza21WSGVUeEtHT0otSjRwWG1vSDI0UU1WUUNNc0NpWXVlWk5xNG50THUtZy1odUhTRkxPQUYtaFk0aWljMzd6ZTRVanMxMk5YWmlZeWFXWkw0UTNWeF9NQ2E4TDhrcEhXdVQ1WEZr?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 10:44:02 GMT",
+      "pubDate": "Fri, 25 Dec 2026 10:44:03 GMT",
       "description": "Canadian HPV Vaccination Misses Its Target in Most Provinces and Territories Bioengineer.org",
       "source": "news.google.com",
       "sourceType": "news",
@@ -146,58 +242,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "New Helicobacter Pylori Vaccine Prevents Gastric Cancer in Preclinical Study - Oncodaily",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nVkFFNlpaR2JCRTZxdlA2NlIxWk1KTGg0T2F3aUFCQjNGVzJ4V2RlaGJkdTFTNlg4SGZZWW94RURCUjQ4MmRIRU5pZUxGcnU2dmFaLXpYNDl4SlctRl9zVjFJbmxDTzhueEFzZDM2X3l0SWNsYndTZw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 19:18:24 GMT",
-      "description": "New Helicobacter Pylori Vaccine Prevents Gastric Cancer in Preclinical Study Oncodaily",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "research",
-      "articleLabel": "Research"
-    },
-    {
-      "title": "Minnesota's measles case count tops 400 - MPR News",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXUzWjFldHJWT1dvSkFyNkswQzJIbUw5UTIyLTYydjNQTjltSkNsSDdLVFRqWldlZG4xVDBrSmhDSzVBc0pVNHppSFZwYjlyZk92VC04WjhjQkhXWlVOY1NQVmhJMF9IY1Z6b1JYRzNFOFRtTnBQNVRsTVBvdnVCSDZHU1lGUQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 18:56:00 GMT",
-      "description": "Minnesota's measles case count tops 400 MPR News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Carnival in Brazil Faces Mpox Threat Amid Gaps in Vaccine Access - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc092RS1lMWhFSFlDdTZIeUsxSGlWSmg3S3VyNjNrem92YkZULW5tVTkxLWN5WklOM0xYRDBfODE3dmstMk1vbWNSMmxvbXQ2TFhvOUd0M3BZa0hITzh2OHhWeG1sZkdZdk4wOEdUMnRuZU1OUWRKRWZJYjlUU3pEM3R2TEg0dDgtNHpsSDRybXJKMlZrM01Gbk1paU5LUnI1eVcwZUpPYjZOc3lQelhhdmVuNA?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 18:45:24 GMT",
-      "description": "Carnival in Brazil Faces Mpox Threat Amid Gaps in Vaccine Access Bloomberg.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "mpox",
-      "vaccineLabel": "Mpox",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "\"For us, vaccination is an all-or-nothing matter\" - Hortidaily",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLXhJRGRIdlVpMEo5SGdwYnNjYWJjRFpUdS1vcWxBTHpJSC00U2hMU0E5RkFPSFhpRWZzZi1Dc1dzRDREUU9vWXNCMVJVb0UyWVdqSjc3UW5BbVJzT2NGdm5UWnlnYTFTVi04N3Bfb25Ebkk1SUxwdEx2aXBrSi1SdDI0elBHc2I2RFlHZmw3a0dZWGp0?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 17:27:19 GMT",
-      "description": "\"For us, vaccination is an all-or-nothing matter\" Hortidaily",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Measles cases surge in Georgia as vaccine exemptions rise - Appen Media",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa3M1RFJXWkUyd2IxUU1fSVNrbUV0Ymd1c1RwREw1TENJcjM0N3RsVE5kamxDZkhIWFR1azFkamJqOW43RER3Y3F0MnVjTEhXWC03d09TWUNzU1RneWxhaHhqMlJPREFpSktZUDhKSmMxaDY2aGtDYTJ4Z3Q3QllUUWdJcXNDS3dJVldINmh4dWN5TGxXZ21vd0F6RjM3VWVRZUNOaE5kRGpWdTIwSG0wX25vRTkySWFibDFIRXE0QzUyc21rTktyNnpNVW95VEVUSVM5UmlZRk5hOWozS2FGNXRXUDcwWUJM?oc=5",
       "pubDate": "Thu, 24 Dec 2026 16:46:00 GMT",
@@ -235,19 +279,6 @@
       "vaccineLabel": "Measles / MMR",
       "articleType": "news",
       "articleLabel": "News"
-    },
-    {
-      "title": "Pancreatic cancer research leapt forward in 2026 - Science News",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYURiTEdOajRJNDI3YjhkNzJHdXgtdWxQR05RMnBTSjY4UW1tcW5JbFBEa0NmWDhOSm5NZjhnZ29GTEVFUHlkNkNRSUR6dWwxOENZNmRBeHNiV1E0NVR1MTI1cVk2eUFCdjRfX3Q0S01CTWpDanY4WFNhNTFPdk13ancyZ2lrWU84ZjM4?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 16:00:00 GMT",
-      "description": "Pancreatic cancer research leapt forward in 2026 Science News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "research",
-      "articleLabel": "Research"
     },
     {
       "title": "The CDC's measles plan is a start. Now it needs funding and teeth. - CIDRAP",
@@ -298,6 +329,19 @@
       "sourceLabel": "News",
       "vaccineKey": "measles_mmr",
       "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Clarifying Florida’s pediatric vaccination requirements | Florida - Tampa Bay Times",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTdWOFRaaUdjQmNIYVNUYUM5WXBTc3YwekRjeW55OUZZQUdMbDdTVFRwd2lneEw1aFBwRWp0VW1RSWh5OHJyWkFTN25Xam13dWNLVnBnOGxwNWh4RmdIV1dkVGl4SndVLUpIMFo1TDVmaDVLZW5XdElnaDExSFQ3NDVSMXQzYTJiQ3R1cU9IcTlfNjRjQlpyOHpabTVIUQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 13:08:46 GMT",
+      "description": "Clarifying Florida’s pediatric vaccination requirements | Florida Tampa Bay Times",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -363,19 +407,6 @@
       "sourceLabel": "News",
       "vaccineKey": "polio",
       "vaccineLabel": "Polio",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Clarifying Florida’s pediatric vaccination requirements | Florida - Tampa Bay Times",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTdWOFRaaUdjQmNIYVNUYUM5WXBTc3YwekRjeW55OUZZQUdMbDdTVFRwd2lneEw1aFBwRWp0VW1RSWh5OHJyWkFTN25Xam13dWNLVnBnOGxwNWh4RmdIV1dkVGl4SndVLUpIMFo1TDVmaDVLZW5XdElnaDExSFQ3NDVSMXQzYTJiQ3R1cU9IcTlfNjRjQlpyOHpabTVIUQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:19:57 GMT",
-      "description": "Clarifying Florida’s pediatric vaccination requirements | Florida Tampa Bay Times",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -549,6 +580,19 @@
       "articleLabel": "News"
     },
     {
+      "title": "21 Clark County residents potentially exposed to measles; health officials urge vaccination - Springfield News-Sun",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOTnM1b2Roell5R0F6NGtrM3ZwaHRsU3FMMTFZR0w5N09UanluV0FaQVBFMk8yc1RsSld4c21uWTVpdUhlMmlkMElOMF8tVHRWMHZUQ0Y1ejBkWVZRV3U5RVJhMnZKeFFNd2FteEIwdU1zZEhzS010MW9lLUxSenF5YTVMWVRQTkR2X1JfQmhjVFlwYnV6U291VkM1aEJTTUdfSU1qUjl4ZmlkVDVrYVF5M2VCcmlVNWNQYjZFTUlNV29hMWZBWmZKNDZ3ZmdGQmtXTzQ2T1d3cUVVMTFzenJVQkg1VmJma0xIUUQ2TXlhYmVXb0JjcGJ5eWUxZ2dBT0dKVk1jTjJqX1VOd1p4MWc?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 18:05:28 GMT",
+      "description": "21 Clark County residents potentially exposed to measles; health officials urge vaccination Springfield News-Sun",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
       "title": "US FDA Grants Priority Review to Personalized mRNA Vaccine Combo in Resected Melanoma; PDUFA Date Set - The Dermatology Digest",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMHdBR2lLams3a2RLZl8wVW1aT2JWdW5rYVYyX3JXUDh1SWtkNHAwcDNDZHdGN0YxWGVqVktoVS1WWnpCVHVqSlpBay1DcXBZZDFKRnJPY0ZSeGVHNmRaanpqRXF6Z19BZkQ4Z0gwaTJrNlExNWZVZTJFZ20tcFYyNGE4VGhHUGJLU2otWF9iYmRlRm1PMWpUbkZPUTNCb2ZXRWJXdjkwMU9JZWt4ZFh0dUdFdmFBckNfTFBEM3J2NXp0Ml9RZVE?oc=5",
       "pubDate": "Wed, 23 Dec 2026 17:32:23 GMT",
@@ -566,19 +610,6 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2NycUNUOEdYOGx0Q25iNTZ6T2hudUQ3bFhwa0t2dXplNE8tRzVIUUx5TGQ4czdkbmk4WWZfN2p4RUs1VnRMNUZZWGcwaFdVdTl2VGtzT2JkbmdzYkZkY1dOa1Rza3pSQlJNeXNJczk5dXlqTm1zVjR4SEFpdC1sWF8wcUY0M3dSMERwaHRiVmx1bG9TWFh4blM4MkJ2Y0E?oc=5",
       "pubDate": "Wed, 23 Dec 2026 16:28:00 GMT",
       "description": "FCPH urges measles vaccine review ahead of holiday travel Record Herald",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "To stop measles, states must tighten non-medical school vaccine exemptions - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYkJXWmVoQm54TURpTzVFQXFPNVpfSnQ3cWJJMHFUekVCNDlGWnlmTHZRbTkxaWNCZjV1dmhOZmxBaS1RSm5fS0dja0s2a2Z1dUdsY3lwMURocFhiQVF3TkNaY2U3YkZ6WXQwZ1Rneko4UlM3S2hSNzV1RlFLbHJTRU1VZVFld9IBiwFBVV95cUxQRmM3dERjZmZkaXM5Vzc2djF2VUV0MkVNcG1TeHQxWFhaSzBMb2pHYzBySGJXSjhRWVRBd2Z6WXlqenlXWS12MVBtbDUxU1J0TzVZcmlYNlZHN29pQzI1eE85bmlpWlQ4MS0xWkZnWUUxbWtWdHktblFHUlhkSXNwVGRYai0xaUl2Rkpz?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 16:21:00 GMT",
-      "description": "To stop measles, states must tighten non-medical school vaccine exemptions The Hill",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -796,19 +827,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "Avian flu vaccine programme ’significantly closer’, report claims - Vet Times",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd2RFNENIdzFyNkxXcTJjcUFlVUdtQ2QtQXFTRlZCMHFxdU40dXI0TnFhajhIS2F5WTVJUkpmTC1CRjI4RzJxRlBrT2RTcGp5c0lBOTRmWEp2QV85Qkt2bEJBMjR4RXU1V1JaQ0QyRmJyTVRibzVwOUhVSmNETkJvdHNTQ0xFM05wamNORDd6TkJZNXhMM3dxS2dtVXFPdzVIbWFXNTBZZjBmbXc?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 03:37:09 GMT",
-      "description": "Avian flu vaccine programme ’significantly closer’, report claims Vet Times",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "flu",
-      "vaccineLabel": "Influenza (flu)",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Chickenpox cases rise in Florida as state pushes to remove vaccine requirement - Tampa Bay Times",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSE1iUjVKU0tDckxEa05mYm1fWFBrcFNJQjhzd0doWFcxYjl4cWlZdHA0a1ZOTXJEd0hOaDVWZHdlcUF5QmlvWWdmaVBmM2F5dWwyN3FLbHo5eFJBT3M4MzdKcHFWeC15dFFreHgwa2hacGpoeFdabUZBYWN2STk4NEtSb3oxNHFUa0JLN0U4Z1BxREtqWEFmR0g5UG0tZXZ4R0tMbEtXMmgwbExt?oc=5",
       "pubDate": "Tue, 22 Dec 2026 23:43:22 GMT",
@@ -826,32 +844,6 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNW9GaGlOTmNocmNIQUdlYVltUlpkQUd1eFlLTjhSOVRPY1dGLUZRa19qVEhrMGtTbGNzM0lKQUVVQldsbEJPUUNiWGlqeF9MVlpLamp3YUItZnlDOXlYTE9pWmxUUklDNDByYkx5MDlxZWxUREdhSnVCTGFVa2xQLWk0bzYzbGFCSXc2TUxQSDA?oc=5",
       "pubDate": "Tue, 22 Dec 2026 23:34:00 GMT",
       "description": "Experimental Alzheimer’s vaccine raises hopes Semafor",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Experimental cancer vaccine could transform the future of cancer treatment - Texas Public Radio | TPR",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOUgwU1JqdWl3Mm9qWnhER0swbkF4dmUxbEVzMGZRT3hpM042eUoyeGFjWGhVbEtUbFBCS2t0T05kajNjOTNKTUZhUlJWQ2ViOThxSTZqd0FQXzNwaTdJSjJPbU85TlNsUWJHbjhjSkRxQzdwUGFCUmpuaktkZ0F1VlhlS1ljSkNyamNBRDhKcmFkdG9yQmJHbmx1TGhOZ1lnYjNYWWduOG9zUnc3dklIbnItQ0dpZzlsNkRaSmcta3BXUQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 23:04:53 GMT",
-      "description": "Experimental cancer vaccine could transform the future of cancer treatment Texas Public Radio | TPR",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Merck & Co., Moderna's mRNA cancer vaccine could hit US shelves in June - FirstWord Pharma",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0azdUckM4UVVlbWlnUlQ0XzhRUGVJcEhNZkg0Q3R6cDdnQmhBUGRHV0tOUjNTRDRBTUFxcEYzc09GTE1yeDJjekNHUDNQSzdRWWRv?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 22:51:35 GMT",
-      "description": "Merck & Co., Moderna's mRNA cancer vaccine could hit US shelves in June FirstWord Pharma",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -1013,19 +1005,6 @@
       "sourceLabel": "News",
       "vaccineKey": "rsv",
       "vaccineLabel": "RSV",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "21 Clark County residents potentially exposed to measles; health officials urge vaccination - Springfield News-Sun",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOTnM1b2Roell5R0F6NGtrM3ZwaHRsU3FMMTFZR0w5N09UanluV0FaQVBFMk8yc1RsSld4c21uWTVpdUhlMmlkMElOMF8tVHRWMHZUQ0Y1ejBkWVZRV3U5RVJhMnZKeFFNd2FteEIwdU1zZEhzS010MW9lLUxSenF5YTVMWVRQTkR2X1JfQmhjVFlwYnV6U291VkM1aEJTTUdfSU1qUjl4ZmlkVDVrYVF5M2VCcmlVNWNQYjZFTUlNV29hMWZBWmZKNDZ3ZmdGQmtXTzQ2T1d3cUVVMTFzenJVQkg1VmJma0xIUUQ2TXlhYmVXb0JjcGJ5eWUxZ2dBT0dKVk1jTjJqX1VOd1p4MWc?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 10:06:44 GMT",
-      "description": "21 Clark County residents potentially exposed to measles; health officials urge vaccination Springfield News-Sun",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
       "articleType": "news",
       "articleLabel": "News"
     },
