@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T13:04:35.570Z",
-  "itemCount": 73,
+  "updatedAt": "2026-12-26T20:05:19.821Z",
+  "itemCount": 69,
   "groups": [
     {
       "key": "covid",
@@ -10,12 +10,12 @@
     {
       "key": "flu",
       "label": "Influenza (flu)",
-      "count": 3
+      "count": 2
     },
     {
       "key": "rsv",
       "label": "RSV",
-      "count": 4
+      "count": 3
     },
     {
       "key": "measles_mmr",
@@ -45,15 +45,67 @@
     {
       "key": "mpox",
       "label": "Mpox",
-      "count": 1
+      "count": 2
     },
     {
       "key": "general",
       "label": "General / multiple vaccines",
-      "count": 31
+      "count": 28
     }
   ],
   "items": [
+    {
+      "title": "Washington health officials warn infant immunization rates are dropping - Nonstop Local News",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMVpzbzhnNUdCMkNkUU9FUEgwcGdiRzdXMjBSWmhidFIwR3pwM2k2Nk9EclBxRFY3UjBNdWk2QkVCWlU1V1lWTmJhZU1aNkNhTVNCYUpEdjQzWERsNDhITmZraXduNHpJZlY2cEduNVVSMGRKNFlTN1JLaHBOZ1VPT25sXzZ0RWl4VUtyMVlGVEFqbEllOTd4Wk9QTXNRYWhQQjlFWWpKdnNhcjF0SjlVLW50SS1VckpEaTgtcVJZRUhvTkNoMm5RRTNJdjV5Q3V4NEt2X1dqUVJkRmhFRmxybnFfVUk3em90QUE?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 19:22:00 GMT",
+      "description": "Washington health officials warn infant immunization rates are dropping Nonstop Local News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Washington health officials warn infant immunization rates are dropping - NonStop Local KHQ",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV0J1ckNxY1Q3Y0NDTE55ODh3TUM1eExpaGY2ZXRYM0ZGOEJJbmkzb3FTSFN4dm5sMURBeXRqQTdEdTVheDlmMW9PX053a3luUk4tcmZIQnBvbXJpQ1dVeWxiZGVvcVk3dlkzWkVGdldPUVFUOWJDcTJ6cTNLTkd1ZVpsaXhLdXlFT3V4Z1BGNVhSZDZxNWU2NEpWR2JYc1hoUlpiNTcxNnkzbnlVa0dadUNJeVlabzlWLXhJVWVzQ2RET21Ea1JNRlB2RzlXZnhaTjhDTmhPVlZ4QmR2ZFpv?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 19:22:00 GMT",
+      "description": "Washington health officials warn infant immunization rates are dropping NonStop Local KHQ",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Parents of babies too young for measles vaccination face tough choices - Wausau Pilot & Review",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0k1ZENkSW1mU0JwdVJYMXU2UWpudG9CZGZjWnZBbWJXMGU3TEQxZkc4cTc3NVJTSm5fVHpQYTZHVEU5bVJ3blBwX1U3QmxLVTRlSm1Vc2htUnE1VnFtb0laM1pkaW0xOVFkbURuMTJ5ZEJ6MWJ6TXFWZzFlaFRmQV9qZWphdVNDTDk3dEJRNm5SaXJ3c0lsMjVKZW92Z21aQnhpdnNKcVU5dlZFNzl5eXZqMVJrZw?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 19:11:00 GMT",
+      "description": "Parents of babies too young for measles vaccination face tough choices Wausau Pilot & Review",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Medical Minute: MMR vaccine offers strong protection against measles - News On 6",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDN1RmwtajZiclJ1VS1QenBNdFNCRHRDVkQyazhnQ1B1dTdxOHAyc0pZSnc5QzRMUlJ2Sy13MTVBQldWV2pzYnVxUFEzc1JyRUpBWjVHSkd5SjF6S0J6ejAydzVudVhoMnZfa3hoXzN5bUZXT2U5NWsycnFoLWRpVVIwZVVBY3hCelA1b2tLZXM?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 15:04:35 GMT",
+      "description": "Medical Minute: MMR vaccine offers strong protection against measles News On 6",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
     {
       "title": "We failed vaccine-hesitant parents. Families are paying for it | Opinion - Yahoo Health",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYkJOT1g0cWFMdGNTZXN3OWo3WjZKVTJiUGhfa1FCeWdKamFaNVhlcWowQzFrVGJGSFg0RTlQZFNNRHl5QmlIVE9VOVAtQnVwaWNMUUp5bS1tQXJ5UTZMOHd5V2kzcDVnSFJUVGhxZ2pmQ25nWnFMb1VBcEhnTEo3VVlSZHYxMlJwNUpjREJWb3NYWFJCMVlIU3JhS3VmSTR5QUJoNm51ejR2RU05ZmloMzBQZmpfUmFsaER3?oc=5",
@@ -83,7 +135,7 @@
     {
       "title": "Later HPV Vaccination Linked to More Persistent Infections and Lower Effectiveness - Bioengineer.org",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS3ZVMFc5OTdGQVpkUWFNNDNnSXZNbURVVU9NNkk1V3M1UFRwLUVuUUFpd25qaGMteDM1dENCdU4tdE1Ba1NaMWxtMjlCWHdJNXo5eWY3UUF4bHpCcUhNMHNXbEZ1VlpwLXg2TWhmZ3l2MERTOERGNVliT1N4ZkROZ2VsM0ZMampsNkpkTVF3TDdnOFBWazNxYTRFWENyMEtZZFlJOGlPdXZPaG8?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 09:10:56 GMT",
+      "pubDate": "Sat, 26 Dec 2026 09:38:30 GMT",
       "description": "Later HPV Vaccination Linked to More Persistent Infections and Lower Effectiveness Bioengineer.org",
       "source": "news.google.com",
       "sourceType": "news",
@@ -172,32 +224,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "Targeting Cancer’s “Dark Antigens”: $300,000 Award Supports Off-the-Shelf Cancer Vaccine Research - Oncodaily",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FY1VCTi1IbXBaZHpyamo5SVlLYS13ZVV3TFYwWExvRmJUcnZpVUhBOGZXY1lZOVh5cjZTQzAtRE96UEdZMXF5SWY3bWVXYWoybDduX0JqSHZ2VVRxOUNpOGlwakdFSERGbE9iM09YMDF2LXVmSEE2ZmVQVQ?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 19:38:17 GMT",
-      "description": "Targeting Cancer’s “Dark Antigens”: $300,000 Award Supports Off-the-Shelf Cancer Vaccine Research Oncodaily",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "research",
-      "articleLabel": "Research"
-    },
-    {
-      "title": "Anvisa Approves First Trial Phase for Vivaxin Vaccine - Denkstrom",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHVvVUxZeGRIT0J3dDN3RWFCcjI5Q1lXRjJHSXprUUxFQzZxd2pITVE2UVJ6WkxXeG1adW8tSnEtWkp4TkNTNTNzSEl1eWljR000VnBYUkQ4VXVqNmkyYTBTQk1NYi1WdXpqSHJMWTd6TlNZN0tqRnJaTERPaGQtLTVTeEpSS3lRSTlhWVI2clRadw?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 18:32:07 GMT",
-      "description": "Anvisa Approves First Trial Phase for Vivaxin Vaccine Denkstrom",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "research",
-      "articleLabel": "Research"
-    },
-    {
       "title": "Boy, 11, in intensive care with flu-linked brain infection despite vaccination - South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQazR3czJkaFdjb3JUU2cwMUM5ellxR3V1RXJJRm5aa0ZlYTFCLWVqRVgwMU9KMFdsX0oybHBVbWhiT2xfS09vZkV4ZDRPd3JxanFiRDBGMGZLbS1JV0pzakJkOXl1VzdSMjFRWk9NTGlNbmpOLUExS29ZeHNlejVCTXlhUFQwZzlGbDk0ZjJGT2lBdkw2X3ZaM0hsXzV5UkxJdFFyVXhGRXZFOWEwRWx5QjBqU3lpdWpENXZYcWJFZC1NY2hjMFVxYUZqNGtKOXkyejJpSGxR0gHWAUFVX3lxTFBKRVVJZUxTQVdMNWtHN3BGNURaSnpiUHJVTFFxb1lSZHZRWHVCRE52Z0g4WFdycXRCdVNiTVNGOXdBbExEeF92eXZlZG9uU1hxVnZKS3FjYmdoU0pjTy1qVkZvNHRSclN1dWtZbG16eUY2bHpZcjdpNDROa0x3c3RhWmVCZ3NwWV81NzNZblI5cnh4aWdQOHZzNkh5allBZldrWTRZOTJPNDVlTXc2NzJLWG5TUjZCc3lweEdIUEVnVGFMR3hiN20wdFRScVBhVXFkNHN0cWc?oc=5",
       "pubDate": "Fri, 25 Dec 2026 11:45:59 GMT",
@@ -224,10 +250,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "Fourth measles case identified in King County child this week - Public Health Insider",
+      "title": "Fourth measles case identified in King County child this week - public health insider",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFJkeU9VRDY3M0tSVWZjQjMtSG8tV3ZPT3pBVFZLWWhtRWVnVzZLbkxCR21hY0hYSjIyS2dNR04wZXNFWmVBLXJFOTNWd01YMXpDM1ZzVXdrZ0x5cUlnellxYWVSTy1uQ3dpU1RCVVdSaFhjMmZKWjl2NlBzSk42QnhBR1dHazdrV1ZnbkszS0FrbDdmRzNQVW5NV2dMZVhfY3lBTmgwNGvSAa4BQVVfeXFMTjZUX2YycVhsS3k3ZDBid0xDRTQ4T0hPWTdfMmNWR1VpQXFFaVYtekU3X2xEcjkyMnozY0xFNzJ2aUE5aFVWdU41dFpZS080R29xOWh1WFZ3OWQxeDZ6QVlnOEctZDdRQVpUVlBxS1R4OU4zWTdidGdGa29pQTdVVHdkSDI4b01ZYXV4MVoyU3JIWGpMUHdMaldva2Zwd2FHc29TZnFOUHNhZXl6bEhB?oc=5",
       "pubDate": "Thu, 24 Dec 2026 20:34:53 GMT",
-      "description": "Fourth measles case identified in King County child this week Public Health Insider",
+      "description": "Fourth measles case identified in King County child this week public health insider",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -263,15 +289,15 @@
       "articleLabel": "News"
     },
     {
-      "title": "The CDC's measles plan is a start. Now it needs funding and teeth. - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNckpjVVNpTTl2dExtWUZTM0lVWGR1bFJzRXliWlppVF9oV3ROYzZLSVhVSkJqYUMySnhDdVZGSnhmeGduelZ2MktMWXVyM0RnSDBiLWplTXNtT1c0Z1YwRmtEZmRmSmo4cVRCS2xjeE1wTWVMUHMwVzlJQnZiMXg2NTFlVHlZdFd2RTNWOUk1Q05UQlBGenhMb0lXOGF4Y2U1LV9qTFV3VQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 14:26:04 GMT",
-      "description": "The CDC's measles plan is a start. Now it needs funding and teeth. CIDRAP",
+      "title": "Patients vaccinated against mpox experience milder illness - CIDRAP",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRUJrUk4xcHhhZm9xQWVmM1U5ZlE1ZzVJSml0ZlFpLXd2RUNzMGhhY1RiS3RGZXJQV0RtY0xHNUp3U3ZVNVE5bllwVTBySHNzcUVESG1lNjJHbE9LTUZsRGVuYnhzUlk2OEJSdlo1LUxSb3ZUc09hUExzaUU1RTlXdmRoREp5bE11eFJOVkl1bEl4N21y?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 14:08:00 GMT",
+      "description": "Patients vaccinated against mpox experience milder illness CIDRAP",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
+      "vaccineKey": "mpox",
+      "vaccineLabel": "Mpox",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -285,6 +311,19 @@
       "sourceLabel": "News",
       "vaccineKey": "general",
       "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "The CDC's measles plan is a start. Now it needs funding and teeth. - CIDRAP",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNckpjVVNpTTl2dExtWUZTM0lVWGR1bFJzRXliWlppVF9oV3ROYzZLSVhVSkJqYUMySnhDdVZGSnhmeGduelZ2MktMWXVyM0RnSDBiLWplTXNtT1c0Z1YwRmtEZmRmSmo4cVRCS2xjeE1wTWVMUHMwVzlJQnZiMXg2NTFlVHlZdFd2RTNWOUk1Q05UQlBGenhMb0lXOGF4Y2U1LV9qTFV3VQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 14:03:00 GMT",
+      "description": "The CDC's measles plan is a start. Now it needs funding and teeth. CIDRAP",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -406,19 +445,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "Parents say Three Village schools rejected vaccine exemption for 5-year-old after brain surgery - News12 | Long Island",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOU5Od2pEWEZRUDBSZElJM2dqRWZiTGFxVWtzZ1hCdjhxcmcwREMwc1FQdlBaNkNMdW04SDJmVmlGTUhiLXB1dy11b2JYS0lPV09vOHFTb1NmdV9aMERzOEpKUVlnaVA0TVlGX1ZJQXgzajJCRGUwQW91eUNDMHlodjZObHplS3g0ODhkRXNfLTZpY0p6Q3ZiS1NzZndyM2pHdTRaR0hYejljdzc5WDhkTVNNWWpMRks3QTMzNDJkTnVETHpXaGFkU3VhaXBnX214d1VVeDRjNDBnQXFWbWIwaXRPNW1CTUFZRG5oWS1wREk?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 03:34:11 GMT",
-      "description": "Parents say Three Village schools rejected vaccine exemption for 5-year-old after brain surgery News12 | Long Island",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Were you at Nemours Dec. 21? You may need a measles vaccine now - Delawareonline.com",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTNQcHg4NG56NUgwUkt5a2IzMnRhdkF4UF9GS0h1SThYVXJKTDE0RXN5YjUtbGRLV3NNamk3bUZTRi1FdkYyLVFqRE02d2l1MnE5anlXV2I4V3ZHYzl2YUdwZWFDTE1PRTRLbE9yRUZwVnpsMzZpTjNvMHBuZjFVbFdqeUFWQWo4YThhTjNjTGxXNVdKZUtxRTQzZGhQemlnVlM1QTVlV1plTk9HaER3UzdZMlpYWENvbFBiNW9iVllyOTg1?oc=5",
       "pubDate": "Thu, 24 Dec 2026 03:01:00 GMT",
@@ -519,19 +545,6 @@
       "sourceLabel": "News",
       "vaccineKey": "general",
       "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "21 Clark County residents potentially exposed to measles; health officials urge vaccination - Springfield News-Sun",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOTnM1b2Roell5R0F6NGtrM3ZwaHRsU3FMMTFZR0w5N09UanluV0FaQVBFMk8yc1RsSld4c21uWTVpdUhlMmlkMElOMF8tVHRWMHZUQ0Y1ejBkWVZRV3U5RVJhMnZKeFFNd2FteEIwdU1zZEhzS010MW9lLUxSenF5YTVMWVRQTkR2X1JfQmhjVFlwYnV6U291VkM1aEJTTUdfSU1qUjl4ZmlkVDVrYVF5M2VCcmlVNWNQYjZFTUlNV29hMWZBWmZKNDZ3ZmdGQmtXTzQ2T1d3cUVVMTFzenJVQkg1VmJma0xIUUQ2TXlhYmVXb0JjcGJ5eWUxZ2dBT0dKVk1jTjJqX1VOd1p4MWc?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 18:05:28 GMT",
-      "description": "21 Clark County residents potentially exposed to measles; health officials urge vaccination Springfield News-Sun",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -718,19 +731,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "Clock starts ticking on Moderna/MSD's skin cancer vaccine - pharmaphorum",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTU92MzcxMzNvQWpGejNVNTRNb0JiNTluTU1majU4Tnk2bmlTUlAwWWdDZFFCX25vd0FfdllqSENyUDZVbGVLR0l4UFhMbWgtby1sTlBQNW03VVNDNXVzTWtnLU1FZjhGaVdjYlNQdUhYZWJwYklQTnIxeGc2SVJDTmlzMnVrS2NXbkE?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 10:19:01 GMT",
-      "description": "Clock starts ticking on Moderna/MSD's skin cancer vaccine pharmaphorum",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Update to COVID-19 vaccine composition - World Health Organization (WHO)",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDUtdmZ2M25XeGlrbU5OOGRvcC10dHZoVWRBY2hVY1ZRdzVQcXBLM0tkX1dnRlFSR1FxMUxjNl9Ha3FVUU9yZXlHZXpKZmIzbjltOTNaOHZ1M0JUdEg2akd0V3VxZ2ZUWllETnJoeFNrdUxzanJfaWF6MXdyRkNFZ1Zyckpzdw?oc=5",
       "pubDate": "Wed, 23 Dec 2026 09:01:46 GMT",
@@ -770,36 +770,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "Avian flu vaccine programme ’significantly closer’, report claims - Vet Times",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd2RFNENIdzFyNkxXcTJjcUFlVUdtQ2QtQXFTRlZCMHFxdU40dXI0TnFhajhIS2F5WTVJUkpmTC1CRjI4RzJxRlBrT2RTcGp5c0lBOTRmWEp2QV85Qkt2bEJBMjR4RXU1V1JaQ0QyRmJyTVRibzVwOUhVSmNETkJvdHNTQ0xFM05wamNORDd6TkJZNXhMM3dxS2dtVXFPdzVIbWFXNTBZZjBmbXc?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 03:37:09 GMT",
-      "description": "Avian flu vaccine programme ’significantly closer’, report claims Vet Times",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "flu",
-      "vaccineLabel": "Influenza (flu)",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Experimental Alzheimer’s vaccine raises hopes - Semafor",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNW9GaGlOTmNocmNIQUdlYVltUlpkQUd1eFlLTjhSOVRPY1dGLUZRa19qVEhrMGtTbGNzM0lKQUVVQldsbEJPUUNiWGlqeF9MVlpLamp3YUItZnlDOXlYTE9pWmxUUklDNDByYkx5MDlxZWxUREdhSnVCTGFVa2xQLWk0bzYzbGFCSXc2TUxQSDA?oc=5",
       "pubDate": "Tue, 22 Dec 2026 23:34:00 GMT",
       "description": "Experimental Alzheimer’s vaccine raises hopes Semafor",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Experimental cancer vaccine could transform the future of cancer treatment - Texas Public Radio | TPR",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOUgwU1JqdWl3Mm9qWnhER0swbkF4dmUxbEVzMGZRT3hpM042eUoyeGFjWGhVbEtUbFBCS2t0T05kajNjOTNKTUZhUlJWQ2ViOThxSTZqd0FQXzNwaTdJSjJPbU85TlNsUWJHbjhjSkRxQzdwUGFCUmpuaktkZ0F1VlhlS1ljSkNyamNBRDhKcmFkdG9yQmJHbmx1TGhOZ1lnYjNYWWduOG9zUnc3dklIbnItQ0dpZzlsNkRaSmcta3BXUQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 23:04:53 GMT",
-      "description": "Experimental cancer vaccine could transform the future of cancer treatment Texas Public Radio | TPR",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -874,19 +848,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "CDC releases a measles-response plan, but it's short on specifics - NPR",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmtHTTVERER6bEFCU2NOMFppQnBKemdlcWJYcjFRSHZuXy0xdUF5X2o0c3ZJVTRDRDBIdVJRdlhmeXA4TEtJaG8tM0Z6NjJkU0NLQUxJNkllYnhxRUZPWWpnY1dZYlR0a0JieFM3RFpSdDFEQ3V3Y0lkbTlxSkp5cHBJcHB0d1RZTmdwejRkM1RPSHFsNUpJbVVWRjRnbkJ6WHZONUdpZjlHeDFE?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 17:51:18 GMT",
-      "description": "CDC releases a measles-response plan, but it's short on specifics NPR",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVNZRGYtbEtnU1Z4aHFtSm1SZUtQTFR4Z2JhX3oxamEzcFJoWEY2TnFzZjFwajFrTnczbDhoSURnTG5KWFNUVXJUUUxTSHNBZEx1VmNvNDViUk9Zb0Y2bFZOQVdKMW1MYkpIQUhXRzZVY3JZY0hxTHJHOG5mT2V6WQ?oc=5",
       "pubDate": "Tue, 22 Dec 2026 16:09:59 GMT",
@@ -948,19 +909,6 @@
       "sourceLabel": "News",
       "vaccineKey": "measles_mmr",
       "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "RSV vaccine effectiveness persists across two seasons in older adults - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1lkcGRuZUowRkVXaVFSeFZfTUtiQ1dSQ3o0SjY4MUtLT1VEejJFY0JXUXpsR2VZVDJadTN0OE1mTG1RNmxDZWF3RzVMaDZBTEhWdXM0MFh3QkdtNzF4eU5sdHprVk5ncDhNWlh6S0xodzFpRFBrWnFWRGJHZFkzanRvN3p4N0VudlNrYVdTM0wtTFczLVN3alc5WlF6MFdVR290MTNpQkVscXZZU2JRREdNc1BEX05V?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 05:11:00 GMT",
-      "description": "RSV vaccine effectiveness persists across two seasons in older adults News-Medical",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "rsv",
-      "vaccineLabel": "RSV",
       "articleType": "news",
       "articleLabel": "News"
     },
