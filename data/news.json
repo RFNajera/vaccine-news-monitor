@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T13:04:23.786Z",
-  "itemCount": 65,
+  "updatedAt": "2026-12-27T20:05:12.080Z",
+  "itemCount": 66,
   "groups": [
     {
       "key": "covid",
@@ -10,12 +10,7 @@
     {
       "key": "flu",
       "label": "Influenza (flu)",
-      "count": 2
-    },
-    {
-      "key": "rsv",
-      "label": "RSV",
-      "count": 3
+      "count": 1
     },
     {
       "key": "measles_mmr",
@@ -25,12 +20,22 @@
     {
       "key": "polio",
       "label": "Polio",
-      "count": 3
+      "count": 5
+    },
+    {
+      "key": "hepatitis",
+      "label": "Hepatitis",
+      "count": 1
+    },
+    {
+      "key": "pneumococcal",
+      "label": "Pneumococcal",
+      "count": 1
     },
     {
       "key": "chickenpox",
       "label": "Chickenpox",
-      "count": 4
+      "count": 3
     },
     {
       "key": "mpox",
@@ -40,10 +45,153 @@
     {
       "key": "general",
       "label": "General / multiple vaccines",
-      "count": 28
+      "count": 30
     }
   ],
   "items": [
+    {
+      "title": "A vaccine without a fridge? What the study shows - Denkstrom",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUnQ5TWluN0ZJYlZiVG5KMElrMVViWFlnWDdTcWJzdnFRczR1ekZGTHN2Y3ExM3lvNG9heGlxUDl4NGZwUTgtX3pTbkxVVjFyZHdoMFZjNlRVaUJjTm16dkxQYjk3MXVlQm4zLVRidDFiejZCRkdKaXhfaWFLSmxOTA?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 19:44:53 GMT",
+      "description": "A vaccine without a fridge? What the study shows Denkstrom",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "research",
+      "articleLabel": "Research"
+    },
+    {
+      "title": "Role of Nanomaterials in Medical Vaccination: From Carriers to Immune Engineering Platforms - Cureus",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYzZrRUJMYkhRVUZqd1FMZm9wa19fMlpSS1hWRG5JQlVkNHBKem8xTXVFOThKdkdiMy0zZGhMWVpmUXFGZmowbWlrLU82TUI2UGhRU2lYZ2VuY2ZGSm5uYVFiV3JpdmY1MnlhQXBUWGdGR0J1ZEl4bmV5eXVhSTlKb3Q0b05FOERzUy1tZlB1OFRZTTV1WFZOVTZGX0kteTFwVGVqZ2xTTi1ncXVLY0t0c1JOcUQ2N2VMTzIxdjNNbkFOaXNiWUFrZg?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 18:44:01 GMT",
+      "description": "Role of Nanomaterials in Medical Vaccination: From Carriers to Immune Engineering Platforms Cureus",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Egypt’s GennVax, Saudi Avalon Pharma sign MoU to explore vaccine manufacturing localisation - Daily News Egypt",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbHVhVHpqMXNpN3VoRFNjeFg1STd1S1RVRFI4UFgwTzZweEVNWHBqYXNkdU80Q1ZSNzRrZjdrbUFQVWN6c19yNFVjTDNwTk44ZXdqaFd6M1NXTUhlYU1RQlZseXBrYmt1bXdFNzU2Ym9hT3NDcjUyM0JYNzZFeXJCUXYxZVUxZzZDdy1aNzd3MWJjY2sxYlJGc3hKaElDMUl6aFd2cW43WmVEeTduaUZPZU5BVmpvSW8tX0Rna1B4Z3R4OGlOOGxz?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 17:58:05 GMT",
+      "description": "Egypt’s GennVax, Saudi Avalon Pharma sign MoU to explore vaccine manufacturing localisation Daily News Egypt",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "2026 Vaccines Highlights: Top 10 Most-Watched Expert Videos - Contagion Live",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSHhKZFY5VnByMmc5ZTJobllYTmNheEgtVlU5WlBlVlROb2YwWXlqZ3JxNkd1Z1NDd2pEcThFV2s5SGRvaFRUT09ia0RTTzhVQ3VjTWE5RlFsVThyZ1liblctYjdxVDVMU25QM3VyTEpRbFJLcXpxckZYSmNoOW5ScWFpNnhvdW8?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 17:08:38 GMT",
+      "description": "2026 Vaccines Highlights: Top 10 Most-Watched Expert Videos Contagion Live",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Slow progress in KFD vaccine development raises concerns - Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRFlDYk5zVW1oUXZqb0ZhQUE2UWpvdVJGRlBqZDlRQjZRODZxOGZ1Vm1rb3ROUHRpNWVqTzJJekVSczNBSWQxOTl0YnlBNE1iQlN5NmpUWi16Qy1uSnp0MGVwZkQzOXF5SDlrbkplYlZKSFFoVzV0QzlHMWRPY2dmeFdnbHkycXRjbENuWk0zWkJ6aW4wZGI0aF8ybDV4eXRIdGdVRm0zREEtaGxyQnc?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 17:08:36 GMT",
+      "description": "Slow progress in KFD vaccine development raises concerns Deccan Herald",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "EMA Executive Director Discusses Vaccine Regulation and Public Communication at October 2026 Media Workshop - www.geneonline.com",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVkNITURGdk9ESFJNcTd5MXdoNThON2NVNURTellBV25Ta3o0aFJYMmdZSE56YUp6cXFVbTVJSVVEbVYyb2ZZcldHZW1BeEJ2RjhUUFhGc2RvUEVBMTg4bHJlV2V2cm0tX0tmUFo0MlpudHVWWTMtZ0pPRVB6MENEQ1N2TkpOTklKSlhhbUYtZTc1SXQ3Q2lzYUVGVEpyOXVpOWVHSm5tNHRkWXdtYUNzQVRIMFJWRldhcDlCZlZTRldZbWxxNGRvVFIwQVlpUm54?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 15:54:40 GMT",
+      "description": "EMA Executive Director Discusses Vaccine Regulation and Public Communication at October 2026 Media Workshop www.geneonline.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "UN: Insecurity and Funding Cuts Complicate Polio Vaccination Efforts - 8AM Media",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYjg0RnVZS0JXYkhKMWRpM3htcHZYOHVXOXBha3pjUDVMa0lsT0drd3Nwci1MSU9PSGZMWC0xUHNKNTdlWi1FZWtiZDQxR1lTQnFIU0pWRWlleExxaUFWaEFTX0dTTXNpWWxSa3NhaE9qMDJMaXFqYkJCUHdfNFpMZFZlYVRDU1RVazRYUk9iMVEySWRp?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 15:24:04 GMT",
+      "description": "UN: Insecurity and Funding Cuts Complicate Polio Vaccination Efforts 8AM Media",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "polio",
+      "vaccineLabel": "Polio",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Cancer treatments leapt forward in 2026 - Axios",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPTnFMRXZVNjlrNEJjZjl5d21yd3lFbVdEeDhtSFZicUFLajNjZ2xtOFkxTGcxQWk5WXhhMU5HZkNkUE9yMDlwTTdydWppZEpjeW83dzFDeHR4Wkw3NVVJVnVXTQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 14:28:25 GMT",
+      "description": "Cancer treatments leapt forward in 2026 Axios",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Measles case confirmed in Eaton County. Others may have been exposed - Belleville News-Democrat",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KQ2ZMcmtYaTdvMHgxNzhDQnh6NUw3UTk5V2FYSnJqaVViQTNsY2tLMHNPSlBnWmJNUGVxQXBrSlRIQm9Ickg0WmlYd3dwZ3lKOTRtS21semVLa2JKbVdMT0ctQzZ2dEZaaENCUnJFX0NwT2Vaa2FJ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 14:23:00 GMT",
+      "description": "Measles case confirmed in Eaton County. Others may have been exposed Belleville News-Democrat",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Good news you may have missed in 2026 - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TUWg1amhMX3RGTk83MHY2dVJQYTdZUnpCeXlheUZTYW9hYzBsZmtWcXA0SmZtX3ViaGhLbGNYejZhQU1iWW55VElHSHlLSnlIQm12c0c4RHBLai15YTU4YWZRdXVtU0d3RGVBeFlrMkEwMGxYUEE?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 14:18:03 GMT",
+      "description": "Good news you may have missed in 2026 CBS News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "hepatitis",
+      "vaccineLabel": "Hepatitis",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Pneumococcal: Most-Read Stories of 2026 - Drug Topics",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3bUNQV0pVU3JBa3pfQXhLU3J4dk5lcmFYME9uM0VpX1dYOUVNcW45NVpnZzJKdDlrN0hJVzVaRU5MWXBPZUxzWS1IcWVxQkdGMVFCRjZVQ1NIMUxlVGNOdGFiRVgyNmUxUVQwRTRhZUVra2d2Wnc3aEdR?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 13:15:27 GMT",
+      "description": "Pneumococcal: Most-Read Stories of 2026 Drug Topics",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "pneumococcal",
+      "vaccineLabel": "Pneumococcal",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
     {
       "title": "Experts warn of ‘massive surge’ in measles cases in 2027 as vaccination rates decline - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzEwVEl4czRpZkNmbFFnSjBZQjJuXzBHcFVJRWF0X3VHMkpfYnFfeEp2alBKWW9ldVJpcENnWWNmZmxTMUJKNUJfbnh2em5aa2ZKRm1CWERmRk5iWWlIUUVOZlpSSWgzemZwRGlkMXRVcFV6Yy0yZEo2WDZMY2FoYjhiS1d3RGx2OHc?oc=5",
@@ -97,36 +245,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "1 measles case confirmed in Eaton County - MLive.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFFDaGhBRVhWLUZHVUp4V3k3ODlMOUJDV2RfTmhOSWpOVF9zcVpxb3ZfbV83T3BXWVNPMktNRVJReFp2bXJwYlVlQUdMSHNSa0wtYlFrX0RscVJacGthUGJ2UDN4WFhnN1JMSmdFZExBWWtUTl9kbF9DMmRsbTBuRFpVdFM3RFVVVUNjZV96MU1SUjln?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 01:27:00 GMT",
-      "description": "1 measles case confirmed in Eaton County MLive.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "23-Year-Old Illinois Man Dies from Rare Tick-Borne Illness That Has No Vaccine - People.com",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEN4aFNaMmRTVmhvQjFSVzg2cW5pR0RmQ0tMQjU0OTlrOTVRRk9JQU1pdVp1M19XOF9mTnFHYnVnd3VQMWt5ZFFhNDlMaFZ2ak5wNFlZVzlNQ2IxeHFTcUlXa3V1bmFQa19zUjJmWVBBd0J5M2U0cUkzUmFTdUQzakUtdzFHNWZQdTI4YjBtR0V3Q3EydHA2S0l3d3djSjB3alhuX3MyNA?oc=5",
       "pubDate": "Sat, 26 Dec 2026 21:01:08 GMT",
       "description": "23-Year-Old Illinois Man Dies from Rare Tick-Borne Illness That Has No Vaccine People.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Washington health officials warn infant immunization rates are dropping - NonStop Local KHQ",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV0J1ckNxY1Q3Y0NDTE55ODh3TUM1eExpaGY2ZXRYM0ZGOEJJbmkzb3FTSFN4dm5sMURBeXRqQTdEdTVheDlmMW9PX053a3luUk4tcmZIQnBvbXJpQ1dVeWxiZGVvcVk3dlkzWkVGdldPUVFUOWJDcTJ6cTNLTkd1ZVpsaXhLdXlFT3V4Z1BGNVhSZDZxNWU2NEpWR2JYc1hoUlpiNTcxNnkzbnlVa0dadUNJeVlabzlWLXhJVWVzQ2RET21Ea1JNRlB2RzlXZnhaTjhDTmhPVlZ4QmR2ZFpv?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 19:22:52 GMT",
-      "description": "Washington health officials warn infant immunization rates are dropping NonStop Local KHQ",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -145,32 +267,6 @@
       "sourceLabel": "News",
       "vaccineKey": "measles_mmr",
       "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Medical Minute: MMR vaccine offers strong protection against measles - News On 6",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDN1RmwtajZiclJ1VS1QenBNdFNCRHRDVkQyazhnQ1B1dTdxOHAyc0pZSnc5QzRMUlJ2Sy13MTVBQldWV2pzYnVxUFEzc1JyRUpBWjVHSkd5SjF6S0J6ejAydzVudVhoMnZfa3hoXzN5bUZXT2U5NWsycnFoLWRpVVIwZVVBY3hCelA1b2tLZXM?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 15:04:35 GMT",
-      "description": "Medical Minute: MMR vaccine offers strong protection against measles News On 6",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Aid cuts deepen Papua New Guinea’s vaccination crisis: ‘A time bomb waiting to go off’ - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdFdkQ0pka0FoR2VxU0Y0YkxYM3RtaW5HT3pSbzlrV0thZlBHLXp2bmVlbFNfTnN4WXZqWGk5alpuc3R0US01d0dZZG1fX0tZcXZickZVSnBEcWp2YmNMLTB3R1Bzd0E4RHFWTXJ1ZFVGcVJvOXpKeDdVSGJsa3pHM1NRWmRrZXM1VmdlakNBWm9zRl9EMjdFMjltbUVRRUE?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 08:43:00 GMT",
-      "description": "Aid cuts deepen Papua New Guinea’s vaccination crisis: ‘A time bomb waiting to go off’ The Independent",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -318,15 +414,15 @@
       "articleLabel": "News"
     },
     {
-      "title": "Anti-vaccine analyst preps vaccine refusal bill as she begins term as Alabama lawmaker - Alabama Political Reporter",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVUFUUWRPOFc5ZjRha2YwSGpoeFQ3a0piQzVoM3hVc25DSWxfN0dHV1d6YlRMY01pdEN6V3B0TS1SSTNmdlQtb09DWVVxc2xMZVN2UTNKeHJnYVlZMFJHUjkzWlVXVlpmUGhaclFRYmE4QkpJNXR1ZmZNM1E0R0F0b3dQX2QzWHpnOUxHYnRKV1ltWVZlT2MxcEdOdWVDdkprUkVPSEpXdWtWTFV3UDRvaE9xbTZ6cTlYNm53bU9leGxnWVZLQU1TNHNPdw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 12:26:00 GMT",
-      "description": "Anti-vaccine analyst preps vaccine refusal bill as she begins term as Alabama lawmaker Alabama Political Reporter",
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states - Welcome to the United Nations",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVdfbG5PRGV2RHVOTEVyOGhjUGg4SjJoLUdKbWhiRVVUSmo2WlJhbzAzaFZBNDFwdkJCdXRfSGhpeE45T1ptWm1VNTVVU0JKbkpjWU1feGxDa2dFV0dGLVRSSmgxemVBM2dxXzhnLTNsVWZGeGp5VlNoZjUtNXlNbVJ4M2tzd2Q5WUxtVzlTT1dVRmc1aDRaUmhadkxSTHV2SklyOWJCRkRlNmNDeWxIbTFB?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 12:00:00 GMT",
+      "description": "War-torn Sudan launches polio vaccine drive in 12 states Welcome to the United Nations",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
+      "vaccineKey": "polio",
+      "vaccineLabel": "Polio",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -474,6 +570,19 @@
       "articleLabel": "News"
     },
     {
+      "title": "UK makes progress on avian flu vaccination of poultry - WATTPoultry.com",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR01kRmRLV2RyQUtjWkpTVUtVbnBXOWQyVTlWb1JuUkhFRXVLRGR6UjNoYzNxWktUV1lscUtUZ1RydEJPV3hibmQ4NVg3YndlbXNvbWVsMm40ZGtlbDNiaHhVWXd4R2lVM2VzSXh3TkMwN1dlRlVRU1BzeTAwMVNTZmwwOWViTHZ3Y3VGa3JnM3NheUR6cXhET1NJeFJtN1dFcG1PbVg2R1JFZmxTUlhLNVJNWmd0R2JPckQyRWhBcHpMTmlwUi1lRjRxc0M2TVo2LVFWRzRBT1htdw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 19:58:28 GMT",
+      "description": "UK makes progress on avian flu vaccination of poultry WATTPoultry.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
       "title": "New vaccine tested in mice may prevent stomach cancer - STAT",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb1Jyallsc09tTDk0RDRzSXNyRWxaTjZqRk5LYzFrdzBLOFhZbUpMaS1lY3AwWW51Q1ExaHlsVXVCSS03SHY4QnBrLUZJX08yY1MxSWgwOHdXc2l2VENrMVdFb05qSXpBaHlaQmFEVHA3VXhzazU2VGFPR085NTQwazFRZDBFM0Y1Y3pIYQ?oc=5",
       "pubDate": "Wed, 23 Dec 2026 19:04:17 GMT",
@@ -522,19 +631,6 @@
       "sourceLabel": "News",
       "vaccineKey": "measles_mmr",
       "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "2 seasons of RSV vaccine data estimate 60% to 70% protection against poor outcomes in older adults - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdGs2WFBPR3BlODd6aktYeEtBemNROGdpWFJNVWNXVXNpT1hiRC1pc3hGTjVNNEdVNHAyRDVtNVVMUEVCMXp4dFUyTGdpcGlpcmlmWS15enk4Y0p2OUViU3l0YUhSOTl2alRnUEwwaUpFSjZqblhkaHN1b21xZ2xrZnFjUE1tTk54S3lubHFHQjhCZ3dXS05VLXBtamltRDF0aUluX3lUSW9GOEZZbUNTY3hKakxlajBzTXJnN1NUazluQQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 16:00:00 GMT",
-      "description": "2 seasons of RSV vaccine data estimate 60% to 70% protection against poor outcomes in older adults CIDRAP",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "rsv",
-      "vaccineLabel": "RSV",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -656,32 +752,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "Avian flu vaccine programme ’significantly closer’, report claims - Vet Times",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd2RFNENIdzFyNkxXcTJjcUFlVUdtQ2QtQXFTRlZCMHFxdU40dXI0TnFhajhIS2F5WTVJUkpmTC1CRjI4RzJxRlBrT2RTcGp5c0lBOTRmWEp2QV85Qkt2bEJBMjR4RXU1V1JaQ0QyRmJyTVRibzVwOUhVSmNETkJvdHNTQ0xFM05wamNORDd6TkJZNXhMM3dxS2dtVXFPdzVIbWFXNTBZZjBmbXc?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 03:37:09 GMT",
-      "description": "Avian flu vaccine programme ’significantly closer’, report claims Vet Times",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "flu",
-      "vaccineLabel": "Influenza (flu)",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Experimental Alzheimer’s vaccine raises hopes - Semafor",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNW9GaGlOTmNocmNIQUdlYVltUlpkQUd1eFlLTjhSOVRPY1dGLUZRa19qVEhrMGtTbGNzM0lKQUVVQldsbEJPUUNiWGlqeF9MVlpLamp3YUItZnlDOXlYTE9pWmxUUklDNDByYkx5MDlxZWxUREdhSnVCTGFVa2xQLWk0bzYzbGFCSXc2TUxQSDA?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 23:34:00 GMT",
-      "description": "Experimental Alzheimer’s vaccine raises hopes Semafor",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Experimental cancer vaccine could transform the future of cancer treatment - Texas Public Radio | TPR",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOUgwU1JqdWl3Mm9qWnhER0swbkF4dmUxbEVzMGZRT3hpM042eUoyeGFjWGhVbEtUbFBCS2t0T05kajNjOTNKTUZhUlJWQ2ViOThxSTZqd0FQXzNwaTdJSjJPbU85TlNsUWJHbjhjSkRxQzdwUGFCUmpuaktkZ0F1VlhlS1ljSkNyamNBRDhKcmFkdG9yQmJHbmx1TGhOZ1lnYjNYWWduOG9zUnc3dklIbnItQ0dpZzlsNkRaSmcta3BXUQ?oc=5",
       "pubDate": "Tue, 22 Dec 2026 23:04:53 GMT",
@@ -734,32 +804,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "Moderna and Merck’s Cancer Vaccine Put on FDA Fast Track. Bigger Tests Are Ahead. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uU082OTBpQWhmeHAtTy1Mdmw2NzhIZ1BXR1RpbTJZcGI2RWlyNXFNSVRiOV9OeGRqMTN6OVA2VmhlRkw5UE1UYXBNUjVhUGFRb3ZPMzFoWVozR1Y0TDdoamxwY2JnRVBiTThLajVJd1llX0JuVXNFZVFmUGM4a0k?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 19:13:00 GMT",
-      "description": "Moderna and Merck’s Cancer Vaccine Put on FDA Fast Track. Bigger Tests Are Ahead. Barron's",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Miami chickenpox cases surge 50% as Florida pushes to repeal school vaccine requirement - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 19:06:00 GMT",
-      "description": "Miami chickenpox cases surge 50% as Florida pushes to repeal school vaccine requirement CBS News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "chickenpox",
-      "vaccineLabel": "Chickenpox",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "CDC’s new measles plan doesn’t say the MMR vaccine is safe - https://www.celinegounder.com/",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWYxYWFycktvY0FfM0pjdlFRclItZzRsQnNOakRhSl8yeURzR0dyaWJIYmFVQmhVVV9hR3BFZnBoc1pMQUkxNkJDRXpyOFJ4M2xCXzlBUWk3SUplcHc2MUNtV0gxREdobEVIUGtrWm5rb0I1RnF4cjFJZHpHTElEMjZzSEI?oc=5",
       "pubDate": "Tue, 22 Dec 2026 18:48:25 GMT",
@@ -799,32 +843,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "US FDA grants priority review to Merck, Moderna's personalized cancer vaccine - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM1pZUEVSU1FVR1hzUWFQdEhaTEQ0S0ZucXlHRzNXOWIwT0F0UXE3ck5IRUdFSllBRm9tbzJvaFdnM2JpdGQ2V1dfalNlSEwwRGtVTldtMVlNcU5JVURiN2UtOWFPVHJLNkVKZVRtX1o5MnJBTTlRczZPNFpzaEs3WXVRSzVnNGI2R0JlSnRxRS1SR2ZnVDNHdlRMTXc1NTJHWWV6ekNxNFJLWnc5QnZfQ01HVS1uSjZhRUhkRXh2T3lkVXM?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 15:47:46 GMT",
-      "description": "US FDA grants priority review to Merck, Moderna's personalized cancer vaccine Reuters",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Nebraska doctor says trust is key to advising pregnant moms about getting the RSV Vaccine - Nebraska Public Media",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWWNQYnIwTGtEdGN6cWd1c0ZIcktOTFFkeVJMNVI2bWlxLXJ5RXV5MUZWQUV6X2tfcHV0ejN3aGhGMVNSTXRWdWIzWTdEOVFyN3NpM1laRGsyMW9pLUNVY2ZqalFXeEJZRm1fQzU3bnJqSlFtdHRRQXRIb1NUNFZ3X2N3Zm4yeHRsUjF5NDNuanhQMjdvcWUtZ1lkblNqbWVOdjNYUlBuNExYVGFRamltVV90UEV0dW1sOFhFeUdpTGFlVDRUT3FlZUktUlM4WkpkRVVTdU5QVktIYmpJ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 15:32:21 GMT",
-      "description": "Nebraska doctor says trust is key to advising pregnant moms about getting the RSV Vaccine Nebraska Public Media",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "rsv",
-      "vaccineLabel": "RSV",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "ACP Endorses 2026-2027 Flu, COVID-19, and RSV Vaccine Guidance - The American Journal of Managed Care",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZGs2VUhPUnptbWh3N1dtazZnQmxIem4zRUFYY3VYRXZnS3JHTnJrN3dlMWQ5anRNdXR1WGhBTkU4UF95QVRGRkZuYm03SURSTHZGOWJsbFNHcGlONWozU0hDcTd4VG01V0VhZ21ONFpzQ2s5eFVaVU01bm9wNGdMNEY3V29qbnpmU0JnQjFMVQ?oc=5",
       "pubDate": "Tue, 22 Dec 2026 14:06:01 GMT",
@@ -838,10 +856,10 @@
       "articleLabel": "Research"
     },
     {
-      "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 08:00:00 GMT",
-      "description": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)",
+      "title": "A Year of Measles: Rising Cases, Persistent False Claims, and Uncertainty About the MMR Vaccine — The Monitor - KFF",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbzFNb0RRQU56OFd0VmFSak5DNzV3NzA0RjZwbjM0WDhEcmhvdUZJQTI0ZkR4cHpRdkxfNjkydWpNUm5vc0FXZnVNMC1HTGpmZ2VNLXhYX0N4Ri1waXdVZkplNWdSeWtsLU5GMVlzcWthU3lTY3djU3pNRENOZEpVY25FZU9qSm9LTVNXbGtIcWtGeDJYMFdudDNnaFQ4Qkw1NzhvcUlZbHJkWllZbnVqVFRfU2ZuUE8tY0F0Z1J3NVg2dVVadXcxRXJkQ1BwT2V6ak1XNw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 13:00:00 GMT",
+      "description": "A Year of Measles: Rising Cases, Persistent False Claims, and Uncertainty About the MMR Vaccine — The Monitor KFF",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -851,15 +869,15 @@
       "articleLabel": "News"
     },
     {
-      "title": "UPDATED: GSK and Zhifei end Shingrix China pact, scrap RSV vaccine plans - Fierce Pharma",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNam1fZkRucDFWTjdyLUZteWR6QkxuMHFqLVl6U1ZsUmNuNkVILUJXcTF6dzdrQkp5RmZFLXhZWTU0bG92SWZGMlVlaHhiT095MzJzZ3RfaHZNT1lZMHBFY05Ma2JLSnZTTUxJbHRjYTBXRjlJYUJITVFkX0thYm1HUjZqaDhMTWNSQWg5ekZ3NkxDbWZkRU9vMlNqLWZ5VFk?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 22:38:28 GMT",
-      "description": "UPDATED: GSK and Zhifei end Shingrix China pact, scrap RSV vaccine plans Fierce Pharma",
+      "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "description": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
-      "vaccineKey": "rsv",
-      "vaccineLabel": "RSV",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
       "articleType": "news",
       "articleLabel": "News"
     },
