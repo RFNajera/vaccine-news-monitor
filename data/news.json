@@ -1,35 +1,40 @@
 {
-  "updatedAt": "2026-12-27T20:05:12.080Z",
-  "itemCount": 66,
+  "updatedAt": "2026-12-28T13:06:19.535Z",
+  "itemCount": 62,
   "groups": [
     {
       "key": "covid",
       "label": "COVID-19",
-      "count": 2
+      "count": 1
     },
     {
       "key": "flu",
       "label": "Influenza (flu)",
-      "count": 1
+      "count": 2
     },
     {
       "key": "measles_mmr",
       "label": "Measles / MMR",
-      "count": 20
+      "count": 18
+    },
+    {
+      "key": "hpv",
+      "label": "HPV",
+      "count": 1
     },
     {
       "key": "polio",
       "label": "Polio",
-      "count": 5
-    },
-    {
-      "key": "hepatitis",
-      "label": "Hepatitis",
-      "count": 1
+      "count": 3
     },
     {
       "key": "pneumococcal",
       "label": "Pneumococcal",
+      "count": 1
+    },
+    {
+      "key": "meningococcal",
+      "label": "Meningococcal",
       "count": 1
     },
     {
@@ -40,15 +45,106 @@
     {
       "key": "mpox",
       "label": "Mpox",
-      "count": 3
+      "count": 1
     },
     {
       "key": "general",
       "label": "General / multiple vaccines",
-      "count": 30
+      "count": 31
     }
   ],
   "items": [
+    {
+      "title": "PrePrint: A systematic review of thirty years of poultry vaccination against avian influenza in Mexico - Avian Flu Diary",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeXZPTG5aN1VFdUY4STkxWjRlUFNyb3ZncXZ4OWstSF9FNGI4RTlrLWtMZlM3bWFsckd5TGdZT05fRnExU3NockxDS0hEYS0zTzUwVEcxUkpINjlDUXpsa18zUWJrb0JYamNIM0R2cW5mdGx5SHlBUjdIblNKT0NIVHM4Y0dnY1U?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 12:16:00 GMT",
+      "description": "PrePrint: A systematic review of thirty years of poultry vaccination against avian influenza in Mexico Avian Flu Diary",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "flu",
+      "vaccineLabel": "Influenza (flu)",
+      "articleType": "research",
+      "articleLabel": "Research"
+    },
+    {
+      "title": "EMA’s December 14, 2026 ePI Go-Live: What the Vaccine-First Phasing Tells Sponsors About What Comes Next - The Clinical Trial Vanguard",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUnlrMGFQZURLZTJkMzZCSG9Oa2QxeHVkdGNHdkc0OHZIc0QwUDJZcTBkU2FBbXU0VmNHS25RRldlR205cGRScE4wdnhVWHlUZzZia2tpdDBxRzJzbUFQZ0NhU0lFUXM4UkFLa1AwYzRQUkZ2NGR1TDdBcDU2dU12Q3VSNzBJc0NCcE42NUZVbUZpMThxZWFUQ1N4cXNBS0NxanRsMkRFRllYb2dvSFZYT29YQVV6UEZ5T2h5QlVUYzEzeUFsWGJWdHgtV2p1S1Q4eGhRWUhJcnAxekZ5MlJIaTlB?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 07:51:22 GMT",
+      "description": "EMA’s December 14, 2026 ePI Go-Live: What the Vaccine-First Phasing Tells Sponsors About What Comes Next The Clinical Trial Vanguard",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "research",
+      "articleLabel": "Research"
+    },
+    {
+      "title": "Uni students urged to get meningitis vaccine before deadline - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZ0NvTVlnLVZJWTdQYzJZSkhLM1h1cnVQQTlGZ0d6VEgyV0FVWVhlVTJMMldaQmRSWlVxaEZTQ1Nwc3ZIeUtUNFpVMmxPVGtwT3FBMjRPWEJwNUE?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 07:20:50 GMT",
+      "description": "Uni students urged to get meningitis vaccine before deadline BBC",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "meningococcal",
+      "vaccineLabel": "Meningococcal",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "TB Still Kills 1.1 Million a Year. Can a New Vaccine Finally Replace a 100-Year-Old Shot? - GeneOnline",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjFFUEZtUWdzSUd4YnVXSDNNZlgyOGdHYXBab3dZWWxfb2tmM1ZTeHVwakkxLWMzTXZrS1RMQk92cjBXMnJCWWZ6QzJXRENlVHJYZmIzc1pOLUdCR09rY3RmdFVMLWpaLUMxNHQxYW1vZkhsTTZDTDh0a2pOM1RQejhTMkRBSllZUXdyamd5cnBLMmQ3RmdRYThGc3c4VDBOX2xCVkZCZ3ZmR2V1dEFTSGJreUE5Zw?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 03:46:10 GMT",
+      "description": "TB Still Kills 1.1 Million a Year. Can a New Vaccine Finally Replace a 100-Year-Old Shot? GeneOnline",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "EMA Executive Director Discusses Vaccine Regulation and Public Communication at October 2026 Media Workshop - GeneOnline",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVkNITURGdk9ESFJNcTd5MXdoNThON2NVNURTellBV25Ta3o0aFJYMmdZSE56YUp6cXFVbTVJSVVEbVYyb2ZZcldHZW1BeEJ2RjhUUFhGc2RvUEVBMTg4bHJlV2V2cm0tX0tmUFo0MlpudHVWWTMtZ0pPRVB6MENEQ1N2TkpOTklKSlhhbUYtZTc1SXQ3Q2lzYUVGVEpyOXVpOWVHSm5tNHRkWXdtYUNzQVRIMFJWRldhcDlCZlZTRldZbWxxNGRvVFIwQVlpUm54?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 03:45:00 GMT",
+      "description": "EMA Executive Director Discusses Vaccine Regulation and Public Communication at October 2026 Media Workshop GeneOnline",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "KIST and Harvard turn 10-year collaboration into DoriNano cancer vaccine startup - DongA Science",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KakhzZVh6eFpqOEQzZ2M5LVBRMkp0R0Ric3pYYnBWZHVEQkR1ZlFrRE9tTk1sZkxfSmNVZ0wtOEU2SDRuZWdvUGhZZkUzTXhubFZTYw?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 01:15:00 GMT",
+      "description": "KIST and Harvard turn 10-year collaboration into DoriNano cancer vaccine startup DongA Science",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Tracking Measles: Insights from William Moss - The Johns Hopkins News-Letter",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2RiWENWWi1vVW9PUXkyaUR4NFg4ZzNKNk5sMnNidHE1bWwyclU0YU9CN0ctTlZJSERQMDBWSVZfWXJ3aml3Q1Rpc2J3OTgyb3dBdjlsZ1dRWVc0YU5JN0RveHBQTHE0V3pJUGJHQndkX0duS3BIeFpGdEhJNjhyZktpYU5NTnBDS2VSMDIyamROZEE?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 00:02:12 GMT",
+      "description": "Tracking Measles: Insights from William Moss The Johns Hopkins News-Letter",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
     {
       "title": "A vaccine without a fridge? What the study shows - Denkstrom",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUnQ5TWluN0ZJYlZiVG5KMElrMVViWFlnWDdTcWJzdnFRczR1ekZGTHN2Y3ExM3lvNG9heGlxUDl4NGZwUTgtX3pTbkxVVjFyZHdoMFZjNlRVaUJjTm16dkxQYjk3MXVlQm4zLVRidDFiejZCRkdKaXhfaWFLSmxOTA?oc=5",
@@ -61,6 +157,19 @@
       "vaccineLabel": "General / multiple vaccines",
       "articleType": "research",
       "articleLabel": "Research"
+    },
+    {
+      "title": "Florida Chickenpox Cases Rise 14% as State Moves to Repeal School Vaccine Mandate - FlaglerLive",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaEZ5N0Jvd2tWeWhqNDhWY1hfcUpDbDBGTS1MNzRtTV9kbGxPWTQxSENtcVNFc1FaUFZyeVdDR2w1X2ZyVUJJU1k2NzlTdGNKVGtsMEd3?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 18:51:33 GMT",
+      "description": "Florida Chickenpox Cases Rise 14% as State Moves to Repeal School Vaccine Mandate FlaglerLive",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "chickenpox",
+      "vaccineLabel": "Chickenpox",
+      "articleType": "news",
+      "articleLabel": "News"
     },
     {
       "title": "Role of Nanomaterials in Medical Vaccination: From Carriers to Immune Engineering Platforms - Cureus",
@@ -102,80 +211,15 @@
       "articleLabel": "News"
     },
     {
-      "title": "Slow progress in KFD vaccine development raises concerns - Deccan Herald",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRFlDYk5zVW1oUXZqb0ZhQUE2UWpvdVJGRlBqZDlRQjZRODZxOGZ1Vm1rb3ROUHRpNWVqTzJJekVSczNBSWQxOTl0YnlBNE1iQlN5NmpUWi16Qy1uSnp0MGVwZkQzOXF5SDlrbkplYlZKSFFoVzV0QzlHMWRPY2dmeFdnbHkycXRjbENuWk0zWkJ6aW4wZGI0aF8ybDV4eXRIdGdVRm0zREEtaGxyQnc?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 17:08:36 GMT",
-      "description": "Slow progress in KFD vaccine development raises concerns Deccan Herald",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "EMA Executive Director Discusses Vaccine Regulation and Public Communication at October 2026 Media Workshop - www.geneonline.com",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVkNITURGdk9ESFJNcTd5MXdoNThON2NVNURTellBV25Ta3o0aFJYMmdZSE56YUp6cXFVbTVJSVVEbVYyb2ZZcldHZW1BeEJ2RjhUUFhGc2RvUEVBMTg4bHJlV2V2cm0tX0tmUFo0MlpudHVWWTMtZ0pPRVB6MENEQ1N2TkpOTklKSlhhbUYtZTc1SXQ3Q2lzYUVGVEpyOXVpOWVHSm5tNHRkWXdtYUNzQVRIMFJWRldhcDlCZlZTRldZbWxxNGRvVFIwQVlpUm54?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 15:54:40 GMT",
-      "description": "EMA Executive Director Discusses Vaccine Regulation and Public Communication at October 2026 Media Workshop www.geneonline.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "UN: Insecurity and Funding Cuts Complicate Polio Vaccination Efforts - 8AM Media",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYjg0RnVZS0JXYkhKMWRpM3htcHZYOHVXOXBha3pjUDVMa0lsT0drd3Nwci1MSU9PSGZMWC0xUHNKNTdlWi1FZWtiZDQxR1lTQnFIU0pWRWlleExxaUFWaEFTX0dTTXNpWWxSa3NhaE9qMDJMaXFqYkJCUHdfNFpMZFZlYVRDU1RVazRYUk9iMVEySWRp?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 15:24:04 GMT",
-      "description": "UN: Insecurity and Funding Cuts Complicate Polio Vaccination Efforts 8AM Media",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "polio",
-      "vaccineLabel": "Polio",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Cancer treatments leapt forward in 2026 - Axios",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPTnFMRXZVNjlrNEJjZjl5d21yd3lFbVdEeDhtSFZicUFLajNjZ2xtOFkxTGcxQWk5WXhhMU5HZkNkUE9yMDlwTTdydWppZEpjeW83dzFDeHR4Wkw3NVVJVnVXTQ?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 14:28:25 GMT",
+      "pubDate": "Sun, 27 Dec 2026 14:32:28 GMT",
       "description": "Cancer treatments leapt forward in 2026 Axios",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
       "vaccineKey": "general",
       "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Measles case confirmed in Eaton County. Others may have been exposed - Belleville News-Democrat",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KQ2ZMcmtYaTdvMHgxNzhDQnh6NUw3UTk5V2FYSnJqaVViQTNsY2tLMHNPSlBnWmJNUGVxQXBrSlRIQm9Ickg0WmlYd3dwZ3lKOTRtS21semVLa2JKbVdMT0ctQzZ2dEZaaENCUnJFX0NwT2Vaa2FJ?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 14:23:00 GMT",
-      "description": "Measles case confirmed in Eaton County. Others may have been exposed Belleville News-Democrat",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Good news you may have missed in 2026 - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TUWg1amhMX3RGTk83MHY2dVJQYTdZUnpCeXlheUZTYW9hYzBsZmtWcXA0SmZtX3ViaGhLbGNYejZhQU1iWW55VElHSHlLSnlIQm12c0c4RHBLai15YTU4YWZRdXVtU0d3RGVBeFlrMkEwMGxYUEE?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 14:18:03 GMT",
-      "description": "Good news you may have missed in 2026 CBS News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "hepatitis",
-      "vaccineLabel": "Hepatitis",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -193,10 +237,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "Experts warn of ‘massive surge’ in measles cases in 2027 as vaccination rates decline - The Guardian",
+      "title": "Experts warn of ‘massive’ rise in measles cases in 2027 as vaccination rates decline - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzEwVEl4czRpZkNmbFFnSjBZQjJuXzBHcFVJRWF0X3VHMkpfYnFfeEp2alBKWW9ldVJpcENnWWNmZmxTMUJKNUJfbnh2em5aa2ZKRm1CWERmRk5iWWlIUUVOZlpSSWgzemZwRGlkMXRVcFV6Yy0yZEo2WDZMY2FoYjhiS1d3RGx2OHc?oc=5",
       "pubDate": "Sun, 27 Dec 2026 12:00:00 GMT",
-      "description": "Experts warn of ‘massive surge’ in measles cases in 2027 as vaccination rates decline The Guardian",
+      "description": "Experts warn of ‘massive’ rise in measles cases in 2027 as vaccination rates decline The Guardian",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -219,45 +263,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "Retired doctor warns of disaster in Wisconsin measles surge | Opinion - Milwaukee Journal Sentinel",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3hKU3d6WmhGbGMycWZ0OG10Z0Z4UFF1OVlSR0RieVJsQjFuaTVvai0zNzBBTFlublB6WE00Q0dXeGtrUnJlZG9tTzdDcVZ0ZmQ0bXM1NV9VQmdVZEVVV2dKMzBsUGdqNGxGOU9yQ1U4WkdNVFIwSFFCQ3ZSREhaSFgtQjdZdVplRU43MHBNQy1SRzdld1dEdk1EX2I0c2ZsOW9La0VxcWQxVWh3TnlIc2tueVkyRTN0?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 11:03:00 GMT",
-      "description": "Retired doctor warns of disaster in Wisconsin measles surge | Opinion Milwaukee Journal Sentinel",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
-      "articleType": "opinion",
-      "articleLabel": "Opinion"
-    },
-    {
-      "title": "City of West Hollywood Urges Mpox Vaccination as California Cases Rise - WEHO TIMES",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMVJrX2doWl9CQjhUNWZwOXhDWmM2WUhybkdwd19iaEpPZ29rVWN0ZzlkQ3ExMGNfRVBkNktINVZyYW1VQVB0UU1CU2EzQWRSVlpZLW1neUxoZDdKZFBReS1CZ21zaEtoQ1hqdExuQWJPaWlmMzRvT1FsWXhfNGtpNGJ6RmxmYU5WcjRzMTdnQjlJdEEzNm1r?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 04:00:05 GMT",
-      "description": "City of West Hollywood Urges Mpox Vaccination as California Cases Rise WEHO TIMES",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "mpox",
-      "vaccineLabel": "Mpox",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "23-Year-Old Illinois Man Dies from Rare Tick-Borne Illness That Has No Vaccine - People.com",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEN4aFNaMmRTVmhvQjFSVzg2cW5pR0RmQ0tMQjU0OTlrOTVRRk9JQU1pdVp1M19XOF9mTnFHYnVnd3VQMWt5ZFFhNDlMaFZ2ak5wNFlZVzlNQ2IxeHFTcUlXa3V1bmFQa19zUjJmWVBBd0J5M2U0cUkzUmFTdUQzakUtdzFHNWZQdTI4YjBtR0V3Q3EydHA2S0l3d3djSjB3alhuX3MyNA?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 21:01:08 GMT",
-      "description": "23-Year-Old Illinois Man Dies from Rare Tick-Borne Illness That Has No Vaccine People.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Parents of babies too young for measles vaccination face tough choices - Wausau Pilot & Review",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0k1ZENkSW1mU0JwdVJYMXU2UWpudG9CZGZjWnZBbWJXMGU3TEQxZkc4cTc3NVJTSm5fVHpQYTZHVEU5bVJ3blBwX1U3QmxLVTRlSm1Vc2htUnE1VnFtb0laM1pkaW0xOVFkbURuMTJ5ZEJ6MWJ6TXFWZzFlaFRmQV9qZWphdVNDTDk3dEJRNm5SaXJ3c0lsMjVKZW92Z21aQnhpdnNKcVU5dlZFNzl5eXZqMVJrZw?oc=5",
       "pubDate": "Sat, 26 Dec 2026 19:11:00 GMT",
@@ -267,32 +272,6 @@
       "sourceLabel": "News",
       "vaccineKey": "measles_mmr",
       "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Carnival in Brazil Faces Mpox Threat Amid Gaps in Vaccine Access - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc092RS1lMWhFSFlDdTZIeUsxSGlWSmg3S3VyNjNrem92YkZULW5tVTkxLWN5WklOM0xYRDBfODE3dmstMk1vbWNSMmxvbXQ2TFhvOUd0M3BZa0hITzh2OHhWeG1sZkdZdk4wOEdUMnRuZU1OUWRKRWZJYjlUU3pEM3R2TEg0dDgtNHpsSDRybXJKMlZrM01Gbk1paU5LUnI1eVcwZUpPYjZOc3lQelhhdmVuNA?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 22:23:30 GMT",
-      "description": "Carnival in Brazil Faces Mpox Threat Amid Gaps in Vaccine Access Bloomberg.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "mpox",
-      "vaccineLabel": "Mpox",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Syria’s polio vaccination drive targets 3.5 million children - Arab News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPczRPeENDUHJxdEZOVHFueXlkc2Y2V1d5Ui1CXy1wRVhydWN6LUZyNDJTRFRERzFhOHBxcjUtVkljbVo3US1xSjQyM203Rm5xX0lJa2o3TU5NZ1FVRUh0Uy1EeE1fWnh0dkl1Ml9NUDRWNGM0TmtvMTZReVBCM205d0s4di1XQ2dNc3dxX3FIcm5aNDE0Q2oxWV9kOFlKTE9QemczbF9B?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 20:07:03 GMT",
-      "description": "Syria’s polio vaccination drive targets 3.5 million children Arab News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "polio",
-      "vaccineLabel": "Polio",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -314,19 +293,6 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVThJUGxfQmU3a2ZSS21ZYTIzWkRyVndnTlEtMVVTeFllU2liM3Q5TDZTVzlZV0VQbWc2MnQ0TzBHNm9tdjJLUGVFcXY5TmZ6ZmtLRHM5bTFpX1RmMEl2Z0VBSk41d3JUVjJMV014QTQtSlRmc0dLYzF6eW1OODRmNC13UmR2bnIxZm5fcC1veWpnai1rY21GT1dHbjdRX0g1azY2NGdIbE92R0t0S2fSAbMBQVVfeXFMTTdrSnU2UUNQSjRDV0txRVFUMm1oVVlQVzdLTFdaNGlnMlBKMVItbkhpRklpZTliWjEyV1hnUUgyeUVLWF9aZXJ2NmRxTjRwblItdldBTXlObHJ5dGprVG1qTGJrek9tb3VGLXQ3RE9oaTR2RUxxV1dyZWFJVDJsb0NtNThOdnlUelp5XzQyVWtxaExqU0FHYUJxY3VyMWpUUV9KY01WM2xsckVXbGl3WkV5Ync?oc=5",
       "pubDate": "Thu, 24 Dec 2026 23:00:28 GMT",
       "description": "Ingham Co. health official says vaccination rates down as measles spread WLNS 6 News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Fourth measles case identified in King County child this week - public health insider",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFJkeU9VRDY3M0tSVWZjQjMtSG8tV3ZPT3pBVFZLWWhtRWVnVzZLbkxCR21hY0hYSjIyS2dNR04wZXNFWmVBLXJFOTNWd01YMXpDM1ZzVXdrZ0x5cUlnellxYWVSTy1uQ3dpU1RCVVdSaFhjMmZKWjl2NlBzSk42QnhBR1dHazdrV1ZnbkszS0FrbDdmRzNQVW5NV2dMZVhfY3lBTmgwNGvSAa4BQVVfeXFMTjZUX2YycVhsS3k3ZDBid0xDRTQ4T0hPWTdfMmNWR1VpQXFFaVYtekU3X2xEcjkyMnozY0xFNzJ2aUE5aFVWdU41dFpZS080R29xOWh1WFZ3OWQxeDZ6QVlnOEctZDdRQVpUVlBxS1R4OU4zWTdidGdGa29pQTdVVHdkSDI4b01ZYXV4MVoyU3JIWGpMUHdMaldva2Zwd2FHc29TZnFOUHNhZXl6bEhB?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 20:34:53 GMT",
-      "description": "Fourth measles case identified in King County child this week public health insider",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -405,6 +371,19 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNckpjVVNpTTl2dExtWUZTM0lVWGR1bFJzRXliWlppVF9oV3ROYzZLSVhVSkJqYUMySnhDdVZGSnhmeGduelZ2MktMWXVyM0RnSDBiLWplTXNtT1c0Z1YwRmtEZmRmSmo4cVRCS2xjeE1wTWVMUHMwVzlJQnZiMXg2NTFlVHlZdFd2RTNWOUk1Q05UQlBGenhMb0lXOGF4Y2U1LV9qTFV3VQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 14:03:00 GMT",
       "description": "The CDC's measles plan is a start. Now it needs funding and teeth. CIDRAP",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "ICT Yearly Rounds 2026: The IPU Debate, Vaccine Policy, Measles, Ebola, and More - Infection Control Today",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdGZ1bXZXQXFpTHFBSGk1WDRSbnB0OXV3ckdMWjRUQ3ZxNU9OdTRoZlJVYXlFVkhUek5tTjdRcjk4YTVYbm9Wc3dWQjZKNFN0eE5mU2tucGxRWDhTRWEyMTRLbFVad0tCRm9lVlRMVmJ2ZVpMR21hRkVoeF85V2tPMnoxa3JfdmNIZU9WaFByTWNJdFhFd3BwbEkzano1cVNncDVoSmFJd2tfcXFXSmJr?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 13:11:59 GMT",
+      "description": "ICT Yearly Rounds 2026: The IPU Debate, Vaccine Policy, Measles, Ebola, and More Infection Control Today",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -505,6 +484,19 @@
       "articleLabel": "News"
     },
     {
+      "title": "Is It Too Late to Get a Flu Shot? Why Vaccination Still Matters in Late December - Clarksville Online",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWNEbkFDcEhXbWVGYUZYVWRHckZrZzdyUG13alRnZy0zQmdFTTZNd01RbC0tMXYxdldfeDZvYTRsTElPMHVLSUl1UHhnVHk3aGdPdlpTbjQtWkFzQ01RODNCRURCeW9QRUU3aXhUM0NqaDNjZEIxdjNZLVBpQXRZZFpnOTN4VnBkT2hUdEJxOFZrd2lSem41N1ZhbDdiWXZzZi1LU0FxUU5nX19BdUFUQzY0T1NEWTV2YVFLb3Y5anJGd3c?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 04:00:31 GMT",
+      "description": "Is It Too Late to Get a Flu Shot? Why Vaccination Still Matters in Late December Clarksville Online",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
       "title": "U.S. measles cases hit 35-year high as Metro Health launches vaccination push in San Antonio - KSAT",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN0o0V2NxSFJrSEJfTmNGT0Q4X2VFREdTdUx2NnRSM0c2blhsamlaOUd6a2RaVm9OWFdsWUo4eDR2T3IwY3k3bWJTQlpXaW84YXdHZEc2V1hoRk1xTlEtZmducmNZQ3d5TXByQkozTWx1MW1jYzZGaVNfTkthVWhhN2ttZjZlNTRlV1p1UEo1UzNPcVBkMXBxOVNRU1JubF9LczFPVDNjakdzM203NHdhMGc3VGktRG9nN0cwUVVFOTBYS01nYmNFTzQ5ZXEycTA?oc=5",
       "pubDate": "Thu, 24 Dec 2026 01:04:17 GMT",
@@ -570,19 +562,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "UK makes progress on avian flu vaccination of poultry - WATTPoultry.com",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR01kRmRLV2RyQUtjWkpTVUtVbnBXOWQyVTlWb1JuUkhFRXVLRGR6UjNoYzNxWktUV1lscUtUZ1RydEJPV3hibmQ4NVg3YndlbXNvbWVsMm40ZGtlbDNiaHhVWXd4R2lVM2VzSXh3TkMwN1dlRlVRU1BzeTAwMVNTZmwwOWViTHZ3Y3VGa3JnM3NheUR6cXhET1NJeFJtN1dFcG1PbVg2R1JFZmxTUlhLNVJNWmd0R2JPckQyRWhBcHpMTmlwUi1lRjRxc0M2TVo2LVFWRzRBT1htdw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 19:58:28 GMT",
-      "description": "UK makes progress on avian flu vaccination of poultry WATTPoultry.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "New vaccine tested in mice may prevent stomach cancer - STAT",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb1Jyallsc09tTDk0RDRzSXNyRWxaTjZqRk5LYzFrdzBLOFhZbUpMaS1lY3AwWW51Q1ExaHlsVXVCSS03SHY4QnBrLUZJX08yY1MxSWgwOHdXc2l2VENrMVdFb05qSXpBaHlaQmFEVHA3VXhzazU2VGFPR085NTQwazFRZDBFM0Y1Y3pIYQ?oc=5",
       "pubDate": "Wed, 23 Dec 2026 19:04:17 GMT",
@@ -600,6 +579,19 @@
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMHdBR2lLams3a2RLZl8wVW1aT2JWdW5rYVYyX3JXUDh1SWtkNHAwcDNDZHdGN0YxWGVqVktoVS1WWnpCVHVqSlpBay1DcXBZZDFKRnJPY0ZSeGVHNmRaanpqRXF6Z19BZkQ4Z0gwaTJrNlExNWZVZTJFZ20tcFYyNGE4VGhHUGJLU2otWF9iYmRlRm1PMWpUbkZPUTNCb2ZXRWJXdjkwMU9JZWt4ZFh0dUdFdmFBckNfTFBEM3J2NXp0Ml9RZVE?oc=5",
       "pubDate": "Wed, 23 Dec 2026 17:32:23 GMT",
       "description": "US FDA Grants Priority Review to Personalized mRNA Vaccine Combo in Resected Melanoma; PDUFA Date Set The Dermatology Digest",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Flu is spreading early. An Emory expert calls vaccination 'community service' - Georgia Public Broadcasting",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXNVVDRlQWlXWTF0TktOYVkxeFo1UkFBeEhyTllpMnhzVGJkZ3lSX1hJSDg4a0xvX0ZUdGxKaTJhcTN5LV9wMEJqcjgxRDMySEFCNHdEMk41U0lGV2pQNHB2RXZFRzllSjh2R2p0LVJ4cVBzSG54V01uT09xRzlsUHU2XzJ0cTNmbl9mUXVjZmxYSUVzZmhQcTZzS09UenowWDJRTHNNaw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 16:49:00 GMT",
+      "description": "Flu is spreading early. An Emory expert calls vaccination 'community service' Georgia Public Broadcasting",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -657,19 +649,6 @@
       "sourceLabel": "News",
       "vaccineKey": "general",
       "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "US warns it could take up to seven years to eradicate measles, but does not prioritize vaccination - EL PAÍS English",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORFBXOWFxN2U1T25sdjdlelB1amVYSHp2ZHhvMFNLUzJUal85Ti1KNDlTMzVRdV9SSVFFdXJaOWpwZEJKYkVUYjAwdFVzdlFOTmotamNDU3ZMazBVa04zYng1N2pkRVBtVHo1UU9oYUFURmN3S3FVaTBGNnVBWHNhSEVld0dzZTNKVVZSc2hDX19FMldKZk1jU3hsWURIdURRNDkwa1BSYVJaR1F4V29nbE9tY1VfNWRWdXJmNVJpSEFpeVhIM1FJYUFxMVVyRTVZRl9tb2g3YTRWeVlPZ2xkLdIB9AFBVV95cUxNdlV6VzJVMjdMU1Y0ZEJwaXBWR0dNcjJPOXN3b2NPNXN0NzBUYzc2ZkdqTlJTTzF1aTVlYTNwRk5YaUtVSHl1Z3p0REJocUlWVjNhTEFsc2FnT1NlSUtRYUNIOGZQZlc1NDZRN1ZJNW4xaHZpMk5USWtBNkQyeXg1Mmd2bXhPXzltU2ZhN2N2MmExX0hlSGNXelZVell2OVVnd2NKQjk4cWZhUGFTcFlpV1U5SWs0d21MVngwLWZWR21GaHlYYy01SFpibktMenN4ZG9BVVlXMC1EaTJZVnJQQldEcW1EbXRZcVhOSWxBWTdHeDF2?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 12:38:57 GMT",
-      "description": "US warns it could take up to seven years to eradicate measles, but does not prioritize vaccination EL PAÍS English",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -791,36 +770,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "Chickenpox cases rise as state pushes vaccine requirement removal - NBC 6 South Florida",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEJEcFJxUHFJeEVuYU1pQy02WmltekdHQU5TM1BwSFRsbDlNZ0lNTXpJc1cxbzlGQURNZmJnM1Vpa29ZWXhVT2FhZ2ppbkFWT0hpZk92QVFYVk92d0tPNHdSVEd2dzJDX0pFZnYyUEkwX0wzdDVFNTVQd3NpaXBNZEZhX0xrLU83TjZiV19XOHZtR21WVGx3MUdGRTR0TnoyWjJpcFVPQnNQRDFGQk840gG3AUFVX3lxTE9iM0tWVkV3cEQ5cDk5YW9sM09pQlNjbGhvS2huRng4UE1MTjBXWGs2MUNtYl9CRzhnWklyWWk0ZU5wQlNCQ1BqM00tMURVdlVEMHNuZFM5MzRCaHhmczBsNzB4c2VDM3dDaEdkYVBRWFVEd2NXQURmSk83NUo2N2lBTEJlcFJOdDVDYTVpb2JKQTE0Qkxka051VE1NMVJwbG92bWNPYzBvVDEyb3FCNWk2MUlvckd5NA?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 19:48:02 GMT",
-      "description": "Chickenpox cases rise as state pushes vaccine requirement removal NBC 6 South Florida",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "chickenpox",
-      "vaccineLabel": "Chickenpox",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "CDC’s new measles plan doesn’t say the MMR vaccine is safe - https://www.celinegounder.com/",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWYxYWFycktvY0FfM0pjdlFRclItZzRsQnNOakRhSl8yeURzR0dyaWJIYmFVQmhVVV9hR3BFZnBoc1pMQUkxNkJDRXpyOFJ4M2xCXzlBUWk3SUplcHc2MUNtV0gxREdobEVIUGtrWm5rb0I1RnF4cjFJZHpHTElEMjZzSEI?oc=5",
       "pubDate": "Tue, 22 Dec 2026 18:48:25 GMT",
       "description": "CDC’s new measles plan doesn’t say the MMR vaccine is safe https://www.celinegounder.com/",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVNZRGYtbEtnU1Z4aHFtSm1SZUtQTFR4Z2JhX3oxamEzcFJoWEY2TnFzZjFwajFrTnczbDhoSURnTG5KWFNUVXJUUUxTSHNBZEx1VmNvNDViUk9Zb0Y2bFZOQVdKMW1MYkpIQUhXRzZVY3JZY0hxTHJHOG5mT2V6WQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 16:09:59 GMT",
-      "description": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status The New York Times",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -843,17 +796,17 @@
       "articleLabel": "News"
     },
     {
-      "title": "ACP Endorses 2026-2027 Flu, COVID-19, and RSV Vaccine Guidance - The American Journal of Managed Care",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZGs2VUhPUnptbWh3N1dtazZnQmxIem4zRUFYY3VYRXZnS3JHTnJrN3dlMWQ5anRNdXR1WGhBTkU4UF95QVRGRkZuYm03SURSTHZGOWJsbFNHcGlONWozU0hDcTd4VG01V0VhZ21ONFpzQ2s5eFVaVU01bm9wNGdMNEY3V29qbnpmU0JnQjFMVQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 14:06:01 GMT",
-      "description": "ACP Endorses 2026-2027 Flu, COVID-19, and RSV Vaccine Guidance The American Journal of Managed Care",
+      "title": "Effect of age at HPV vaccination on incidence and persistence of vaccine-targeted HPV types - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQQUU0OWowNVpVQXlEYzNBZFRTLURIWUZuN2RFSnhuODFmV3lsNTdHUDh6WTQ0aG5fbjJQRmp1V3doMGVUVnJjYlJ6RDBFRC1OR2NKeDNCeVVjNW5jQjVz?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 15:04:49 GMT",
+      "description": "Effect of age at HPV vaccination on incidence and persistence of vaccine-targeted HPV types Nature",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
-      "vaccineKey": "covid",
-      "vaccineLabel": "COVID-19",
-      "articleType": "research",
-      "articleLabel": "Research"
+      "vaccineKey": "hpv",
+      "vaccineLabel": "HPV",
+      "articleType": "news",
+      "articleLabel": "News"
     },
     {
       "title": "A Year of Measles: Rising Cases, Persistent False Claims, and Uncertainty About the MMR Vaccine — The Monitor - KFF",
@@ -882,10 +835,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHpabEc5VmR1M3I4OFAybElEM0hMODZTQ0x0aGNWd0k5UnZyWEZ0T2EwNV96SXJQWG5qTTA0Wldyby1mZzRxbm9McE9PQV9wSy1SUm9NeVhyQjF4UUIxc2Jra1VVYU1kNlRCeklUc1F1Z0UtUlVDMXJ0d0lWRjB4WWtxYWVjcDItbGRzRld0dFR1QlRrS294LUV2WFlUUm1sYmJ6UHJnMlBxcURGLVV0VElpZ0NXQQ?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 22:03:00 GMT",
-      "description": "WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available CIDRAP",
+      "title": "New CDC Tool Helps Nursing Homes Assess Resident Vaccination Programs - AHCA/NCAL",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVlAxZlNHWXozeFcwNWQwRnVpMTJ4eTVYdU1FMm15Q0RCYlo1YkJVMDNlMlhIUXl0OGgzQVVkRHhyeUtCakpNQjQtS3pmQnJneVdwblFyYTA1c0FRcUpCMTFILWJkbHVPMGtSNmlvRjJObnp6QmxQLTFGbG5oSzVkVDYtN0RpX1pwQXJBa3ZZT3BCTU9YNTNhYlBKZXBuUFctdDd4MU13aGw1NFZKbmVsOEYtaGpYUFdqRDcxVlotYUdWLWk4cVNRWjgwNlprTGg0?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 22:07:14 GMT",
+      "description": "New CDC Tool Helps Nursing Homes Assess Resident Vaccination Programs AHCA/NCAL",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -895,15 +848,15 @@
       "articleLabel": "News"
     },
     {
-      "title": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says - PBS",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa2p1MTZ3aHdNa2F2eXVWVGl6cDQ3SW12OXA3VUxNWjJJM1JPa1lSS3UtbDJXVE45ZTY5Mm1MWi0wZVBfeWxubXd2UU52d2hVbmpEQ3p0NExSWk1lSmFncjQtMXlNY3l6S01HbUNacHpUVlZLZGxacTE2cUVEU0ZONjl6WmVlWDVoMTBkMFA3NHNJQVJSOFBzM0VxWjhvLXc3Rk8tMlNDYWdKOWluZU5aX29MbFFUZTQ0VF96WmdHT3dabDlxd2JoMA?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 17:24:27 GMT",
-      "description": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says PBS",
+      "title": "New Mexico Department of Health Encourages Early Measles-Mumps-Rubella Vaccination for Infants - UNM HSC Newsroom",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV3FwUEVtQWdiS2gtRi1sU3Q5UERyRXo1ZDNqb24zREdNdkU2RmJ2RUk0d3FKV3BrdHhsNzZfbko5S3FHVWkxMnQ2RXkzNWVGNkdPN3BSN0xjZ1pwdnFMVHkzNml6UzZvU1U1MEE2MDNRdFZ0Nm52QmdtOElMU040MUxIdk5rd2Z4Ynpsb2FnTjh2QXBKeFNhZkxNUW05M2p3bFBLb1dJOE1XN1Q4NkRCSE55MEhBTEM2bkFXampSLTI?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 13:15:12 GMT",
+      "description": "New Mexico Department of Health Encourages Early Measles-Mumps-Rubella Vaccination for Infants UNM HSC Newsroom",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
       "articleType": "news",
       "articleLabel": "News"
     }
