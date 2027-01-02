@@ -1,31 +1,26 @@
 {
-  "updatedAt": "2027-01-01T20:05:19.402Z",
-  "itemCount": 61,
+  "updatedAt": "2027-01-02T13:04:29.808Z",
+  "itemCount": 58,
   "groups": [
     {
       "key": "covid",
       "label": "COVID-19",
-      "count": 6
+      "count": 7
     },
     {
       "key": "flu",
       "label": "Influenza (flu)",
-      "count": 2
+      "count": 1
     },
     {
       "key": "rsv",
       "label": "RSV",
-      "count": 4
+      "count": 3
     },
     {
       "key": "measles_mmr",
       "label": "Measles / MMR",
-      "count": 8
-    },
-    {
-      "key": "hpv",
-      "label": "HPV",
-      "count": 1
+      "count": 10
     },
     {
       "key": "pertussis",
@@ -35,7 +30,7 @@
     {
       "key": "hepatitis",
       "label": "Hepatitis",
-      "count": 2
+      "count": 1
     },
     {
       "key": "meningococcal",
@@ -43,17 +38,144 @@
       "count": 1
     },
     {
+      "key": "chickenpox",
+      "label": "Chickenpox",
+      "count": 1
+    },
+    {
+      "key": "mpox",
+      "label": "Mpox",
+      "count": 1
+    },
+    {
       "key": "general",
       "label": "General / multiple vaccines",
-      "count": 36
+      "count": 32
     }
   ],
   "items": [
     {
-      "title": "Timing is everything in new cancer vaccine design - Medical Xpress",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGX3J6cXlicU1KWWlodnNOVDZrS19MYW9aT2w0X1BjSDNxRnZjaUpGWWpnZ3c2cGstYXZXNVJ4RE5KRkFzMENHZHo4NFZaME56bE1Gb3RrOGxsclNPbDFFYXJndF95N1k4eXc?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 19:00:01 GMT",
-      "description": "Timing is everything in new cancer vaccine design Medical Xpress",
+      "title": "Conservative group urges USSC to review W.Va. vaccine law - Charleston Gazette-Mail",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRHN2ZGZpc0FKazc3REhNSzRMQXQzeXlXQXpVOW4zNjktUlBJVjZKUUpLZzVadGZ2WEhzYTdsbUx4YkZkWExUbmR0VUZYM0tHbVZLUGkzT1lEc0NDM3FXcEZ2dThPb1Q0Tk83ZkxjNmZVTWRDWjQ1TUItbDhCVUZjejk4Ry1xaVo5WEduTHVLNWVhTVA0ZlkzVDYyckd3ZVJfM05RQkhlaGpYWnBzaTVZU3VWSjhkRnd2T0VsNnFTdzZobC00aENyd1ZuY0xMUGhvYXUteFFyYnp0Y2dCYmNrRFhaUXZhUDM1WDhR?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 11:00:00 GMT",
+      "description": "Conservative group urges USSC to review W.Va. vaccine law Charleston Gazette-Mail",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "What if ... there was no Covid vaccine? - The Irish Times",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNk9LTHk3dVJtVzUtUFdZb1R5Y2RKVUlqMlBvS0pQcTBZYVYtSV9VemZNRjh4ZjJzXzJ6dWlYbEFHUlpCRVBGTkNIQVB4bXNUWFdFTW9IVldqZ1ozSGRpelp6YmtiaDNra0hVZDduVTFjQ3BGVVR6RElfZ1NQRmRDX2Yzd2JhSjN5NHlIREZYZ1FPUm92aHc?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 06:00:52 GMT",
+      "description": "What if ... there was no Covid vaccine? The Irish Times",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "covid",
+      "vaccineLabel": "COVID-19",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "EDITORIAL: Vaccine needed to control chickenpox cases - yoursun.com",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMndjNmtsSDRqN0U3QjF3QjhDblg5cjBqNDNCQXpvMTBYZzl5blFJVWRYTWdnTmFzdFNyalk2V0tnODZ2ZHg5TmFaWElzUGNnbU1zSEg0UnFYeHZ5aDVabTB6QTAxX3ZnbUJkX3d6TTZEelBaa2JVZjctVllnQnp4SDR4VEp6TjRVeGlMXzBXQUtfN1RiUlVWdmc1QVdpVC1IbWlDY3RwdkRjeWM0cGp5YXgwQVRYcmFyTG55OXdHWGo4dDBRenloR0J2SUtaQjJ3ZGduQ3AxWEFjT01MenUwZU01LUlIcTQ?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 05:00:00 GMT",
+      "description": "EDITORIAL: Vaccine needed to control chickenpox cases yoursun.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "chickenpox",
+      "vaccineLabel": "Chickenpox",
+      "articleType": "opinion",
+      "articleLabel": "Opinion"
+    },
+    {
+      "title": "Fort Wayne doctor urges closer look at online measles vaccine information - WPTA | 21Alive | Fort Wayne, IN",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUhwcUVfUFpneTdIdWJ5WV8yS2w0M2ZIVTZ4djhpa2FqZmFXWW1PcjFQN1NvRFMwMUNSVklmTWdxVEVyVUJOSEtxS2xQTG1aYzBXRW1Tc0ZmQ2Q5OGx1OXhvUkQ4cGZkbjBscjlRQ1g5V1ozOEFBN2p2UF93ZzQ1WGRncFFuUGQya044ekZYOGE3Z2ZfQ1gxZVlCcXJ3NXVXd0haMWliSU9wZHhCMFdz0gHDAUFVX3lxTE1ZSHhaNmgzNTFKcEpYNFBZLWg4TG9SeURFcE9HRTFoTTd1TEotbTJOckRDYmVKY21xc1N6amhqTkV0Mi1mVllFX1REMmNrWW9yUjdlRmpvM1RRN0xrMnNaOWZxT2VZRklsN3NFbk1vazdQbXhXbmlfSGN6eFVMdUZWMTd3Nmg4TEV5cVJlbWZreWtGaU9PU055b3RLNDFKWnV0VjhwZWtYNUFPZVpkNmIxQWdEME5rSWVNZzR1RlBfN1k4QQ?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 23:37:00 GMT",
+      "description": "Fort Wayne doctor urges closer look at online measles vaccine information WPTA | 21Alive | Fort Wayne, IN",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Health officials say religious exemption could raise disease risk despite 99% vaccine rate - WCHS",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWNDNUdVT0lXLU1TV2l4UXg5MDl1M1BfTWM2WjNCRDQyZUhBbDhfbFI3TVVJYkZuYU5nNUQ2a0Exa19BbkNkb21WejZqNV9JbXlIdzkySEdNQkNacW9JcXFEaWZOVTBwSjExbnNLdzF4LS14YjVBamx1YzUzSTRLWjRQR0VYamg0N0ZuYUFyeF85MExJWmdTb3RQbXBSNkZtVWw5bXp1Q2VBSU13VEdHV1E1a2FndGlwbU9BbA?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 22:40:06 GMT",
+      "description": "Health officials say religious exemption could raise disease risk despite 99% vaccine rate WCHS",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Should adults get measles vaccine? Experts say yes for some amid outbreaks - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTGR3VnhzeFBFa1F6MDZrZmdJS1F4cUZYUUJma3R1blJ2V2E4RmlWNEs3RUMzdHhuUGsxaWdpd3kwbXhsR3JLRS1Ddl9lQ2pkRUtBdlN5WFQySUxNdmlFOC1mbmxYZFhSTEk0b3dDRU0tOERyMmNWUldrUHpkZXo4YktCX2ZBcHRVaW55UU1WSmp4RDTSAZgBQVVfeXFMTmhCekdqT3YyNmRyTnZCOWRPT1pVaTMwckFyU1h2dUFaYlpuZU4yRGVHeGV4OVh6OW1TNlNoNGptOHZNRTRmeFdCeDdZaG5CTHl6ZExiY05UNG83V3ZVVDFDV05KTkRvYW9oVHlZWi1HY0V0R2NXdGEwZnhBcVJJMkJkZWFSS3lmTnlkT0hsZmtMbkpvV3c0SVk?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 22:00:00 GMT",
+      "description": "Should adults get measles vaccine? Experts say yes for some amid outbreaks The Hill",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Does France still conduct flu and Covid vaccination campaigns together? - The Connexion",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2J4VS1VOXJDRnBGbUV4OG91UkxYU25IZ0dNRXJKanVfX1RBVldnVDNaT2NFcnhxcExqNzUyYjhTYmVKT1lDaVkwTEttLUlXS2c2R0ZEMWlQQTV6Tlo1bWV2eEJndjNJWTh6a0REUlNmaktvR0hZTEwzQUFVbmMtTkdJTEVkMU81SnJ1ZlFpX0RKb3pVNVkzV2dvUGZQd0l3RnpCX3o5UE9kTEc3Wk8xY0tKQUNTSTRDZmYw?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 20:53:40 GMT",
+      "description": "Does France still conduct flu and Covid vaccination campaigns together? The Connexion",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "covid",
+      "vaccineLabel": "COVID-19",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Top 10 pediatric vaccine videos of 2026: Schedule changes, HPV, and maternal RSV - Contemporary Pediatrics",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2s0TGF2YzI1VHBzT1VrM2RIbUdna1NrS0N6aGRpLWsxQzJOYXVyYVdhd0xabnZkRlBzZ05zUTcwQW9yWmozVEE2MVgzaFdiQ3BqWEdrMkljNGtyaFFUMVdYOWFDYXBNWklDbnVOR2tjM0RBRW01clFZQkVHekFlemV1cTRxVmc?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 20:34:48 GMT",
+      "description": "Top 10 pediatric vaccine videos of 2026: Schedule changes, HPV, and maternal RSV Contemporary Pediatrics",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "rsv",
+      "vaccineLabel": "RSV",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Timing is everything in new cancer vaccine design - EurekAlert!",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hVDk0bmEzTGIwdndKS2ZwdzduUk1tcy1WeDRyc09rOUN6cHZLdktuZlZRMERMSkdIS1Z1b0VWcG5ack5GZktVUEtJcEtxV3VGc0psaHFRSHNmX1hB?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 19:11:26 GMT",
+      "description": "Timing is everything in new cancer vaccine design EurekAlert!",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "Experts recommend vaccinations amidst flu season - WTHI-TV",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNHBWUWpoSE55aEFZems3VURESms2LWZhLTI2MzF1RXN3Z05hdHZfQTRxeVJETElEUFo1YWtsVU5DY0FTSlpDWnNGSWJ0bmw1RlRnZmNManVkWF81Q3RTcWFaYTlPbWdEbnV5aDYxZ0dyekM4RWw0cEVQSjZ3QVRBR1d5TWJlNm5VeVF30gGfAUFVX3lxTE1VdXBvTVRWbzZtaGM0ejBXd3ltWFpMUkh5cnpxd3REZ0Q3akZKVjg2X2g0NWd1dlllUHdLVzJNYm9YbURtUnhsUVRRWXJDcURsTW5qV05kcWxHb1RhVjRUZ1cta3BuRlJNV0FnR0hiUm0wYnkzNFZDUlQ2MUlwN0xzMkpfdEltQWlmbzVFX1ctQ0FsVnlZV2hKcEEtX2taQQ?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 17:49:00 GMT",
+      "description": "Experts recommend vaccinations amidst flu season WTHI-TV",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -115,19 +237,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "US-NEWS-HEALTH-VACCINE-MONITORING-FILEPIC-GET - timesdaily.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRWNtbVBXUzFUYmZOV3hLbWxDMjlOeTFrdDdwNkttS3doeUd2MUhuMk9SODRGOTA5akxieEliaF9yMm1YVi1jN25QcnYyckF3Y0lCRUVTY053MWM2cUJPZHN5bHZfMC1nYkZ2SEVKclE4VXZtV3hfdjlvdi02dlY4bzRqNFFXVTVVSjFXYkZ5NHpyWEx0WF92UWJpM0NLczBpOTRXeXVJV0NTZWItcGZRd2xTbi1kUWMxcXBnOQ?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 14:59:00 GMT",
-      "description": "US-NEWS-HEALTH-VACCINE-MONITORING-FILEPIC-GET timesdaily.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "RSV Vaccination Linked to Sustained Protection Against Severe Illness Across 2 Seasons - Patient Care Online",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcUdUV2hKbkZMLVpzWlJCN2RyNTFHTmxzREJRejVnaVJJYlhZbk9Wc25ZcFFZTXo1Z3hMY2JHTGp2alliR1p2UDVpM2VIX042cVlLQXRid0ozek16ZVQ4UGZTSlBlOHhRWGt0NUtlUG12cFQyUnRYdWlCNjlYQmNvWlRHNHVrTFh4Q0hDVm9taVY0SUlOWmZpSWN3X0lldnNScTBseTNUcEVlQ0VSam5NTDQ2cjE3ek41LUlVMXJmQkNDUk0?oc=5",
       "pubDate": "Fri, 01 Jan 2027 13:08:52 GMT",
@@ -154,49 +263,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "‘It’s a cesspool out there’: Flu, COVID and RSV rise in Bay Area - San Francisco Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOTB1UXM4eWFobTBPQ2pXdjNLM0E1S0pkQzQwcTBpck9NMS1NYUkzbzBET3JuVXFjOGF6OXJsZ2duNzJTWC1NRUFtNnpYODJ2YXZsRWI5ekVDWHpOZHdDSVVCTEFaLVRXZ1NOeUdBRnF3YzNvM3c2UExvTDNsMHBDT2VjVQ?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 12:03:52 GMT",
-      "description": "‘It’s a cesspool out there’: Flu, COVID and RSV rise in Bay Area San Francisco Chronicle",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "covid",
-      "vaccineLabel": "COVID-19",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Catholic bishops take Texas to court over new school vaccine exemption rule - Chron",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRk9vRkhwSDhfSlJFNGxkVlhQMnk0MEY3RnhzTUVTVUQyOE0yM0JlWDV3NWJBQmlDNTY1VDc0LXRZVEFodUN4SHNHMk1DTVFPNlc2aWluV0dLWHV1MHZkdm50LWFjdjBjS1pJS0xDejhLb3VzWDlKNkFtNjFaOXZJcFRvanVtSFlOYlloSEp0WmNoYjdXTFpublBSN1hMQQ?oc=5",
       "pubDate": "Fri, 01 Jan 2027 12:03:18 GMT",
       "description": "Catholic bishops take Texas to court over new school vaccine exemption rule Chron",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Minnesota snuffed out measles after 1990. Can it do so again? - Star Tribune",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcGVPTHJwemFISmtaSEV2WmMxRTR1VXBwTURVMXVLaW9UTTVsRXVhNlRYNjdHWlhVWHEyamtlYVplNXBVMVZVemRVMXlhM09vWUt1NlVJYktEV1dEVDZYV1ZmU2hXeHZlaTBOZnkySWh1blk?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 11:00:00 GMT",
-      "description": "Minnesota snuffed out measles after 1990. Can it do so again? Star Tribune",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "measles_mmr",
-      "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "NYC Surveys Link Vaccine Message Motivation to Gender and Age - Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWk2T0o1eWVYNnBqVDBqeTJiSmhlUG5OQnNXOUlqM1oycTVodDRqYTFkSXBUT2NSVWQyQ2RYUnJNdV9XdnJTTklDMFlrb2FxVEFzLS12LVBYMEtvWEJldGZJU2F6dnhpNjYzOVZaRUZFaEd6T0hvaHNIdVRJLW83a1JVek5uMDVycU5IVnBLaw?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 05:54:14 GMT",
-      "description": "NYC Surveys Link Vaccine Message Motivation to Gender and Age Bioengineer.org",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -245,6 +315,19 @@
       "articleLabel": "Opinion"
     },
     {
+      "title": "Air Force Admits COVID-19 Vaccine Mandate ‘Unfair’ and ‘Unnecessary’ in Settlement - Focus on the Family",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeHhlc3ZsdV9PUUUtX2huMExpYkFBd2NkbkhTZGU5c3h3Qzc4X0d1QS1zamw5Z2IwZmxia1dmTVNfYld4ZVlqeDZVMTNVblJkTGlfdW9Cc3V2ZFhnZmVBYlR6YWNNcmduT2NiRVFPalA5U19VbnV2ZUhJVTZaZFY5Qjg3QWwtejRVSkhrYXVRZVk5dC1sazN1TmxoYm84SFpCZVNiakYyeFk0VDRUa21jakd3a0Njd3JMZ1B6ZWZn?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 19:57:07 GMT",
+      "description": "Air Force Admits COVID-19 Vaccine Mandate ‘Unfair’ and ‘Unnecessary’ in Settlement Focus on the Family",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "covid",
+      "vaccineLabel": "COVID-19",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
       "title": "Texas Catholic Bishops Sue to Block Republicans’ School Vaccine Rule - Newsweek",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanFRclEwelcxRnNIZWFWcVk0aUN6aXVORGVtUmI1SlpVTEFDaEoxWEdfSFJpNy1uU1pFdUpVLURUdmhLT094Tl9WeGlxZEk2aHN0eFFPblNua3NfdUd4bVdraXotWVc1VzdJMkhhMll3aWNXZVQ0OUpLaXZKRXphRmJfTkUtd181WVBTMHlWU0FaOUJleEJjWmtiNzBNelVnTktn?oc=5",
       "pubDate": "Thu, 31 Dec 2026 19:57:00 GMT",
@@ -254,6 +337,32 @@
       "sourceLabel": "News",
       "vaccineKey": "general",
       "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "DeWine vetoes healthcare bill over vaccine exemption notification requirement - Dayton Daily News",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3Y2ZXlkRzdtRWRVVkVKMXhHaVRyTFBGcTVoVW9VS0lnaEYxNWNmRXMzNmZJSURGVERfSUZmWHptUHk4S1RtNEZZOFowYjFocGlHdFhKLThSM0o4UllSdXVWangzMXVwZ2pEMER3bGJTbmRRZXhUcE1WSFEzZUJJQnIwb1ZBZE1kbUx1aVJvcHNoZjlh?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 19:50:27 GMT",
+      "description": "DeWine vetoes healthcare bill over vaccine exemption notification requirement Dayton Daily News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "general",
+      "vaccineLabel": "General / multiple vaccines",
+      "articleType": "news",
+      "articleLabel": "News"
+    },
+    {
+      "title": "West Hollywood Urges Mpox Vaccination As California Cases Rise - Patch",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRU84NU14dUltbTMwQ0hNMDFCUGRzRERGWTRLTk9rc2pFbnN6MUlsc2VfQ185czhrZGdLVGFSZkxHZERIUTJvUnllM202Zk1qVldvOXp3bU1GV2xaSWFYM0dabDBPQ2dnUGJYVVNMYVpWSFJoQUJNZmJ0ZHFCb3RDVFdOMThzckx6cDRhSnZRYlFjMV9VSmoxYmN3dkJjRDBYNndyTdIBugFBVV95cUxPVEk2bGtndnRpaFVvSkhDWGJYYnVZS3lzNVdHWDVvbDd0dU9GaG9iYnd2RmNQVGEtMWtScHZzTFpZVGlKdDJvb3hud0VwYWNmdGZfZzdZT1hsZGIwVDNTN0c3cGt1Q3Rwb0ZobUZTWUd5YmJrM2NnMEpxZHk1LTRSeXlSb3Ffcm5Yc04zU0VISDYzVUg3SW5jVHkxdHRTVWI1RHp5VG1hS1Vuay0yWEFVSEVFMG84RzJFd1E?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 19:24:24 GMT",
+      "description": "West Hollywood Urges Mpox Vaccination As California Cases Rise Patch",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "mpox",
+      "vaccineLabel": "Mpox",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -310,49 +419,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "2 HPV vaccine doses elicit similar immune response as 3, data suggest - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcVpyWEZ6RUZIVTlsZmVFVHhDUEFEU2ZVNFFBZGFESzd2UHBWZU55X0FHS043MDYxYzdHbnRmYVNtY2lWRnB2LXVNQWNmbVJzbmFSZnhaRk8xRk8yMG5uc2M4aHBaZEdnNmRjWmVjRXlnWGV2WjhYTzFXSVFqY0pSNzhvRHU4RGJRNGgtYi14SEVMR3Nxb0M1Tk9RWFZya20tbmpMcTFjdFVvbHdDM1pZbTc5TVFEQW9Y?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 16:52:00 GMT",
-      "description": "2 HPV vaccine doses elicit similar immune response as 3, data suggest CIDRAP",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "hpv",
-      "vaccineLabel": "HPV",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Texas bishops sue to block state rule that would allow more vaccine exemptions at Catholic schools - EWTN News",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQWtmUmZOc24zZEc2RVdGZWVJV3dXbEY4bERnUzV6NUluUk9RaGVIeUNJd2xsYi0tTmM0eUk1RUFXSXZ4aEwzNTlsQl9fb19qa1F5NjY2TUxXY1h2bnlMak1kRlBQWUpQTG9VMTBBM1pQb1hlMzMwaUVVT1hTSnk5QUI2dk5iT3RzZW1jekItcHljejVlejlWZFBDN2l0dEd4UlNYQ0xWZTNDamtmRTNRYm5FTnJfMGM3ZmJPNlJlUEd2NzlvTGdKLQ?oc=5",
       "pubDate": "Thu, 31 Dec 2026 16:23:00 GMT",
       "description": "Texas bishops sue to block state rule that would allow more vaccine exemptions at Catholic schools EWTN News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Study: RSV vaccine shows protection against related hospitalizations for older adults - McKnight's Long-Term Care News",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlNrdHlRWlNMMFdYcG5CV2JDZFhESVoydkQ2MHh5TnVIc2d2b3VqemVET3g5NnozY3AwdXBlcXRhWHNDRE1rdHJpRHA5TWtaQjhFTHhYdWpXbjUwekdvRVlGdmhrYkFIUG9CUWlpMlU3QVhUVDlIajV0VWFjTmF6UDFjeS1LTjVBRjE3d2lONWhPemh6bFlDZm5DX3N0VGtjRUR2RXFwOEIzOXdkZ1hGOXZGdHJzYWM?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 16:02:21 GMT",
-      "description": "Study: RSV vaccine shows protection against related hospitalizations for older adults McKnight's Long-Term Care News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "rsv",
-      "vaccineLabel": "RSV",
-      "articleType": "research",
-      "articleLabel": "Research"
-    },
-    {
-      "title": "Healthcare experts urge vaccination as flu season continues - WREG.com",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbENveS1EbzdHQUhRcGt0cXlkcWcwaVBFU0dDTER2VGtQaHZscklnQXI2RFBFUlV0R0RjNmNPSFhIc1NfSlFreC1DRlZBRS1QVUMyQ1NaaGZOVDNINjNwSkNXWnpMLUFTMjlpQkhtY3VaNkxhMWZvQXVfSkpnLU15Q1Bjb2VrV0VTSFY2OWU1ZjdWUdIBlwFBVV95cUxQM0hPaWM1SmloQ3NZTzRxQ1BPUGxrTUl6eGttTUg0eFhsT0o0QzJkMllveE1TVlEyZHlBQUtiWksxYlZvUFVVeXJHektaRDlvWTJRcDdsOU1aQ1F1WDFsZEw0TzRVQ3lTT0I4TnFRYThNVGFZcHJDdUo5eDA5a0lvR0JTbWVJMWtPUjE1TmhsMklDanFGellr?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 15:22:18 GMT",
-      "description": "Healthcare experts urge vaccination as flu season continues WREG.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -386,6 +456,19 @@
       "vaccineLabel": "General / multiple vaccines",
       "articleType": "news",
       "articleLabel": "News"
+    },
+    {
+      "title": "How to check if you are vaccinated against measles - Wisconsin State Journal",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSVhfcWZIS01ON2JCaEFWZ1VpNjBWTnI3TzRULWJ0NjFmTlVQWV9STEdzRkxUNXI5aTFwb0hlNGlHYmZMR0p6RzBLV1NFS1R5cWRjR1dya1Q5QkF2aEJnOFNtX0dfMS1uV2tOTVIzVHRKTlExQXg2bHp6MFZweWQxaDE2VDJjdEVlME9tMWJTb2wxOF9zTGRTWEZPMUJvMW9VT1hr?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 13:00:00 GMT",
+      "description": "How to check if you are vaccinated against measles Wisconsin State Journal",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News",
+      "vaccineKey": "measles_mmr",
+      "vaccineLabel": "Measles / MMR",
+      "articleType": "research",
+      "articleLabel": "Research"
     },
     {
       "title": "U.S. nears 10,000 measles cases amid declining vaccination rates - cbs19.tv",
@@ -479,28 +562,15 @@
       "articleLabel": "News"
     },
     {
-      "title": "UH physician urges vaccination as measles concerns grow - University of Hawaii System",
+      "title": "UH physician urges vaccination as measles concerns grow | University of Hawaiʻi System News - University of Hawaii System",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQW9UY3RLZFhTbFRaSE5PN2RMX3MzZlU4VkNzTWN0U3BleU5FcDRWdGNUMUNhRlZySTRXVUFOdUdWUEpEMkFhNkxBQVpBY1lPQU8zN1FpbWd0TkpWNlU4Y1JMRkxORzYyS1NLajlrcFBka3ZWOE41NTVwTEEyZE1NZy04V2U?oc=5",
       "pubDate": "Thu, 31 Dec 2026 00:32:13 GMT",
-      "description": "UH physician urges vaccination as measles concerns grow University of Hawaii System",
+      "description": "UH physician urges vaccination as measles concerns grow | University of Hawaiʻi System News University of Hawaii System",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
       "vaccineKey": "measles_mmr",
       "vaccineLabel": "Measles / MMR",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Dallas expanding access to pet care with new free vaccine and food program - WFAA",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWFGQ0E5NHZRTWdDRHY4TVowWDZRVHBnVFhELXRvREFxelpzdVphM1hDVnV2TmMwUi00QjhKMDgyNldBQkFIRk81LWJJTzhuS2FWWTNobWxULUlRbDBhSTJQTHc2VEt5TU9aVFRRTTAxMGJpeG5CV09QS3Rzb3JJRWlmTk8zNE9oelUxYzNhRkdhRTRWMk5RRkk2NXJ4bDNsdlJJbFdjT1dNclE0Zm01WE5jWV91a3lQZTA4VXRqU2l1Z0xnR3NXUER4LUVORXdma25zbThGc3Q4RDV5azVOSHRObjM?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 00:29:44 GMT",
-      "description": "Dallas expanding access to pet care with new free vaccine and food program WFAA",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -622,71 +692,6 @@
       "articleLabel": "News"
     },
     {
-      "title": "Moderna Stock Already Assumes A Lot Of Vaccine Success - Trefis",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ3Vjb2pCRWlMdEE1dEtzcVdfUUp3VFRxUTg3aHhfUk9pY2FQSHN5SnpnN2pYbGI2S3UteWVBcklWR0ZwcFl3aENHLTVNQzBITzZuWEZxd0lZeTlIbEJuX2I5RGZQczFNUVhNQmJ1c0hfU1BkcjBOMDEtaGViSll3YkVwckhaYTd0WVlaX0ZONjUybld5Vi12YTBtMWVVb2RaNWt2bGxFb2tLSXZUQjBxcGNwdVpEUQ?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 09:59:23 GMT",
-      "description": "Moderna Stock Already Assumes A Lot Of Vaccine Success Trefis",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Moderna wins appeal over USD 1.3bn Covid vaccine patent claim - MedWatch",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrTU9XVkNnNTNxMHZkTGtYRC0zdFMyTGZLZUhQZEtmOTFaSTA1S3doRDNUbG9WYUFXR3h1N3hFdHcyMTVPak9MMHF5X1kzYUxaVXhEcm5UZmo1OXVSU2tVbFdJQVZCM1pjYUxZZVJxRQ?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 09:00:06 GMT",
-      "description": "Moderna wins appeal over USD 1.3bn Covid vaccine patent claim MedWatch",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "covid",
-      "vaccineLabel": "COVID-19",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "DeWine vetoes bill on vaccine exemptions - The Vindicator",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcG5RMEpWQld4ZDlKNndESUU0dlNRMmR4c1ZOTFRjdWQ3eG5nTDNZdWN0aWVlUUFJZUdfYjI3TE9IVjBnd3pGdm5qVHdlTFpvWUQtRW5ySG5yVGNvd3Z4Qjh0MnQ3Y2hPZ0VsbjB0dk1MNmpPSHZCVlFYX1k5TFMwUE5ySlozWXFNM1R0eUNn?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 07:57:34 GMT",
-      "description": "DeWine vetoes bill on vaccine exemptions The Vindicator",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "Local flu vaccine rates low as health leaders urge immunization - TelegraphHerald.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS01KSUFTaHJ6cGVrVUh2YUFoZGk1ZGhwb3VXWDNRZjBmb0p5cVZ6X1hFRXVPWE5LS0pER1BJLUlvajR2SllobW1ZZm93SmI1cTgzcE9WMzJSSHpBTU1GRFh3dXBleTUyZXlXcWlrcWVHWUhKX1VXT09CUGdRcFBJVmx3OE9SM095RHVYTWNuMGZRQ3J3a0RITno0eWk?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 07:00:00 GMT",
-      "description": "Local flu vaccine rates low as health leaders urge immunization TelegraphHerald.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "flu",
-      "vaccineLabel": "Influenza (flu)",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "RSV vaccine effectiveness wanes but still provides protection over 2 seasons - Medical Xpress",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeHdBd1NaeHZLR0JZNmlQaE90LWdwX25RaXhhNUMwY2N2UGp2c1ZsYm5jUFJ2MDdVdUFFbHNfR1dCeFVwQ3MtNXZYY2tYc2s4U1JuYzJ5NmRyTmlVNjlwN0xfT3pONndUOVRQcllmcEZTV2RpRzdPUTNuLU9wUUM2c3llWGxvblZ0aTFZ?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 23:40:01 GMT",
-      "description": "RSV vaccine effectiveness wanes but still provides protection over 2 seasons Medical Xpress",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "rsv",
-      "vaccineLabel": "RSV",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
       "title": "Moderna avoids $1.3 billion payout in COVID vaccine patent case - Reuters",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTVad1I3bEhEenNwcjRPZFVXSHpZOEhtRzlHd2VEUFlxY2xacnhxWmd1Smw0Z2MzLWN0dVF6U3VTVjNLMEJOUnZBeGlYZEU2SUZUSjZxYnBGdUtqVHNIMFowbU1zSHRzRV9GS3kyaHhwV3h5Sm5LTEE0c3RjcGlBbFZXS2hjNkRJdTRpQ2U4U2JmcWZaNTFDcTJCOWRqOF9uR3FqSS1CZ3dndXlvanpscFJWM200QlBXaHhsNDhoZWt6anhFLVExT2l2dG9PVkh1bUdqZl8taGs4YnhTUy00?oc=5",
       "pubDate": "Tue, 29 Dec 2026 21:51:27 GMT",
@@ -696,19 +701,6 @@
       "sourceLabel": "News",
       "vaccineKey": "covid",
       "vaccineLabel": "COVID-19",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "DeWine vetoes healthcare bill over vaccine exemption notification requirement - Dayton Daily News",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3Y2ZXlkRzdtRWRVVkVKMXhHaVRyTFBGcTVoVW9VS0lnaEYxNWNmRXMzNmZJSURGVERfSUZmWHptUHk4S1RtNEZZOFowYjFocGlHdFhKLThSM0o4UllSdXVWangzMXVwZ2pEMER3bGJTbmRRZXhUcE1WSFEzZUJJQnIwb1ZBZE1kbUx1aVJvcHNoZjlh?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 21:11:11 GMT",
-      "description": "DeWine vetoes healthcare bill over vaccine exemption notification requirement Dayton Daily News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
       "articleType": "news",
       "articleLabel": "News"
     },
@@ -739,36 +731,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "Ohio Gov. DeWine vetoes bill requiring schools to inform parents about vaccine exemptions - WTOL",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOejRxN3JUQzZLNU4tQTdVTE16UHpmRmRNd3JKblhqSktSRkczdFBGV05hTDZ6S2ZERUVNNS0yS1MtV0NPTmE3X2NjRExudzZObUlYdHRBQURoSzRHTmY2Y3JCN05iMC1BZEhfcENpR0ppMEoyX3JNN0c5SzlRaHBnamtPUnltbDlDRWc2ZGV4dWlzLUExUnlMd0N2cmJ0TExKLTRyTDF2dDNyRFVHWTh6cU95VGJiNklDLWFsS2EzSS00Y3BKT2c4eXJ1Z05nV2tDSTFiSUl1eFJlZGJwSmFCUFlYeVhjRFc1bXRaT25mQlZzRzdIZ19pNDRYaDk5ekdHaHc?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 19:07:00 GMT",
-      "description": "Ohio Gov. DeWine vetoes bill requiring schools to inform parents about vaccine exemptions WTOL",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "general",
-      "vaccineLabel": "General / multiple vaccines",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "DeWine vetoes bill that would have made schools publicize vaccine exemptions - TiffinOhio.net",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMFJBVTJRRTF2RFVuSFFQM1ZqVGpPUngyVGY5SmhXUVVEWDVxaXk4Z3Q0WkdRLVk0M2w4WWlpR2JpaVdXVU5nV216Q2ZYY2M4THAycXBpTWpvLUJhNnlUTjJ5R0o4VllJdzI5M1pfb2tWamlmR01FUTlaLVM5dUZGSnlkbFQyalZrNWZGdXhR?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 16:40:00 GMT",
-      "description": "DeWine vetoes bill that would have made schools publicize vaccine exemptions TiffinOhio.net",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News",
-      "vaccineKey": "hepatitis",
-      "vaccineLabel": "Hepatitis",
-      "articleType": "news",
-      "articleLabel": "News"
-    },
-    {
-      "title": "DeWine vetoes Ohio vaccine exemption bill, signs 9 others into law - WTOL",
+      "title": "DeWine vetoes Ohio vaccine exemption bill, signs 9 others into law - wtol.com",
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWDY2bGhtbHNzLXhCeVVwU01EdmpfQUl1YmNUNHdIU3FTcl93ZEEzNXppYzhDOXphWi1QZ3pDWTlJVUxMaG1ncEVxQ3A4VnpkNC16cVl5aEI3SnI4VExvRWJTQTh1TjB4eWp4M1B3d1dlV3dGT1ZYd2RqM0xrcjhRNndlY2FZUHViX3Jrdm80TGphNXFhaV9RV3VxbGFLdHBNaWY4WURBd3cwcURtYTBBeVdycG5qZ1lBMF9WTzVjSDBEbDUwV0NRWEdDbTJtUGh4MmROeVVVTm4tcXV3NHBMclY5M3hPWng5ZkhUNzdRWlNhN2hQYXBJUWJ4TWJJZw?oc=5",
       "pubDate": "Tue, 29 Dec 2026 16:19:00 GMT",
-      "description": "DeWine vetoes Ohio vaccine exemption bill, signs 9 others into law WTOL",
+      "description": "DeWine vetoes Ohio vaccine exemption bill, signs 9 others into law wtol.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -791,10 +757,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "DeWine vetoes bill with controversial abortion and childhood vaccination provisions - The Statehouse News Bureau",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNGxYOFBVR19zSDRMMWszM25oenNFQXVJTzBfMER5Qks4N2w5WW9RVVRzeGdROTUtTVV5VHJ6cWhESjM4b2dKRkdHeWFTS0w0RGlHQVE2UHNvMW1GR2FvZC1jWnY3NHlWcVVCZ0U0U1l0MFJ2aS14WFNiSllwbXN0dlJ2RzREcUFFVGtRVzBxNFEwN25MOGduczNZd21vLWRmUjhsTVRwYWxKQnl4VU9peHJVRjYxRkEzdjhQQ1Myek9CdkVZOHZ5RWJfLUVZQURGcGhONDE0cw?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 00:44:00 GMT",
-      "description": "DeWine vetoes bill with controversial abortion and childhood vaccination provisions The Statehouse News Bureau",
+      "title": "Fact Check: Scientist's jailing for financial fraud revives misleading vaccine-autism claim - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ1V1aDEyTGdPUURObWpQeHBYX0pNV1U3eldLQ1hiQUdaWWZtVHVUak82d0I4U0JWeDhtYUxOd3FmMlVTUVVtd1dBY0ZmQ0FOVzRYbGYweDM0WVlWWVhsazh3U0pCaEJIOWpEVWV6NW9KT1dDYmZOUGk0UTZnYjYwd1dpRE94M3l1Ui1TQkxySnlmNXVQRTg5dDlmSjB2NjdBTVpVMktqamRZZ1dVVmZScVNCMkJERTNFV3ppLWl3?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 13:54:31 GMT",
+      "description": "Fact Check: Scientist's jailing for financial fraud revives misleading vaccine-autism claim Reuters",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
@@ -804,10 +770,10 @@
       "articleLabel": "News"
     },
     {
-      "title": "Ohio governor vetoes bill requiring promotion of vaccine exemptions - Toledo Blade",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZHdBTGdmOVNJc2N5S1NMMVM1MVE0WE5XVkZpd0o4MU1HZzV6eDJmNk1PNElwamJiYUFfREp4U3JqcWJPZmxmZHZ2TEhKNUhaRjVHVVRSa3lNNWNma21kcXo1alp5TXowc3V0MlFXV0Fjem0yd0JYNmdPb29zbElaelk3bk9aS3RrdE1tZkJTREx6WGVzSlA0SEpONHdyZ0tnbDliV3JxNnNweGUzM1BUNno5ZjJXNUJicVNEWEIyQjFrVlRCUGZ5akdhSXg4QzN3bS1WdA?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 00:26:32 GMT",
-      "description": "Ohio governor vetoes bill requiring promotion of vaccine exemptions Toledo Blade",
+      "title": "DeWine vetoes bill with controversial abortion and childhood vaccination provisions - The Statehouse News Bureau",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNGxYOFBVR19zSDRMMWszM25oenNFQXVJTzBfMER5Qks4N2w5WW9RVVRzeGdROTUtTVV5VHJ6cWhESjM4b2dKRkdHeWFTS0w0RGlHQVE2UHNvMW1GR2FvZC1jWnY3NHlWcVVCZ0U0U1l0MFJ2aS14WFNiSllwbXN0dlJ2RzREcUFFVGtRVzBxNFEwN25MOGduczNZd21vLWRmUjhsTVRwYWxKQnl4VU9peHJVRjYxRkEzdjhQQ1Myek9CdkVZOHZ5RWJfLUVZQURGcGhONDE0cw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 00:44:00 GMT",
+      "description": "DeWine vetoes bill with controversial abortion and childhood vaccination provisions The Statehouse News Bureau",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News",
